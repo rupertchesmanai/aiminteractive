@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<script>(function(){var k="aim_access_agentic-ai";try{if(sessionStorage.getItem(k)==="granted")return;}catch(e){}location.replace("../../../index.html?course=agentic-ai");})();</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 2: Understanding Agentic AI Risks · Workbook · Designing Workflows for Agentic AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/workbook.css">
+</head>
+<body data-page="module-2">
+
+<div class="bar">
+  <a href="../index.html" aria-label="Back to the course hub"><img src="../assets/img/aim-logo-white.png" alt="AIM"></a>
+  <div class="ttl"><b>Interactive workbook</b><span>Designing Workflows for Agentic AI</span></div>
+  <div class="sp"></div>
+  <div class="savestate" id="savestate" aria-live="polite"><i></i><span>Answers save automatically</span></div>
+  <button class="btn hide-s" data-act="download" title="Download a backup file of every answer">Download my workbook</button>
+  <button class="btn hide-s" data-act="load" title="Load a backup file you downloaded earlier">Load</button>
+  <a class="btn hide-s" href="my-workbook.html">My Workbook</a>
+  <a class="btn solid" href="../index.html">Course hub</a>
+</div>
+<div class="warnbar" id="warnbar">This browser is not saving your answers (private window or storage blocked). Use “Download my workbook” before you close this page, or reopen in a normal window.</div>
+
+<header class="mhero" style="background-image:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.72) 50%,rgba(0,0,0,.3) 100%),url('../assets/img/m2-hero.jpg')">
+  <div class="in">
+    <div class="num">2</div>
+    <div>
+      <div class="day">Module 2 · Day one · 11.05 – 12.05</div>
+      <h1>Understanding Agentic AI Risks</h1>
+      <div class="meta"><span>Workbook pages 17–22</span><span>2 workbook activities</span><span>2 interactive activities · 2 extras</span><span>5-minute explainer video</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="rail">
+    <div class="prog" id="prog"><span>Answers completed: <b>0 of 9</b></span><div class="track"><div class="fill"></div></div></div>
+    <nav aria-label="In this module">
+      <h4>In this module</h4>
+      <a href="#intro">Agentic AI risk</a><a href="#cascade">Cascade and contagion risk</a><a href="#categories">Three risk categories</a><a href="#aircanada">Moffatt v Air Canada</a><a href="#bias">Automation bias</a><a href="#golive">Before it goes live</a><a href="#takeaways">Key takeaways</a>
+      <a href="#extras">Extras and cheat sheets</a>
+      <a class="vid" href="#video">▶ Explainer video</a>
+    </nav>
+  </aside>
+
+  <main class="wb" id="workbook">
+  <section id="intro">
+    <span class="pg" data-pg="17">Workbook p. 17</span>
+    <p>Understanding agentic risks is the fastest way to sharpen your design instincts for safe workflows. In traditional AI, the prevalent risk is the wrong answer which requires the user to evaluate and act appropriately. Agentic AI can create errors that are not easily contained. A system that produces a wrong action may go unnoticed for some time, during which it may have already sent communications, updated records, triggered downstream processes and handed work to other systems.</p>
+  </section>
+
+  <section id="cascade">
+    <h2>Cascade and contagion risk</h2>
+    <p>Errors in agentic systems propagate across process boundaries in ways traditional workflows do not.</p>
+    <p><b>Cascade risk:</b> one error, multiplied at machine speed. The same flaw fires across every instance the system is running simultaneously.</p>
+    <p>For example, if an onboarding agent marks the manager as ready when they do not respond for two hundred onboarding processes at once, the same flaw fires two hundred times before anyone notices.</p>
+    <p><b>Contagion risk:</b> errors cross into different processes. A wrong decision in one part of the workflow flows downstream into other systems, other teams, other outcomes.</p>
+    <p>For example, a wrong access provisioning decision flows into the security system.</p>
+    <div class="callout">The speed and scale that make agentic AI so powerful are the same qualities that can make its failures so consequential.</div>
+    <div data-x><div class="xtag">Interactive · see it in action</div><div class="launch">
+      <a class="lcard " href="#" data-launch="m2-cascade-machine"><div class="tag">Simulation</div><h4>The Cascade Machine</h4><p>Inject one small error and watch it propagate at machine speed, then contain it with a checkpoint.</p><div class="go">Launch →</div></a>
+    </div></div>
+  </section>
+
+  <section id="categories">
+    <span class="pg" data-pg="18">Workbook p. 18</span>
+    <h2>Three risk categories</h2>
+    <p>Agentic AI risks fall into three categories. A single failure can sit across all three.</p>
+    <table class="wbt">
+      <tr><th>Category</th><th>What it covers</th></tr>
+      <tr><td class="rh">Operational</td><td>How the work actually gets done. Incorrect task execution, errors propagating across systems, poor data quality, security vulnerabilities, escalation failures. Also includes epistemic risk: relying on outputs you cannot independently verify even if you wanted to.</td></tr>
+      <tr><td class="rh">Ethical</td><td>How the system impacts on people, fairness and trust. Bias in automated decisions, loss of human judgement, automation bias, lack of transparency in how decisions were reached.</td></tr>
+      <tr><td class="rh">Governance</td><td>Accountability, compliance and organisational control. Accountability gaps, regulatory exposure, reputational damage, drift risk as model behaviour changes, concentration risk from single vendor dependency.</td></tr>
+    </table>
+  </section>
+
+  <section id="aircanada">
+    <div class="act">
+      <h3>Activity: Moffatt v Air Canada</h3>
+      <p>Jake Moffatt’s grandmother passed away. He visited Air Canada’s website to book a bereavement fare and used the airline’s AI chatbot for help. The chatbot told him he could apply for the discounted rate within 90 days of travel. He screenshot the conversation, booked his flight and submitted the claim. Air Canada refused it and admitted the chatbot had given him incorrect information.</p>
+      <p>Moffatt took the case to the British Columbia Civil Resolution Tribunal. Air Canada argued the chatbot was a separate legal entity responsible for its own actions. The tribunal rejected this, found Air Canada liable for negligent misrepresentation and ordered compensation.</p>
+      <p>The dollar amount was around $650 Canadian. The legal precedent was global: you cannot disclaim responsibility for your AI tools. If it speaks for you, you are accountable for what it says.</p>
+      <span class="pg" data-pg="19">Workbook p. 19</span>
+      <p class="lead-in">Questions:</p>
+      <p class="q">1. What risks do you see in this case and where does each risk fit within the three risk categories? (Operational, ethical, governance)</p>
+      <div class="field"><textarea rows="3" data-capture="p19.f1" aria-label="Question 1: risks and their categories"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">2. Air Canada’s chatbot could only give information. How would the risk profile change if the system had been agentic? e.g. if it was authorised to apply discounts, update bookings and trigger refunds automatically.</p>
+      <div class="field"><textarea rows="3" data-capture="p19.f2" aria-label="Question 2: how the risk profile changes"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">3. Where did Air Canada’s accountability gap sit: before deployment, during deployment or after something went wrong?</p>
+      <div class="field"><textarea rows="3" data-capture="p19.f3" aria-label="Question 3: where the accountability gap sat"></textarea><span class="saved" data-x>Saved</span></div>
+    </div>
+    <div data-x><div class="xtag">Interactive · work the case</div><div class="launch">
+      <a class="lcard alt" href="#" data-launch="m2-air-canada"><div class="tag">Case study</div><h4>Moffatt v Air Canada</h4><p>Evidence appears card by card. Vote on who is accountable before the tribunal’s ruling is revealed.</p><div class="go">Launch →</div></a>
+    </div></div>
+  </section>
+
+  <section id="bias">
+    <h2>Automation bias</h2>
+    <p>There is a risk that does not show up in system logs but in the people watching the system. Automation bias is the tendency to trust AI outputs without adequately questioning them. The more reliable a system appears or the busier the person supervising it, the stronger the risk.</p>
+    <p>Agentic systems add value by reducing the burden of oversight. When oversight diminishes to the point of errors proceeding unquestioned however, you have exchanged one problem for another.</p>
+    <span class="pg" data-pg="20">Workbook p. 20</span>
+    <p>The governance response to automation bias is not to tell people to be better or try harder. It is to design the oversight so that meaningful review is required, not optional.</p>
+  </section>
+
+  <section id="golive">
+    <div class="act">
+      <h3>Activity: Before it goes live</h3>
+      <p>You are in the final sign-off meeting before an agentic system goes live. For each scenario below, read the system details and decide:</p>
+      <ol class="lit">
+        <li>1. Your decision: will you sign off or not?</li>
+        <li>2. The one factor that most influenced your decision</li>
+        <li>3. What would need to change (if anything) to make you reverse your decision</li>
+      </ol>
+      <div class="scenario">
+        <h4>Scenario A: Customer communications system</h4>
+        <p>The system workflow is triggered by a change in a customer’s subscription status. The AI generates a personalised account update email and sends it within clearly documented goals and boundaries. The workflow escalates to a human if the customer has lodged a complaint in the last 90 days. A full audit trail records every communication sent. Accountability sits with the Head of Customer Experience. The main design gap is that drift monitoring begins in month three rather than at go-live.</p>
+        <p class="q">1. Sign off? <span class="choice inline" data-capture="x.m2.signoff.a" role="group" aria-label="Sign off?"><button data-val="yes">Yes</button> / <button data-val="no">No</button></span></p>
+        <p class="q">2. What most influenced your decision?</p>
+        <div class="field"><textarea rows="3" data-capture="p20.f1" aria-label="Scenario A: what most influenced your decision"></textarea><span class="saved" data-x>Saved</span></div>
+        <p class="q">3. What would change your decision?</p>
+        <div class="field"><textarea rows="3" data-capture="p20.f2" aria-label="Scenario A: what would change your decision"></textarea><span class="saved" data-x>Saved</span></div>
+      </div>
+      <span class="pg" data-pg="21">Workbook p. 21</span>
+      <div class="scenario">
+        <h4>Scenario B: Onboarding system</h4>
+        <p>Refer to the onboarding system activity What would you change (module 1). There were three flaws remain in the design: the system marks a manager as ready if they have not responded within three days and continues without escalating; escalation only triggers if a core system goes completely offline; and no named individual has been assigned accountability for what happens after day one.</p>
+        <div data-x><div class="recall" data-rows="[[&quot;System access&quot;, &quot;{p15.f01} · {p15.f02}&quot;], [&quot;Welcome email&quot;, &quot;{p15.f03} · {p15.f04}&quot;], [&quot;Training assignment&quot;, &quot;{p15.f05} · {p15.f06}&quot;], [&quot;Manager readiness&quot;, &quot;{p15.f07} · {p15.f08}&quot;], [&quot;Day one issues&quot;, &quot;{p15.f09} · {p15.f10}&quot;], [&quot;Escalation&quot;, &quot;{p15.f11} · {p15.f12}&quot;]]"><div class="xtag">Your earlier answers · Module 1 · What would you change?</div><h4>Your review of the onboarding design</h4><div class="rbody"></div><a class="rlink" href="module-1.html#gradient">Go to Module 1 · What would you change? →</a></div></div>
+        <p class="q">1. Sign off? <span class="choice inline" data-capture="x.m2.signoff.b" role="group" aria-label="Sign off?"><button data-val="yes">Yes</button> / <button data-val="no">No</button></span></p>
+        <p class="q">2. What most influenced your decision?</p>
+        <div class="field"><textarea rows="3" data-capture="p21.f1" aria-label="Scenario B: what most influenced your decision"></textarea><span class="saved" data-x>Saved</span></div>
+        <p class="q">3. What would change your decision?</p>
+        <div class="field"><textarea rows="3" data-capture="p21.f2" aria-label="Scenario B: what would change your decision"></textarea><span class="saved" data-x>Saved</span></div>
+      </div>
+      <div class="scenario">
+        <h4>Scenario C: Procurement approvals system</h4>
+        <p>A procurement workflow uses AI to handle routine purchase order approvals under $10,000. When a purchase order is submitted, the system checks the request against supplier information and approves straightforward orders automatically. If something appears unusual, it escalates the order for human review.</p>
+        <p>Some controls are already in place. The goal of the workflow is clearly defined, and a complete audit trail records every approval and escalation.</p>
+        <p>However, three important gaps remain. The system relies on a supplier database that does not yet have data quality controls in place. Accountability has been assigned to the Finance team, but not to a named individual. Suppliers who interact with the process have also not been told that AI is involved in approving their orders.</p>
+        <p class="q">1. Sign off? <span class="choice inline" data-capture="x.m2.signoff.c" role="group" aria-label="Sign off?"><button data-val="yes">Yes</button> / <button data-val="no">No</button></span></p>
+        <span class="pg inl" data-pg="22">p. 22</span>
+        <p class="q">2. What most influenced your decision?</p>
+        <div class="field"><textarea rows="3" data-capture="p22.f1" aria-label="Scenario C: what most influenced your decision"></textarea><span class="saved" data-x>Saved</span></div>
+        <p class="q">3. What would change your decision?</p>
+        <div class="field"><textarea rows="3" data-capture="p22.f2" aria-label="Scenario C: what would change your decision"></textarea><span class="saved" data-x>Saved</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="takeaways">
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>Agentic AI risk is not a wrong answer, it is a wrong action taken at speed across a connected process. Errors cascade across system boundaries in ways traditional workflows do not.</li>
+      <li>Three categories of risk: operational (how the work gets done), ethical (impact on people and fairness), governance (accountability, compliance and control).</li>
+      <li>Accountability does not transfer to agentic AI. If your system takes an action, your organisation owns the consequence.</li>
+      <li>Governance is not a compliance layer added after deployment. It is a set of design decisions made before a system goes live. If you do not make them deliberately, they get made by default.</li>
+    </ul>
+  </section>
+
+  <div data-x>
+    <section class="xband" id="extras">
+      <div class="xtag">Extras · optional, self-paced</div>
+      <h2>Games for Module 2</h2>
+      <div class="launch"><a class="lcard extra" href="#" data-launch="m2-x-confidence-con"><div class="tag">Extra · Calibration game</div><h4>The Confidence Con</h4><p>Eight agent outputs, all equally fluent. Stake your points, sign off or send back, then meet your automation bias.</p><div class="go">Launch →</div></a><a class="lcard extra" href="#" data-launch="m2-x-headline-hunter"><div class="tag">Extra · Case deck</div><h4>Headline Hunter</h4><p>Eight real AI incidents from the news. Diagnose the risk category, pick the missing control, then see what it cost.</p><div class="go">Launch →</div></a></div>
+      <h2 style="margin-top:8px">Cheat sheets for Module 2</h2>
+      <div class="sheets"><button data-sheet="../cheatsheets/the-three-faces-of-agentic-risk.jpg"><img loading="lazy" src="../cheatsheets/the-three-faces-of-agentic-risk.jpg" alt=""><span>The Three Faces of Agentic Risk</span></button><button data-sheet="../cheatsheets/cascade-risk-vs-contagion-risk.jpg"><img loading="lazy" src="../cheatsheets/cascade-risk-vs-contagion-risk.jpg" alt=""><span>Cascade Risk vs Contagion Risk</span></button><button data-sheet="../cheatsheets/before-it-goes-live.jpg"><img loading="lazy" src="../cheatsheets/before-it-goes-live.jpg" alt=""><span>Before It Goes Live</span></button></div>
+    </section>
+
+    <section class="video" id="video">
+      <div class="xtag" style="color:#53DFCB">Explainer video · 4 min 27 sec</div>
+      <h2>Module 2 recap: Understanding Agentic AI Risks</h2>
+      <p>Watch this once you have finished the module. It recaps the key ideas and leads into Module 3.</p>
+      <video controls preload="none" playsinline poster="../videos/module-2-poster.jpg">
+        <source src="../videos/module-2-explainer.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/module-2-explainer.vtt" srclang="en" label="English">
+        Your browser cannot play this video.
+      </video>
+    </section>
+
+    <section class="backup">
+      <div class="xtag">Keep your work safe</div>
+      <h2>Your answers are saved in this browser</h2>
+      <p>They will still be here tomorrow if you come back on the same device and browser. If you might use a different device, or your browser clears its data, download a backup now and load it on day two.</p>
+      <div class="row"><button class="btn dark" data-act="download">Download my workbook</button><button class="btn dark" data-act="load">Load a saved workbook</button></div>
+    </section>
+
+    <div class="pager"><a class="btn dark" href="module-1.html">← Module 1: Understanding Agentic AI</a><a class="btn dark" href="module-3.html">Module 3: Safe Deployment of AI →</a></div>
+  </div>
+
+  </main>
+</div>
+
+<script src="../assets/js/manifest.js"></script>
+<script src="../assets/js/workbook.js"></script>
+<script src="../assets/js/glossary.js"></script>
+<script src="../assets/js/glossary-ui.js"></script>
+</body>
+</html>

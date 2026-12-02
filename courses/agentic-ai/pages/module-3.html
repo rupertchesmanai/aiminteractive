@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<script>(function(){var k="aim_access_agentic-ai";try{if(sessionStorage.getItem(k)==="granted")return;}catch(e){}location.replace("../../../index.html?course=agentic-ai");})();</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 3: Safe Deployment of AI · Workbook · Designing Workflows for Agentic AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/workbook.css">
+</head>
+<body data-page="module-3">
+
+<div class="bar">
+  <a href="../index.html" aria-label="Back to the course hub"><img src="../assets/img/aim-logo-white.png" alt="AIM"></a>
+  <div class="ttl"><b>Interactive workbook</b><span>Designing Workflows for Agentic AI</span></div>
+  <div class="sp"></div>
+  <div class="savestate" id="savestate" aria-live="polite"><i></i><span>Answers save automatically</span></div>
+  <button class="btn hide-s" data-act="download" title="Download a backup file of every answer">Download my workbook</button>
+  <button class="btn hide-s" data-act="load" title="Load a backup file you downloaded earlier">Load</button>
+  <a class="btn hide-s" href="my-workbook.html">My Workbook</a>
+  <a class="btn solid" href="../index.html">Course hub</a>
+</div>
+<div class="warnbar" id="warnbar">This browser is not saving your answers (private window or storage blocked). Use “Download my workbook” before you close this page, or reopen in a normal window.</div>
+
+<header class="mhero" style="background-image:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.72) 50%,rgba(0,0,0,.3) 100%),url('../assets/img/m3-hero.jpg')">
+  <div class="in">
+    <div class="num">3</div>
+    <div>
+      <div class="day">Module 3 · Day one · 12.05 – 13.05</div>
+      <h1>Safe Deployment of AI</h1>
+      <div class="meta"><span>Workbook pages 23–29</span><span>4 workbook activities</span><span>2 interactive activities · 2 extras</span><span>5-minute explainer video</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="rail">
+    <div class="prog" id="prog"><span>Answers completed: <b>0 of 23</b></span><div class="track"><div class="fill"></div></div></div>
+    <nav aria-label="In this module">
+      <h4>In this module</h4>
+      <a href="#what">What is a decision boundary?</a><a href="#modes">Three modes of delegation</a><a href="#types">Five decision types</a><a href="#criteria">Six delegation criteria</a><a href="#tiers">Deployment tiers</a><a href="#nondelegable">Non-delegable decisions</a><a href="#drawline">Draw the line</a><a href="#takeaways">Key takeaways</a>
+      <a href="#extras">Extras and cheat sheets</a>
+      <a class="vid" href="#video">▶ Explainer video</a>
+    </nav>
+  </aside>
+
+  <main class="wb" id="workbook">
+  <section id="what">
+    <span class="pg" data-pg="23">Workbook p. 23</span>
+    <p>This module gives you a practical framework for decision boundaries: defined limits on what an AI system can decide, recommend or action within a workflow.</p>
+    <h2>What is a decision boundary?</h2>
+    <p>A decision boundary is a defined limit on what an AI system can decide, recommend, or action within a workflow. It answers three questions for every step in an agentic workflow:</p>
+    <ol class="lit">
+      <li>1. What can the AI do on its own?</li>
+      <li>2. What does it need human approval for?</li>
+      <li>3. What does it not touch at all?</li>
+    </ol>
+    <p>Boundaries fail quietly. In the onboarding system, the agent marks a manager as ready when they have not responded to the checklist, and it has done this across 200 previous onboardings. Nobody designed that behaviour. It emerged from a default. The AI was authorised to send the checklist. It was never clearly authorised to treat silence as confirmation. Someone should have defined the boundary: non-response for more than 48 hours triggers an escalation to HR, it does not count as readiness confirmation.</p>
+    <div class="act">
+      <h3>Activity: Unclear decision boundaries</h3>
+      <p>What do you think goes wrong when boundaries are not clearly defined? Share your answer.</p>
+      <div class="field"><textarea rows="3" data-capture="p23.f1" aria-label="What goes wrong when boundaries are not clearly defined"></textarea><span class="saved" data-x>Saved</span></div>
+    </div>
+    <span class="pg" data-pg="24">Workbook p. 24</span>
+    <p>Without clear boundaries, three things tend to happen:</p>
+    <ol class="lit">
+      <li>1. Over-delegation (the AI takes actions it was not equipped to handle)</li>
+      <li>2. Under-delegation (humans review decisions that do not need their attention, creating conditions for automation bias)</li>
+      <li>3. Boundary drift (the boundaries shift quietly as the system evolves)</li>
+    </ol>
+    <div class="callout">In practice this means boundary drift looks like a system that started by routing complaints and is now making resolution decisions nobody explicitly authorised.</div>
+    <div data-x><div class="xtag">Interactive · spot the drift</div><div class="launch">
+      <a class="lcard alt" href="#" data-launch="m3-boundary-drift"><div class="tag">Story</div><h4>Boundary Drift Detector</h4><p>An AI’s remit quietly expands over six months. Tap the moment it drifted. Most people miss it.</p><div class="go">Launch →</div></a>
+    </div></div>
+  </section>
+
+  <section id="modes">
+    <h2>Three modes of delegation</h2>
+    <p>When planning a decision boundary you are considering one of three defined limits:</p>
+    <table class="wbt">
+      <tr><th style="width:34%">Mode</th><th>When to use it</th></tr>
+      <tr><td class="rh">1. AI decides and acts</td><td>Routine, structured decisions. Low stakes. Easily reversible. Full audit trail.</td></tr>
+      <tr><td class="rh">2. AI recommends, human approves</td><td>Context matters. Stakes are higher. Decision affects people directly.</td></tr>
+      <tr><td class="rh">3. Human decides, AI supports</td><td>High-stakes, ethically sensitive or legally significant. AI gathers information, human makes the call.</td></tr>
+    </table>
+  </section>
+
+  <section id="types">
+    <span class="pg" data-pg="25">Workbook p. 25</span>
+    <h2>Decision frameworks</h2>
+    <h3>Five decision types</h3>
+    <p>With any step in a workflow, classify the type of decision to decide how much authority to delegate.</p>
+    <table class="wbt">
+      <tr><th>Decision type</th><th>What it looks like</th><th>Appropriate delegation</th></tr>
+      <tr><td class="rh">Routine and low risk</td><td>Predictable, structured, same answer every time. Easily reversible.</td><td>AI decides and acts.</td></tr>
+      <tr><td class="rh">Procedural</td><td>Follows clear rules but requires reading the situation to apply them correctly.</td><td>AI decides with monitoring.</td></tr>
+      <tr><td class="rh">Context-dependent</td><td>The right answer depends on circumstances not fully captured in the rules.</td><td>AI recommends, human approves.</td></tr>
+      <tr><td class="rh">High-stakes and high-impact</td><td>Significant consequences if wrong. Affects people, finances or compliance.</td><td>Human decides with AI support.</td></tr>
+      <tr><td class="rh">Ethical and judgement-based</td><td>Requires values, empathy, legal obligation or professional accountability.</td><td>Human decides. Always.</td></tr>
+    </table>
+    <div class="act">
+      <h3>Activity: Choose a decision/type</h3>
+      <p>Write down a decision or task from your own work that you would classify as context-dependent or higher and why.</p>
+      <p class="q">My chosen decision or task:</p>
+      <div class="field"><textarea rows="3" data-capture="p25.f1" aria-label="My chosen decision or task"></textarea><span class="saved" data-x>Saved</span></div>
+      <span class="pg" data-pg="26">Workbook p. 26</span>
+      <p class="q">Why I classified it as context-dependent or higher:</p>
+      <div class="field"><textarea rows="3" data-capture="p26.f1" aria-label="Why I classified it as context-dependent or higher"></textarea><span class="saved" data-x>Saved</span></div>
+      <div class="callout">Choose a workflow you personally work within, not a large process you oversee from a distance. Aim for five to eight steps. Good examples include an approval process, a reporting cycle, a customer query handling process or a staff onboarding task.</div>
+    </div>
+  </section>
+
+  <section id="criteria">
+    <h2>Six delegation criteria</h2>
+    <p>For any decision you are considering delegating, ask these questions. The more answers that suggest caution, the more human involvement the decision needs.</p>
+    <table class="wbt">
+      <tr><th style="width:30%">Criterion</th><th>The question to ask</th></tr>
+      <tr><td class="rh">Reversibility</td><td>If the AI gets this wrong, how hard is it to undo?</td></tr>
+      <tr><td class="rh">Stakes</td><td>What is the cost of an error?</td></tr>
+      <tr><td class="rh">Ambiguity</td><td>How clear is the right answer?</td></tr>
+      <tr><td class="rh">Regulatory exposure</td><td>Are there legal or compliance obligations attached to this decision?</td></tr>
+      <tr><td class="rh">Data sensitivity</td><td>Whose data is involved and what could go wrong with it?</td></tr>
+      <tr><td class="rh">Stakeholder impact</td><td>Who is affected if this goes wrong?</td></tr>
+    </table>
+  </section>
+
+  <section id="tiers">
+    <h3>From criteria to deployment tiers</h3>
+    <p>Deploy at tier 1, gather evidence and revaluate when the system has earned it.</p>
+    <span class="pg" data-pg="27">Workbook p. 27</span>
+    <table class="wbt">
+      <tr><th>Tier</th><th>What it means</th><th>When to use it</th></tr>
+      <tr><td class="rh">Tier 1: Supervised</td><td>Human approves every action before it is taken.</td><td>High-stakes, sensitive data, regulatory exposure, hard to reverse, or new deployment. Start here by default.</td></tr>
+      <tr><td class="rh">Tier 2: Constrained</td><td>AI acts within pre-approved boundaries. Human intervention for anything outside.</td><td>Task is well understood, boundary conditions clearly defined, monitoring in place, Tier 1 track record established.</td></tr>
+      <tr><td class="rh">Tier 3: Autonomous</td><td>AI acts independently within defined limits. High monitoring, regular audit.</td><td>Routine and low-stakes, errors easily reversible, strong track record, full governance controls including drift monitoring operational.</td></tr>
+    </table>
+  </section>
+
+  <section id="nondelegable">
+    <h2>Non-delegable decisions</h2>
+    <div class="act">
+      <h3>Activity: Non-delegable decisions</h3>
+      <p>What is one decision in your own area that you would be uncomfortable delegating to an AI, regardless of how capable the system was?</p>
+      <div class="field"><textarea rows="3" data-capture="p27.f1" aria-label="A decision you would be uncomfortable delegating to an AI"></textarea><span class="saved" data-x>Saved</span></div>
+    </div>
+    <p>Some decisions cannot be delegated to an AI system. Not because the technology is not capable, but because the nature of the decision requires a human to be responsible for it in a way that cannot be substituted.</p>
+    <table class="wbt">
+      <tr><th style="width:26%">Category</th><th>What it includes</th></tr>
+      <tr><td class="rh">Statutory decisions</td><td>Decisions required by law to be made by a specific person or role. Employment termination in some jurisdictions. Regulatory submissions. Financial sign-offs above certain thresholds.</td></tr>
+      <tr><td class="rh"><span class="pg inl" data-pg="28">p. 28</span>Fiduciary and professional obligations</td><td>Decisions where a person has a duty of care or a professional obligation. Medical treatment. Legal advice. Financial planning. The obligation runs to the person, not to the process.</td></tr>
+      <tr><td class="rh">Ethical red lines</td><td>Decisions affecting vulnerable people, involving discrimination risk, or where fairness and human dignity are at stake. Hiring decisions. Access to services. Disciplinary action.</td></tr>
+    </table>
+    <div class="callout">Accountability does not transfer to agentic AI. The organisation that deploys the system is accountable for what it does. Documenting decision boundaries is how you demonstrate that the AI acted within its authority.</div>
+  </section>
+
+  <section id="drawline">
+    <div class="act">
+      <h3>Activity: Draw the line</h3>
+      <p>Using the onboarding system example from the module 1 activity ‘What would you change’, apply the decision boundary framework to the six design decisions.</p>
+      <p>For each of the six steps:</p>
+      <ol class="lit">
+        <li>1. Classify the decision type (routine, procedural, context-dependent, high-stakes or ethical).</li>
+        <li>2. Determine the appropriate delegation mode (AI acts, AI recommends or human decides).</li>
+        <li>3. Of all six steps, decide which one needs the most urgent boundary condition documented, and what should that boundary be?</li>
+      </ol>
+      <div data-x><div class="recall" data-rows="[[&quot;System access&quot;, &quot;{p15.f01} · {p15.f02}&quot;], [&quot;Welcome email&quot;, &quot;{p15.f03} · {p15.f04}&quot;], [&quot;Training assignment&quot;, &quot;{p15.f05} · {p15.f06}&quot;], [&quot;Manager readiness&quot;, &quot;{p15.f07} · {p15.f08}&quot;], [&quot;Day one issues&quot;, &quot;{p15.f09} · {p15.f10}&quot;], [&quot;Escalation&quot;, &quot;{p15.f11} · {p15.f12}&quot;]]"><div class="xtag">Your earlier answers · Module 1 · What would you change?</div><h4>Your review of the six design decisions</h4><div class="rbody"></div><a class="rlink" href="module-1.html#gradient">Go to Module 1 · What would you change? →</a></div></div>
+      <table class="wbt form">
+        <tr><th style="width:17%">Step</th><th style="width:23%">Decision type</th><th style="width:24%">Delegation mode</th><th>Boundary condition to document</th></tr>
+        <tr><td class="rh">System access</td><td data-th="Decision type"><select data-capture="p28.f01" aria-label="System access: decision type"><option value="">Choose…</option><option>routine</option><option>procedural</option><option>context-dependent</option><option>high-stakes</option><option>ethical</option></select></td><td data-th="Delegation mode"><select data-capture="p28.f02" aria-label="System access: delegation mode"><option value="">Choose…</option><option>AI acts</option><option>AI recommends</option><option>human decides</option></select></td><td data-th="Boundary condition to document"><div class="field"><textarea rows="2" data-capture="p28.f03" aria-label="System access: boundary condition to document"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">Welcome email</td><td data-th="Decision type"><select data-capture="p28.f04" aria-label="Welcome email: decision type"><option value="">Choose…</option><option>routine</option><option>procedural</option><option>context-dependent</option><option>high-stakes</option><option>ethical</option></select></td><td data-th="Delegation mode"><select data-capture="p28.f05" aria-label="Welcome email: delegation mode"><option value="">Choose…</option><option>AI acts</option><option>AI recommends</option><option>human decides</option></select></td><td data-th="Boundary condition to document"><div class="field"><textarea rows="2" data-capture="p28.f06" aria-label="Welcome email: boundary condition to document"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">Training assignment</td><td data-th="Decision type"><select data-capture="p28.f07" aria-label="Training assignment: decision type"><option value="">Choose…</option><option>routine</option><option>procedural</option><option>context-dependent</option><option>high-stakes</option><option>ethical</option></select></td><td data-th="Delegation mode"><select data-capture="p28.f08" aria-label="Training assignment: delegation mode"><option value="">Choose…</option><option>AI acts</option><option>AI recommends</option><option>human decides</option></select></td><td data-th="Boundary condition to document"><div class="field"><textarea rows="2" data-capture="p28.f09" aria-label="Training assignment: boundary condition to document"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">Manager readiness</td><td data-th="Decision type"><select data-capture="p28.f10" aria-label="Manager readiness: decision type"><option value="">Choose…</option><option>routine</option><option>procedural</option><option>context-dependent</option><option>high-stakes</option><option>ethical</option></select></td><td data-th="Delegation mode"><select data-capture="p28.f11" aria-label="Manager readiness: delegation mode"><option value="">Choose…</option><option>AI acts</option><option>AI recommends</option><option>human decides</option></select></td><td data-th="Boundary condition to document"><div class="field"><textarea rows="2" data-capture="p28.f12" aria-label="Manager readiness: boundary condition to document"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh"><span class="pg inl" data-pg="29">p. 29</span>Day one issues</td><td data-th="Decision type"><select data-capture="p29.f1" aria-label="Day one issues: decision type"><option value="">Choose…</option><option>routine</option><option>procedural</option><option>context-dependent</option><option>high-stakes</option><option>ethical</option></select></td><td data-th="Delegation mode"><select data-capture="p29.f2" aria-label="Day one issues: delegation mode"><option value="">Choose…</option><option>AI acts</option><option>AI recommends</option><option>human decides</option></select></td><td data-th="Boundary condition to document"><div class="field"><textarea rows="2" data-capture="p29.f3" aria-label="Day one issues: boundary condition to document"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">Escalation triggers</td><td data-th="Decision type"><select data-capture="p29.f4" aria-label="Escalation triggers: decision type"><option value="">Choose…</option><option>routine</option><option>procedural</option><option>context-dependent</option><option>high-stakes</option><option>ethical</option></select></td><td data-th="Delegation mode"><select data-capture="p29.f5" aria-label="Escalation triggers: delegation mode"><option value="">Choose…</option><option>AI acts</option><option>AI recommends</option><option>human decides</option></select></td><td data-th="Boundary condition to document"><div class="field"><textarea rows="2" data-capture="p29.f6" aria-label="Escalation triggers: boundary condition to document"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+      </table>
+      <p class="q">What is the one boundary this system currently lacks that would have the most impact on its trustworthiness?</p>
+      <div class="field"><textarea rows="3" data-capture="p29.f7" aria-label="The one boundary this system currently lacks"></textarea><span class="saved" data-x>Saved</span></div>
+    </div>
+    <div data-x><div class="xtag">Interactive · practise the call</div><div class="launch">
+      <a class="lcard " href="#" data-launch="m3-draw-the-line"><div class="tag">Sorting game</div><h4>Draw the Line</h4><p>Drag decision cards into “AI decides”, “AI recommends” or “human only”, with instant feedback.</p><div class="go">Launch →</div></a>
+    </div></div>
+  </section>
+
+  <section id="takeaways">
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>A decision boundary defines where AI authority ends and human authority begins. It is a design decision, not a technical setting.</li>
+      <li>Five decision types: routine, procedural, context-dependent, high-stakes and ethical. The type determines the appropriate delegation mode.</li>
+      <li>Accountability cannot be transferred to AI. The person or organisation that deploys the system is accountable for what it does, within and beyond its documented boundaries.</li>
+      <li>Non-delegable decisions exist in every organisation. Statutory obligations, fiduciary duties and ethical red lines must stay with humans regardless of AI capability.</li>
+    </ul>
+  </section>
+
+  <div data-x>
+    <section class="xband" id="extras">
+      <div class="xtag">Extras · optional, self-paced</div>
+      <h2>Games for Module 3</h2>
+      <div class="launch"><a class="lcard extra" href="#" data-launch="m3-x-hold-the-line"><div class="tag">Extra · Pressure test</div><h4>Hold the Line</h4><p>Sign the agent’s boundary, then survive one working week of very reasonable exceptions. The drift meter is watching.</p><div class="go">Launch →</div></a><a class="lcard extra" href="#" data-launch="m3-x-who-decides"><div class="tag">Extra · Case compare</div><h4>Who Decides?</h4><p>Six industries, six decisions: classify the type, set the AI’s authority, and find the one that can’t be delegated at all.</p><div class="go">Launch →</div></a></div>
+      <h2 style="margin-top:8px">Cheat sheets for Module 3</h2>
+      <div class="sheets"><button data-sheet="../cheatsheets/the-decision-boundary-map.jpg"><img loading="lazy" src="../cheatsheets/the-decision-boundary-map.jpg" alt=""><span>The Decision Boundary Map</span></button><button data-sheet="../cheatsheets/the-five-decision-types.jpg"><img loading="lazy" src="../cheatsheets/the-five-decision-types.jpg" alt=""><span>The Five Decision Types</span></button><button data-sheet="../cheatsheets/the-six-delegation-questions.jpg"><img loading="lazy" src="../cheatsheets/the-six-delegation-questions.jpg" alt=""><span>The Six Delegation Questions</span></button><button data-sheet="../cheatsheets/supervised-constrained-or-autonomous.jpg"><img loading="lazy" src="../cheatsheets/supervised-constrained-or-autonomous.jpg" alt=""><span>Supervised, Constrained or Autonomous?</span></button></div>
+    </section>
+
+    <section class="video" id="video">
+      <div class="xtag" style="color:#53DFCB">Explainer video · 4 min 52 sec</div>
+      <h2>Module 3 recap: Safe Deployment of AI</h2>
+      <p>Watch this once you have finished the module. It recaps the key ideas and leads into Module 4.</p>
+      <video controls preload="none" playsinline poster="../videos/module-3-poster.jpg">
+        <source src="../videos/module-3-explainer.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/module-3-explainer.vtt" srclang="en" label="English">
+        Your browser cannot play this video.
+      </video>
+    </section>
+
+    <section class="backup">
+      <div class="xtag">Keep your work safe</div>
+      <h2>Your answers are saved in this browser</h2>
+      <p>They will still be here tomorrow if you come back on the same device and browser. If you might use a different device, or your browser clears its data, download a backup now and load it on day two.</p>
+      <div class="row"><button class="btn dark" data-act="download">Download my workbook</button><button class="btn dark" data-act="load">Load a saved workbook</button></div>
+    </section>
+
+    <div class="pager"><a class="btn dark" href="module-2.html">← Module 2: Understanding Agentic AI Risks</a><a class="btn dark" href="module-4.html">Module 4: Determining Tasks &amp; Decisions →</a></div>
+  </div>
+
+  </main>
+</div>
+
+<script src="../assets/js/manifest.js"></script>
+<script src="../assets/js/workbook.js"></script>
+<script src="../assets/js/glossary.js"></script>
+<script src="../assets/js/glossary-ui.js"></script>
+</body>
+</html>

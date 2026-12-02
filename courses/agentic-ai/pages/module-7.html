@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<script>(function(){var k="aim_access_agentic-ai";try{if(sessionStorage.getItem(k)==="granted")return;}catch(e){}location.replace("../../../index.html?course=agentic-ai");})();</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 7: Governance · Workbook · Designing Workflows for Agentic AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/workbook.css">
+</head>
+<body data-page="module-7">
+
+<div class="bar">
+  <a href="../index.html" aria-label="Back to the course hub"><img src="../assets/img/aim-logo-white.png" alt="AIM"></a>
+  <div class="ttl"><b>Interactive workbook</b><span>Designing Workflows for Agentic AI</span></div>
+  <div class="sp"></div>
+  <div class="savestate" id="savestate" aria-live="polite"><i></i><span>Answers save automatically</span></div>
+  <button class="btn hide-s" data-act="download" title="Download a backup file of every answer">Download my workbook</button>
+  <button class="btn hide-s" data-act="load" title="Load a backup file you downloaded earlier">Load</button>
+  <a class="btn hide-s" href="my-workbook.html">My Workbook</a>
+  <a class="btn solid" href="../index.html">Course hub</a>
+</div>
+<div class="warnbar" id="warnbar">This browser is not saving your answers (private window or storage blocked). Use “Download my workbook” before you close this page, or reopen in a normal window.</div>
+
+<header class="mhero" style="background-image:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.72) 50%,rgba(0,0,0,.3) 100%),url('../assets/img/m7-hero.jpg')">
+  <div class="in">
+    <div class="num">7</div>
+    <div>
+      <div class="day">Module 7 · Day two · 13.00 – 14.00</div>
+      <h1>Governance</h1>
+      <div class="meta"><span>Workbook pages 51–55</span><span>2 workbook activities</span><span>2 interactive activities · 2 extras</span><span>5-minute explainer video</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="rail">
+    <div class="prog" id="prog"><span>Answers completed: <b>0 of 14</b></span><div class="track"><div class="fill"></div></div></div>
+    <nav aria-label="In this module">
+      <h4>In this module</h4>
+      <a href="#living">Living governance system</a><a href="#guardrails">Six types of guardrails</a><a href="#accountability">Accountability</a><a href="#selfassess">Governance self-assessment</a><a href="#takeaways">Key takeaways</a>
+      <a href="#extras">Extras and cheat sheets</a>
+      <a class="vid" href="#video">▶ Explainer video</a>
+    </nav>
+  </aside>
+
+  <main class="wb" id="workbook">
+  <section id="living">
+    <span class="pg" data-pg="51">Workbook p. 51</span>
+    <p>Governance is not a static document. It is a living system of roles, processes and accountability structures that evolves with the AI it governs.</p>
+    <h2>Living governance system</h2>
+    <div class="act">
+      <h3>Activity: Living governance systems</h3>
+      <p>Score your organisation on a scale of 1 – 3 for each component:</p>
+      <ol class="lit">
+        <li>1. Absent or ad hoc</li>
+        <li>2. Partially in place</li>
+        <li>3. Documented and operating.</li>
+      </ol>
+      <p>In practice this means a named person reviews agentic AI system performance on a schedule, not just when something goes wrong.</p>
+      <table class="wbt form">
+        <tr><th style="width:26%">Component</th><th>What it means</th><th style="width:13%">Score</th></tr>
+        <tr><td class="rh">Documented decision logic</td><td>Every significant AI decision is documented: what the AI can do, what it cannot, who approved the boundary and when it was last reviewed.</td><td data-th="Score"><select data-capture="p51.f1" aria-label="Documented decision logic: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+        <tr><td class="rh">Clear roles and responsibilities</td><td>Named individuals own specific governance functions. Not teams; people.</td><td data-th="Score"><select data-capture="p51.f2" aria-label="Clear roles and responsibilities: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+        <tr><td class="rh">Approval processes</td><td>A defined pathway from AI idea to deployment, including who reviews it and what can block or pause it.</td><td data-th="Score"><select data-capture="p51.f3" aria-label="Approval processes: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+        <tr><td class="rh">Monitoring and review cadence</td><td>Scheduled, proactive reviews of system performance against original intent. Not just when something goes wrong.</td><td data-th="Score"><select data-capture="p51.f4" aria-label="Monitoring and review cadence: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+        <tr><td class="rh"><span class="pg inl" data-pg="52">p. 52</span>Risk escalation paths</td><td>When something unusual is detected, a clear path to the right person with the right information within a defined time frame.</td><td data-th="Score"><select data-capture="p52.f1" aria-label="Risk escalation paths: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+        <tr><td class="rh">Governance documentation and evidence</td><td>A record that governance is happening: review outputs, incident logs, audit findings.</td><td data-th="Score"><select data-capture="p52.f2" aria-label="Governance documentation and evidence: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="guardrails">
+    <h2>Six types of guardrails</h2>
+    <p>Guardrails are the constraints and controls built into an AI system to keep it operating within its intended boundaries. Effective governance has all six governance types covering the full lifecycle of an agentic system.</p>
+    <table class="wbt">
+      <tr><th>Guardrail type</th><th>What it controls</th><th>Example</th></tr>
+      <tr><td class="rh">Input</td><td>What data and instructions the AI can receive.</td><td>Data quality checks. Filtering sensitive data before processing. Blocking out-of-scope prompts.</td></tr>
+      <tr><td class="rh">Decision and behavioural</td><td>What choices the AI can make and how it reasons.</td><td>Human approval above a confidence threshold. Blocking high-risk decision pathways.</td></tr>
+      <tr><td class="rh">Execution and tool-use</td><td>What actions the AI can take and which systems it can interact with.</td><td>Limiting API access. Requiring confirmation before external communications.</td></tr>
+      <tr><td class="rh">Output</td><td>What the AI can produce and send.</td><td>Reviewing generated communications. Flagging outputs outside expected parameters.</td></tr>
+      <tr><td class="rh"><span class="pg inl" data-pg="53">p. 53</span>Governance and monitoring</td><td>The oversight mechanisms operating continuously after deployment.</td><td>Anomaly detection. Scheduled sampling. Audit trails. Regular reporting to governance function.</td></tr>
+      <tr><td class="rh">Architectural and infrastructure</td><td>Technical constraints built into the system design.</td><td>Role-based access controls. Logging that cannot be disabled by the AI. Failover to human control.</td></tr>
+    </table>
+    <div class="callout">Most governance effort goes into output review. The gaps are usually in input controls, monitoring cadence and architectural constraints designed before deployment.</div>
+    <div data-x><div class="xtag">Interactive · which control would have caught it?</div><div class="launch">
+      <a class="lcard alt" href="#" data-launch="m7-guardrail-match"><div class="tag">Matching game</div><h4>Guardrail Match</h4><p>Match six guardrail types to real incidents against the clock. Which control would have caught it?</p><div class="go">Launch →</div></a>
+    </div></div>
+  </section>
+
+  <section id="accountability">
+    <h2>Accountability</h2>
+    <table class="wbt">
+      <tr><th style="width:26%">Level</th><th>What it requires</th></tr>
+      <tr><td class="rh">Individual accountability</td><td>A named person for each governance function. Clear documentation of what they are responsible for. Authority to act and a path to escalate.</td></tr>
+      <tr><td class="rh">Organisational accountability</td><td>Governance that reflects the organisation’s actual values and risk appetite, not a copied template. Policies that address the specific AI use cases in the portfolio.</td></tr>
+    </table>
+    <div class="callout">Governance copied from a template is not governance. Ask yourself, would the people most affected by your AI systems recognise the governance framework as fair and specific to their context?</div>
+  </section>
+
+  <section id="selfassess">
+    <span class="pg" data-pg="54">Workbook p. 54</span>
+    <div class="act">
+      <h3>Activity: Governance self-assessment</h3>
+      <p>For each component, rate your organisation:</p>
+      <ol class="lit">
+        <li>1 = absent or ad hoc</li>
+        <li>2 = partially in place</li>
+        <li>3 = documented and operating</li>
+      </ol>
+      <table class="wbt form">
+        <tr><th style="width:6%">#</th><th>Question to ask</th><th>What to consider</th><th style="width:14%">Score 1-3</th></tr>
+        <tr><td class="rh n">1</td><td>Do we have clear policies guiding AI development and use?</td><td>Do teams know what AI can and cannot do in each context?</td><td data-th="Score 1-3"><select data-capture="p54.f1" aria-label="Question 1: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+        <tr><td class="rh n">2</td><td>Do teams know who approves AI use cases and AI-related decisions?</td><td>Is there a defined pathway from AI idea to deployment?</td><td data-th="Score 1-3"><select data-capture="p54.f2" aria-label="Question 2: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+        <tr><td class="rh n">3</td><td>Are success and risk metrics documented for each AI project?</td><td>Do we know what good performance looks like and what signals a problem?</td><td data-th="Score 1-3"><select data-capture="p54.f3" aria-label="Question 3: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+        <tr><td class="rh n">4</td><td>Do we have monitoring processes in place?</td><td>Are these proactive and scheduled, or reactive and incident-triggered?</td><td data-th="Score 1-3"><select data-capture="p54.f4" aria-label="Question 4: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+        <tr><td class="rh n">5</td><td>Does our governance reflect our values, or is it copied and generic?</td><td>Would the people affected by our AI systems recognise it as fair?</td><td data-th="Score 1-3"><select data-capture="p54.f5" aria-label="Question 5: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+        <tr><td class="rh n">6</td><td>Can we name the person accountable for each significant governance function?</td><td>Are roles and responsibilities clearly defined across teams?</td><td data-th="Score 1-3"><select data-capture="p54.f6" aria-label="Question 6: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+      </table>
+      <p class="q">Write your two lowest-scoring areas and why they scored low.</p>
+      <div class="field"><textarea rows="3" data-capture="p54.f7" aria-label="Your two lowest-scoring areas and why"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">Based on your assessment, what is the one governance gap you would address first? (The one that would have the most leverage on everything else)</p>
+      <div class="field"><textarea rows="3" data-capture="p54.f8" aria-label="The one governance gap you would address first"></textarea><span class="saved" data-x>Saved</span></div>
+    </div>
+    <div data-x><div class="xtag">Interactive · see your weakest link</div><div class="launch">
+      <a class="lcard " href="#" data-launch="m7-governance-health-check"><div class="tag">Self-assessment</div><h4>Governance Health Check</h4><p>Rate your organisation on six components. A live radar chart reveals your weakest link.</p><div class="go">Launch →</div></a>
+    </div></div>
+    <span class="pg" data-pg="55">Workbook p. 55</span>
+    <div class="callout">Governance that works is understood by the people who operate it. The test: can the people closest to the AI systems tell you who is accountable and when the last review was?</div>
+  </section>
+
+  <section id="takeaways">
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>Governance is a living system, not a one-off approval. It requires documented decision logic, clear roles, approval processes, monitoring, escalation paths and evidence.</li>
+      <li>Six guardrail types cover the full lifecycle: input, decision and behavioural, execution and tool-use, output, governance and monitoring, and architectural.</li>
+      <li>Individual accountability means a named person owns each governance function. Organisational accountability means governance reflects values and risk appetite, not just regulatory minimum.</li>
+      <li>Governance that works is understood by the people who operate it. The single most reliable signal: can the people closest to the system tell you who is accountable and when the last review was?</li>
+    </ul>
+    <div class="callout">In practice individual accountability means before an agentic AI system goes live, you should be able to name the person who would be called at 9pm if it caused a significant problem.</div>
+  </section>
+
+  <div data-x>
+    <section class="xband" id="extras">
+      <div class="xtag">Extras · optional, self-paced</div>
+      <h2>Games for Module 7</h2>
+      <div class="launch"><a class="lcard extra" href="#" data-launch="m7-x-the-audit"><div class="tag">Extra · Detective</div><h4>The Audit</h4><p>A month of agent records that read beautifully. Four governance gaps are hiding in plain sight. Find and file them.</p><div class="go">Launch →</div></a><a class="lcard extra" href="#" data-launch="m7-x-guardrail-budget"><div class="tag">Extra · Strategy</div><h4>Guardrail Budget</h4><p>100 points, six guardrail types, a year of incidents. Something stays thin, and the year decides if you chose wisely.</p><div class="go">Launch →</div></a></div>
+      <h2 style="margin-top:8px">Cheat sheets for Module 7</h2>
+      <div class="sheets"><button data-sheet="../cheatsheets/governance-is-a-living-system.jpg"><img loading="lazy" src="../cheatsheets/governance-is-a-living-system.jpg" alt=""><span>Governance Is a Living System</span></button><button data-sheet="../cheatsheets/the-six-guardrails-of-agentic-ai.jpg"><img loading="lazy" src="../cheatsheets/the-six-guardrails-of-agentic-ai.jpg" alt=""><span>The Six Guardrails of Agentic AI</span></button><button data-sheet="../cheatsheets/who-owns-ai-at-scale.jpg"><img loading="lazy" src="../cheatsheets/who-owns-ai-at-scale.jpg" alt=""><span>Who Owns AI at Scale?</span></button><button data-sheet="../cheatsheets/the-ai-governance-health-check.jpg"><img loading="lazy" src="../cheatsheets/the-ai-governance-health-check.jpg" alt=""><span>The AI Governance Health Check</span></button></div>
+    </section>
+
+    <section class="video" id="video">
+      <div class="xtag" style="color:#53DFCB">Explainer video · 4 min 7 sec</div>
+      <h2>Module 7 recap: Governance</h2>
+      <p>Watch this once you have finished the module. It recaps the key ideas and leads into Module 8.</p>
+      <video controls preload="none" playsinline poster="../videos/module-7-poster.jpg">
+        <source src="../videos/module-7-explainer.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/module-7-explainer.vtt" srclang="en" label="English">
+        Your browser cannot play this video.
+      </video>
+    </section>
+
+    <section class="backup">
+      <div class="xtag">Keep your work safe</div>
+      <h2>Your answers are saved in this browser</h2>
+      <p>They will still be here tomorrow if you come back on the same device and browser. If you might use a different device, or your browser clears its data, download a backup now and load it on day two.</p>
+      <div class="row"><button class="btn dark" data-act="download">Download my workbook</button><button class="btn dark" data-act="load">Load a saved workbook</button></div>
+    </section>
+
+    <div class="pager"><a class="btn dark" href="module-6.html">← Module 6: Intervention for Accountability</a><a class="btn dark" href="module-8.html">Module 8: From Pilots to Workflows →</a></div>
+  </div>
+
+  </main>
+</div>
+
+<script src="../assets/js/manifest.js"></script>
+<script src="../assets/js/workbook.js"></script>
+<script src="../assets/js/glossary.js"></script>
+<script src="../assets/js/glossary-ui.js"></script>
+</body>
+</html>

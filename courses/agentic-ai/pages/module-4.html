@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<script>(function(){var k="aim_access_agentic-ai";try{if(sessionStorage.getItem(k)==="granted")return;}catch(e){}location.replace("../../../index.html?course=agentic-ai");})();</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 4: Determining Tasks &amp; Decisions · Workbook · Designing Workflows for Agentic AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/workbook.css">
+</head>
+<body data-page="module-4">
+
+<div class="bar">
+  <a href="../index.html" aria-label="Back to the course hub"><img src="../assets/img/aim-logo-white.png" alt="AIM"></a>
+  <div class="ttl"><b>Interactive workbook</b><span>Designing Workflows for Agentic AI</span></div>
+  <div class="sp"></div>
+  <div class="savestate" id="savestate" aria-live="polite"><i></i><span>Answers save automatically</span></div>
+  <button class="btn hide-s" data-act="download" title="Download a backup file of every answer">Download my workbook</button>
+  <button class="btn hide-s" data-act="load" title="Load a backup file you downloaded earlier">Load</button>
+  <a class="btn hide-s" href="my-workbook.html">My Workbook</a>
+  <a class="btn solid" href="../index.html">Course hub</a>
+</div>
+<div class="warnbar" id="warnbar">This browser is not saving your answers (private window or storage blocked). Use “Download my workbook” before you close this page, or reopen in a normal window.</div>
+
+<header class="mhero" style="background-image:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.72) 50%,rgba(0,0,0,.3) 100%),url('../assets/img/m4-hero.jpg')">
+  <div class="in">
+    <div class="num">4</div>
+    <div>
+      <div class="day">Module 4 · Day one · 13.50 – 14.50</div>
+      <h1>Determining Tasks &amp; Decisions</h1>
+      <div class="meta"><span>Workbook pages 30–36</span><span>4 workbook activities</span><span>2 interactive activities · 2 extras</span><span>5-minute explainer video</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="rail">
+    <div class="prog" id="prog"><span>Answers completed: <b>0 of 16</b></span><div class="track"><div class="fill"></div></div></div>
+    <nav aria-label="In this module">
+      <h4>In this module</h4>
+      <a href="#tasks">Tasks versus decisions</a><a href="#four">Four categories</a><a href="#fivep">The 5P delegation framework</a><a href="#graduated">Graduated autonomy</a><a href="#conditional">Conditional autonomy</a><a href="#apply">Apply the frameworks</a><a href="#takeaways">Key takeaways</a>
+      <a href="#extras">Extras and cheat sheets</a>
+      <a class="vid" href="#video">▶ Explainer video</a>
+    </nav>
+  </aside>
+
+  <main class="wb" id="workbook">
+  <section id="tasks">
+    <span class="pg" data-pg="30">Workbook p. 30</span>
+    <p>This module gives you a structured method for working out what to delegate and how much autonomy to assign.</p>
+    <h2>Tasks versus decisions</h2>
+    <div class="act">
+      <h3>Activity: Types of tasks versus decisions</h3>
+      <p>Workflow tasks and decisions sound similar but they delegate differently. A task can be automated when the steps are clear; a decision requires judgement which cannot always be specified in advance.</p>
+      <p>For each of the three examples, decide if AI could handle it autonomously or if a person needs to be involved, and why.</p>
+      <div class="example">
+        <p>1. A system automatically sends a booking confirmation email when a customer completes a purchase.</p>
+        <div class="choice" data-x data-capture="x.m4.tvd.1" role="group" aria-label="Your call for example 1"><button data-val="ai">AI could handle it autonomously</button><button data-val="person">A person needs to be involved</button></div>
+        <div class="field"><textarea rows="3" data-capture="p30.f1" aria-label="Example 1: your answer and why"></textarea><span class="saved" data-x>Saved</span></div>
+      </div>
+      <div class="example">
+        <p>2. A system reviews an employee expense claim, flags anything above policy limits, and makes a recommendation on whether to approve.</p>
+        <div class="choice" data-x data-capture="x.m4.tvd.2" role="group" aria-label="Your call for example 2"><button data-val="ai">AI could handle it autonomously</button><button data-val="person">A person needs to be involved</button></div>
+        <div class="field"><textarea rows="3" data-capture="p30.f2" aria-label="Example 2: your answer and why"></textarea><span class="saved" data-x>Saved</span></div>
+      </div>
+      <span class="pg" data-pg="31">Workbook p. 31</span>
+      <div class="example">
+        <p>3. A system reviews a job application, scores the candidate against criteria, and decides whether to progress them to interview.</p>
+        <div class="choice" data-x data-capture="x.m4.tvd.3" role="group" aria-label="Your call for example 3"><button data-val="ai">AI could handle it autonomously</button><button data-val="person">A person needs to be involved</button></div>
+        <div class="field"><textarea rows="3" data-capture="p31.f1" aria-label="Example 3: your answer and why"></textarea><span class="saved" data-x>Saved</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="four">
+    <h2>Four categories</h2>
+    <p>A task is a defined unit of work with clear steps and a predictable outcome. A decision is a moment where judgement is required, depending on context, interpretation or values difficult to fully specify in a rule.</p>
+    <table class="wbt">
+      <tr><th>Type</th><th>What it means</th><th>AI delegation approach</th></tr>
+      <tr><td class="rh">Structured tasks</td><td>Defined inputs and outputs. Repeatable. Clear success criteria.</td><td>AI acts autonomously with monitoring and audit trail.</td></tr>
+      <tr><td class="rh">Rule-based decisions</td><td>Follows explicit criteria. Edge cases are rare and well-defined.</td><td>AI decides with human review of exceptions.</td></tr>
+      <tr><td class="rh">Judgement-dependent decisions</td><td>Context matters. Right answer varies by situation.</td><td>AI recommends, human decides.</td></tr>
+      <tr><td class="rh">Value and ethics-based decisions</td><td>Involves fairness, legal obligation or professional accountability.</td><td>Human decides. Always.</td></tr>
+    </table>
+  </section>
+
+  <section id="fivep">
+    <span class="pg" data-pg="32">Workbook p. 32</span>
+    <h2>The 5P delegation framework</h2>
+    <p>For any task or decision you are considering delegating, work through all five questions. The answers determine how much autonomy to assign and what constraints to put in place.</p>
+    <table class="wbt">
+      <tr><th>P</th><th>The question</th><th>What you are trying to surface</th></tr>
+      <tr><td class="rh">Purpose</td><td>What is the goal of this task, and what does a good outcome look like?</td><td>If you cannot define success, you cannot delegate safely.</td></tr>
+      <tr><td class="rh">Process</td><td>How is this task done today, and where does the variation sit?</td><td>Variation is where AI delegation gets complicated. If the process varies significantly by context, understand why before assigning autonomy.</td></tr>
+      <tr><td class="rh">People</td><td>Who does this task affect, and who is accountable for the outcome?</td><td>Accountability must be assigned to a named person before deployment. If the task affects customers, employees or third parties, the stakes of a failure are higher.</td></tr>
+      <tr><td class="rh">Performance</td><td>How will you know if this is working? What signals a problem?</td><td>If you cannot describe what a failure looks like, you will not detect it.</td></tr>
+      <tr><td class="rh">Protection</td><td>What are the risks if this goes wrong, and what constraints need to be in place?</td><td>Reversibility, stakes, regulatory exposure. The constraints you design here are the decision boundary in practice.</td></tr>
+    </table>
+    <div data-x><div class="xtag">Interactive · try it on your own task</div><div class="launch">
+      <a class="lcard " href="#" data-launch="m4-5p-wizard"><div class="tag">Wizard</div><h4>5P Delegation Wizard</h4><p>Assess a task from your own work through the five Ps and get a shareable delegation verdict.</p><div class="go">Launch →</div></a>
+    </div></div>
+  </section>
+
+  <section id="graduated">
+    <span class="pg" data-pg="33">Workbook p. 33</span>
+    <h2>Graduated autonomy</h2>
+    <p>Autonomy is not one setting. Each level of autonomy needs a matching review mechanism, and the mechanism matters as much as the level itself. Choosing a level without designing the review leaves the governance incomplete, no matter how sensible the level looks.</p>
+    <p>Take a customer complaint routing system. Running as act autonomously with audit, the system routes every complaint on its own and a manager reviews routing accuracy monthly. That works until a new product launches and the complaint types change. The system misroutes an unusual complaint type for three weeks before the monthly audit catches it. Running as act with notification instead, a daily accuracy report flags anything below a confidence threshold, and the new complaint type triggers an alert on day one. The only thing that changed between the two is the review mechanism, and it made three weeks of difference.</p>
+    <div class="act">
+      <h3>Activity: Graduating autonomy</h3>
+      <p>Think about a system in your own organisation that makes or assists with decisions. If that system started behaving unexpectedly today, how quickly would you know about it? And who would be responsible for fixing it?</p>
+      <div class="field"><textarea rows="3" data-capture="p33.f1" aria-label="How quickly would you know, and who would fix it"></textarea><span class="saved" data-x>Saved</span></div>
+    </div>
+    <p>There are five levels of autonomy, each requiring a different review mechanism. Choosing the level without designing the review is the most common implementation mistake.</p>
+    <table class="wbt">
+      <tr><th>Level</th><th>What it means</th><th>Required review mechanism</th></tr>
+      <tr><td class="rh">Advisory</td><td>AI surfaces information. Human initiates every action.</td><td>Human reviews AI output before any step is taken.</td></tr>
+      <tr><td class="rh"><span class="pg inl" data-pg="34">p. 34</span>Suggest and wait</td><td>AI recommends and waits for explicit human approval.</td><td>Approval mechanism documented. Time limit defined. What happens if no approval arrives specified.</td></tr>
+      <tr><td class="rh">Act with approval</td><td>AI acts but requires human sign-off at checkpoints.</td><td>Checkpoint triggers documented. Who approves defined. What happens if approval is not received specified.</td></tr>
+      <tr><td class="rh">Act with notification</td><td>AI acts autonomously and notifies a human after.</td><td>Notification is immediate and actionable. Override path clear. Audit trail complete.</td></tr>
+      <tr><td class="rh">Act autonomously with audit</td><td>AI acts without human involvement. Actions logged and reviewed.</td><td>Audit frequency defined. Sampling method documented. Drift monitoring in place.</td></tr>
+    </table>
+    <div class="callout">In conditional autonomy, the right level is not always fixed. Design the conditions under which the system drops to a higher level of human involvement before you deploy. That is what prevents boundary drift.</div>
+    <div data-x><div class="bridge">
+      <div class="xtag">Interactive note · not in the printed workbook</div>
+      <h4>How these five levels relate to the four in Module 1</h4>
+      <p>Module 1 introduced the autonomy gradient with four levels. The five levels here are the same dial described in more detail: the top setting is split in two, by how the review happens.</p>
+      <table class="wbt">
+        <tr><th>Module 1 · the autonomy gradient</th><th>Module 4 · graduated autonomy</th></tr>
+        <tr><td>AI assists a human</td><td>Advisory</td></tr>
+        <tr><td>AI recommends next actions</td><td>Suggest and wait</td></tr>
+        <tr><td>AI executes with approval at key points</td><td>Act with approval</td></tr>
+        <tr><td rowspan="2">AI executes end to end within set limits</td><td>Act with notification</td></tr>
+        <tr><td>Act autonomously with audit</td></tr>
+      </table>
+      <p>What Module 4 adds is the review mechanism each level requires. <a href="module-1.html#gradient">Look back at the Module 1 gradient →</a></p>
+    </div></div>
+    <div data-x><div class="xtag">Interactive · stress-test the levels</div><div class="launch">
+      <a class="lcard alt" href="#" data-launch="m4-autonomy-elevator"><div class="tag">Stress test</div><h4>The Autonomy Elevator</h4><p>Place scenarios on the five autonomy levels, then survive the ambiguity and stakes stress-tests.</p><div class="go">Launch →</div></a>
+    </div></div>
+  </section>
+
+  <section id="conditional">
+    <div class="act">
+      <h3>Activity: Conditional autonomy</h3>
+      <p>What would have to be true for you to want a person looking at a task rather than the system handling it automatically? Think of a specific example.</p>
+      <div class="field"><textarea rows="3" data-capture="p34.f1" aria-label="What would have to be true for you to want a person looking at a task"></textarea><span class="saved" data-x>Saved</span></div>
+    </div>
+  </section>
+
+  <section id="apply">
+    <div class="act">
+      <h3>Activity: Apply the 4 categories and 5P frameworks</h3>
+      <p class="q">What decision or task would like to test against the 5P framework?</p>
+      <div class="field"><textarea rows="3" data-capture="p34.f2" aria-label="The decision or task to test against the 5P framework"></textarea><span class="saved" data-x>Saved</span></div>
+      <span class="pg" data-pg="35">Workbook p. 35</span>
+      <p class="q">Which of the four categories does it fall into?</p>
+      <div class="field"><textarea rows="2" data-capture="p35.f1" aria-label="Which of the four categories it falls into"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">What is the one thing you are most uncertain about before delegating it?</p>
+      <div class="field"><textarea rows="3" data-capture="p35.f2" aria-label="What you are most uncertain about before delegating it"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">What are your answers to the 5P questions?</p>
+      <table class="wbt form">
+        <tr><th style="width:16%">P</th><th style="width:34%">The question</th><th>Your answer</th></tr>
+        <tr><td class="rh">Purpose</td><td>What is the goal of this task, and what does a good outcome look like?</td><td data-th="Your answer"><div class="field"><textarea rows="3" data-capture="p35.f3" aria-label="Purpose: your answer"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">Process</td><td>How is this task done today, and where does the variation sit?</td><td data-th="Your answer"><div class="field"><textarea rows="3" data-capture="p35.f4" aria-label="Process: your answer"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">People</td><td>Who does this task affect, and who is accountable for the outcome?</td><td data-th="Your answer"><div class="field"><textarea rows="3" data-capture="p35.f5" aria-label="People: your answer"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">Performance</td><td>How will you know if this is working? What signals a problem?</td><td data-th="Your answer"><div class="field"><textarea rows="3" data-capture="p35.f6" aria-label="Performance: your answer"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">Protection</td><td>What are the risks if this goes wrong, and what constraints need to be in place?</td><td data-th="Your answer"><div class="field"><textarea rows="3" data-capture="p35.f7" aria-label="Protection: your answer"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+      </table>
+      <p class="q">My review mechanism</p>
+      <p>Based on your 5P answers, which autonomy level have you chosen? Who will check the AI’s work at this level, what will they check, and how often?</p>
+      <span class="pg inl" data-pg="36">p. 36</span>
+      <div class="field"><textarea rows="3" data-capture="p36.f1" aria-label="My review mechanism"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">My escalation condition</p>
+      <p>Under what conditions should this system drop to a higher level of human involvement?</p>
+      <div class="field"><textarea rows="3" data-capture="p36.f2" aria-label="My escalation condition"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">If this system ran for a month without anyone checking it, how would you know whether it had been working well or not?</p>
+      <div class="field"><textarea rows="3" data-capture="p36.f3" aria-label="How you would know whether it had been working well"></textarea><span class="saved" data-x>Saved</span></div>
+    </div>
+  </section>
+
+  <section id="takeaways">
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>Tasks and decisions delegate differently. A task can be automated when the steps are clear. A decision requires judgement that cannot always be specified in advance.</li>
+      <li>The 5P framework surfaces what you need to know before delegating: Purpose, Process, People, Performance, Protection. Five questions that make the invisible risks visible.</li>
+      <li>Graduated autonomy means choosing the right level for each task and designing the conditions under which the level changes.</li>
+      <li>If you cannot define what a failure looks like before you deploy, you will not detect it when it happens.</li>
+    </ul>
+  </section>
+
+  <div data-x>
+    <section class="xband" id="extras">
+      <div class="xtag">Extras · optional, self-paced</div>
+      <h2>Games for Module 4</h2>
+      <div class="launch"><a class="lcard extra" href="#" data-launch="m4-x-task-teardown"><div class="tag">Extra · Builder</div><h4>Task Teardown</h4><p>Split one messy job into steps, tag each honestly, and watch a delegation heat map appear. PDF to take away.</p><div class="go">Launch →</div></a><a class="lcard extra" href="#" data-launch="m4-x-delegation-poker"><div class="tag">Extra · Poker</div><h4>Delegation Poker</h4><p>Commit an autonomy level before the panel shows its hand, then survive the round where the conditions change.</p><div class="go">Launch →</div></a></div>
+      <h2 style="margin-top:8px">Cheat sheets for Module 4</h2>
+      <div class="sheets"><button data-sheet="../cheatsheets/tasks-are-not-decisions.jpg"><img loading="lazy" src="../cheatsheets/tasks-are-not-decisions.jpg" alt=""><span>Tasks Are Not Decisions</span></button><button data-sheet="../cheatsheets/the-four-categories-of-ai-delegation.jpg"><img loading="lazy" src="../cheatsheets/the-four-categories-of-ai-delegation.jpg" alt=""><span>The Four Categories of AI Delegation</span></button><button data-sheet="../cheatsheets/the-5p-delegation-test.jpg"><img loading="lazy" src="../cheatsheets/the-5p-delegation-test.jpg" alt=""><span>The 5P Delegation Test</span></button><button data-sheet="../cheatsheets/the-graduated-autonomy-ladder.jpg"><img loading="lazy" src="../cheatsheets/the-graduated-autonomy-ladder.jpg" alt=""><span>The Graduated Autonomy Ladder</span></button></div>
+    </section>
+
+    <section class="video" id="video">
+      <div class="xtag" style="color:#53DFCB">Explainer video · 4 min 41 sec</div>
+      <h2>Module 4 recap: Determining Tasks &amp; Decisions</h2>
+      <p>Watch this once you have finished the module. It recaps the key ideas and leads into Module 5.</p>
+      <video controls preload="none" playsinline poster="../videos/module-4-poster.jpg">
+        <source src="../videos/module-4-explainer.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/module-4-explainer.vtt" srclang="en" label="English">
+        Your browser cannot play this video.
+      </video>
+    </section>
+
+    <section class="backup">
+      <div class="xtag">Keep your work safe</div>
+      <h2>Your answers are saved in this browser</h2>
+      <p>They will still be here tomorrow if you come back on the same device and browser. If you might use a different device, or your browser clears its data, download a backup now and load it on day two.</p>
+      <div class="row"><button class="btn dark" data-act="download">Download my workbook</button><button class="btn dark" data-act="load">Load a saved workbook</button></div>
+    </section>
+
+    <div class="pager"><a class="btn dark" href="module-3.html">← Module 3: Safe Deployment of AI</a><a class="btn dark" href="module-5.html">Module 5: Mapping End-to-End Workflows →</a></div>
+  </div>
+
+  </main>
+</div>
+
+<script src="../assets/js/manifest.js"></script>
+<script src="../assets/js/workbook.js"></script>
+<script src="../assets/js/glossary.js"></script>
+<script src="../assets/js/glossary-ui.js"></script>
+</body>
+</html>

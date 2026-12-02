@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<script>(function(){var k="aim_access_agentic-ai";try{if(sessionStorage.getItem(k)==="granted")return;}catch(e){}location.replace("../../../index.html?course=agentic-ai");})();</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 8: From Pilots to Workflows · Workbook · Designing Workflows for Agentic AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/workbook.css">
+</head>
+<body data-page="module-8">
+
+<div class="bar">
+  <a href="../index.html" aria-label="Back to the course hub"><img src="../assets/img/aim-logo-white.png" alt="AIM"></a>
+  <div class="ttl"><b>Interactive workbook</b><span>Designing Workflows for Agentic AI</span></div>
+  <div class="sp"></div>
+  <div class="savestate" id="savestate" aria-live="polite"><i></i><span>Answers save automatically</span></div>
+  <button class="btn hide-s" data-act="download" title="Download a backup file of every answer">Download my workbook</button>
+  <button class="btn hide-s" data-act="load" title="Load a backup file you downloaded earlier">Load</button>
+  <a class="btn hide-s" href="my-workbook.html">My Workbook</a>
+  <a class="btn solid" href="../index.html">Course hub</a>
+</div>
+<div class="warnbar" id="warnbar">This browser is not saving your answers (private window or storage blocked). Use “Download my workbook” before you close this page, or reopen in a normal window.</div>
+
+<header class="mhero" style="background-image:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.72) 50%,rgba(0,0,0,.3) 100%),url('../assets/img/m8-hero.jpg')">
+  <div class="in">
+    <div class="num">8</div>
+    <div>
+      <div class="day">Module 8 · Day two · 14.15 – 17.00</div>
+      <h1>From Pilots to Workflows</h1>
+      <div class="meta"><span>Workbook pages 56–64</span><span>1 workbook activities</span><span>2 interactive activities · 2 extras</span><span>5-minute explainer video</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="rail">
+    <div class="prog" id="prog"><span>Answers completed: <b>0 of 39</b></span><div class="track"><div class="fill"></div></div></div>
+    <nav aria-label="In this module">
+      <h4>In this module</h4>
+      <a href="#journey">Five-stage journey</a><a href="#signals">Five readiness signals</a><a href="#kill">Kill criteria</a><a href="#production">Designing for production</a><a href="#indicators">Leading/lagging indicators</a><a href="#plan">Pilot-to-workflow plan</a><a href="#takeaways">Key takeaways</a><a href="#thirty">The next 30 days</a>
+      <a href="#extras">Extras and cheat sheets</a>
+      <a class="vid" href="#video">▶ Explainer video</a>
+    </nav>
+  </aside>
+
+  <main class="wb" id="workbook">
+  <section id="journey">
+    <span class="pg" data-pg="56">Workbook p. 56</span>
+    <p>While a pilot is a controlled experiment, a governed workflow is an operational commitment. This module presents a plan to move from a pilot to a workflow.</p>
+    <h2>Five-stage journey</h2>
+    <table class="wbt">
+      <tr><th>Stage</th><th>What it involves</th><th>The question that gates it</th></tr>
+      <tr><td class="rh">Pilot</td><td>Narrow scope, controlled conditions, small user group. The goal is to test whether the idea works.</td><td>Does this approach produce the outcome we expected under controlled conditions?</td></tr>
+      <tr><td class="rh">Controlled trial</td><td>Wider scope, more users, real conditions. The goal is to test whether it works at modest scale.</td><td>Does it hold up when the environment is less controlled and the user group is more diverse?</td></tr>
+      <tr><td class="rh">Governed workflow</td><td>Full deployment with documented boundaries, monitoring, accountability and intervention mechanisms.</td><td>Do we have the governance structures in place to operate this safely at scale?</td></tr>
+      <tr><td class="rh">Scaled operational deployment</td><td>Consistent performance across the organisation. Integrated into standard operating procedures.</td><td>Can we sustain this without special attention, and can we replicate it in other areas?</td></tr>
+      <tr><td class="rh">Continuous improvement</td><td>Ongoing monitoring, regular review, iterative refinement. The workflow evolves as the AI, the organisation and the environment change.</td><td>Are we learning from what the system is doing and using that learning to improve it?</td></tr>
+    </table>
+    <div data-x><div class="xtag">Interactive · review a pilot at each gate</div><div class="launch">
+      <a class="lcard " href="#" data-launch="m8-journey-map"><div class="tag">Branching story</div><h4>Pilot-to-Production Journey</h4><p>Review a fictional pilot at each gate: proceed, kill or fix. Your votes change the ending.</p><div class="go">Launch →</div></a>
+    </div></div>
+  </section>
+
+  <section id="signals">
+    <span class="pg" data-pg="57">Workbook p. 57</span>
+    <h2>Five readiness signals</h2>
+    <p>A pilot that cannot demonstrate all five signals is not ready to become a production workflow, regardless of how the output looks.</p>
+    <table class="wbt">
+      <tr><th style="width:28%">Signal</th><th>The test</th></tr>
+      <tr><td class="rh">Stable use case</td><td>Can you describe the use case in one sentence? Has that description changed since the pilot started?</td></tr>
+      <tr><td class="rh">Clear owner</td><td>Who would you call at 9pm if the system caused a significant problem? Can you name that person in five seconds?</td></tr>
+      <tr><td class="rh">Measurable value</td><td>What was the metric before? What is it now? Is the improvement attributable to the AI system?</td></tr>
+      <tr><td class="rh">Acceptable risk</td><td>Has a risk assessment been completed, reviewed and signed off? Are the mitigations in place?</td></tr>
+      <tr><td class="rh">Reliable human oversight</td><td>Run a test. Trigger a simulated failure. Does the monitoring detect it? Does the escalation path work?</td></tr>
+    </table>
+  </section>
+
+  <section id="kill">
+    <h2>Kill criteria</h2>
+    <p>Define these before the pilot begins. A pilot without kill criteria is not a pilot, it is an indefinite commitment with uncertain terms.</p>
+    <table class="wbt">
+      <tr><th style="width:26%">Kill criteria type</th><th>Example</th></tr>
+      <tr><td class="rh">Performance kill</td><td>The system has not demonstrated measurable value against the defined baseline within [time frame].</td></tr>
+      <tr><td class="rh"><span class="pg inl" data-pg="58">p. 58</span>Risk kill</td><td>The risk assessment has identified a risk that cannot be mitigated to an acceptable level.</td></tr>
+      <tr><td class="rh">Governance kill</td><td>The governance structures required to operate the system safely cannot be put in place within the required time frame.</td></tr>
+    </table>
+  </section>
+
+  <section id="production">
+    <h2>Designing for production</h2>
+    <p>Four design decisions separate a pilot from a production workflow:</p>
+    <ol class="lit">
+      <li>1. Agency level (Graduated autonomy)</li>
+      <li>2. Human-in-the-loop design (Meaningful human approval)</li>
+      <li>3. Data and knowledge readiness (Missing or poor data exception type)</li>
+      <li>4. Tool and system integration (Execution and tool-use guardrails)</li>
+    </ol>
+    <div data-x><div class="xtag">Interactive · configure your own</div><div class="launch">
+      <a class="lcard alt" href="#" data-launch="m8-readiness-scorecard"><div class="tag">Scorecard</div><h4>Readiness Scorecard</h4><p>Configure the four production design decisions for your use case and get a traffic-light verdict.</p><div class="go">Launch →</div></a>
+    </div></div>
+  </section>
+
+  <section id="indicators">
+    <h2>Leading/lagging indicators</h2>
+    <table class="wbt">
+      <tr><th>Type</th><th>What it tells you</th><th>Examples</th></tr>
+      <tr><td class="rh">Lagging indicators</td><td>Whether the system delivered value. Tells you what happened.</td><td>Cost saved. Time reduced. Error rate. Customer satisfaction score.</td></tr>
+      <tr><td class="rh">Leading indicators</td><td>Whether the system is still operating within its intended boundaries. Tells you where it is heading.</td><td>Override rate. Escalation frequency. Decision quality samples against human benchmark. Confidence threshold breaches.</td></tr>
+    </table>
+    <span class="pg" data-pg="59">Workbook p. 59</span>
+    <div class="callout">A monitoring plan that only measures outcomes cannot detect drift. Design both types before deployment.</div>
+  </section>
+
+  <section id="plan">
+    <div class="act">
+      <h3>Activity: Pilot-to-workflow plan</h3>
+      <p>Choose an AI use case from your own organisation: a pilot that is running, one that has been discussed, or one you believe should be explored. Work through all six sections below.</p>
+      <h4 class="sec">1. Use case definition</h4>
+      <p class="q">Use case name:</p>
+      <div class="field"><textarea rows="2" data-capture="p59.f1" aria-label="Use case name"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">What the AI does (one sentence)</p>
+      <div class="field"><textarea rows="2" data-capture="p59.f2" aria-label="What the AI does, in one sentence"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">The trigger (what starts the workflow)</p>
+      <div class="field"><textarea rows="2" data-capture="p59.f3" aria-label="The trigger"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">The goal (what a successful outcome looks like for the person this workflow serves)</p>
+      <div class="field"><textarea rows="2" data-capture="p59.f4" aria-label="The goal"></textarea><span class="saved" data-x>Saved</span></div>
+      <span class="pg" data-pg="60">Workbook p. 60</span>
+      <h4 class="sec">2. Readiness assessment</h4>
+      <p>Rate each signal:</p>
+      <ol class="lit">
+        <li>1 = not yet demonstrated,</li>
+        <li>2 = partially demonstrated</li>
+        <li>3 = fully demonstrated.</li>
+      </ol>
+      <table class="wbt form">
+        <tr><th style="width:28%">Signal</th><th>Your evidence</th><th style="width:14%">Score 1-3</th></tr>
+        <tr><td class="rh">Stable use case</td><td data-th="Your evidence"><div class="field"><textarea rows="2" data-capture="p60.f01" aria-label="Stable use case: your evidence"></textarea><span class="saved" data-x>Saved</span></div></td><td data-th="Score 1-3"><select data-capture="p60.f02" aria-label="Stable use case: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+        <tr><td class="rh">Clear owner</td><td data-th="Your evidence"><div class="field"><textarea rows="2" data-capture="p60.f03" aria-label="Clear owner: your evidence"></textarea><span class="saved" data-x>Saved</span></div></td><td data-th="Score 1-3"><select data-capture="p60.f04" aria-label="Clear owner: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+        <tr><td class="rh">Measurable value</td><td data-th="Your evidence"><div class="field"><textarea rows="2" data-capture="p60.f05" aria-label="Measurable value: your evidence"></textarea><span class="saved" data-x>Saved</span></div></td><td data-th="Score 1-3"><select data-capture="p60.f06" aria-label="Measurable value: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+        <tr><td class="rh">Acceptable risk</td><td data-th="Your evidence"><div class="field"><textarea rows="2" data-capture="p60.f07" aria-label="Acceptable risk: your evidence"></textarea><span class="saved" data-x>Saved</span></div></td><td data-th="Score 1-3"><select data-capture="p60.f08" aria-label="Acceptable risk: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+        <tr><td class="rh">Reliable human oversight</td><td data-th="Your evidence"><div class="field"><textarea rows="2" data-capture="p60.f09" aria-label="Reliable human oversight: your evidence"></textarea><span class="saved" data-x>Saved</span></div></td><td data-th="Score 1-3"><select data-capture="p60.f10" aria-label="Reliable human oversight: score"><option value="">Choose…</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+      </table>
+      <p class="q">Kill criteria (what would cause this pilot to be shut down rather than progressed?):</p>
+      <div class="field"><textarea rows="3" data-capture="p60.f11" aria-label="Kill criteria"></textarea><span class="saved" data-x>Saved</span></div>
+      <div data-x><div class="recall" data-rows="[[&quot;Decision or task tested&quot;, &quot;{p34.f2}&quot;], [&quot;My review mechanism&quot;, &quot;{p36.f1}&quot;], [&quot;My escalation condition&quot;, &quot;{p36.f2}&quot;]]"><div class="xtag">Your earlier answers · Module 4 · Apply the 4 categories and 5P frameworks</div><h4>Your autonomy and review choices</h4><div class="rbody"></div><a class="rlink" href="module-4.html#apply">Go to Module 4 · Apply the 4 categories and 5P frameworks →</a></div></div>
+      <h4 class="sec">3. Workflow design decisions</h4>
+      <table class="wbt form">
+        <tr><th style="width:42%">Decision</th><th>Your answer</th></tr>
+        <tr><td class="rh">Autonomy level for each key step (use the five levels from module 4)</td><td data-th="Your answer"><div class="field"><textarea rows="3" data-capture="p60.f12" aria-label="Autonomy level for each key step"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">Which steps require human-in-the-loop involvement, and what makes that involvement meaningful?</td><td data-th="Your answer"><div class="field"><textarea rows="3" data-capture="p60.f13" aria-label="Steps that require human-in-the-loop involvement"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh"><span class="pg inl" data-pg="61">p. 61</span>Data readiness: what is the quality and coverage of the data in production vs the pilot?</td><td data-th="Your answer"><div class="field"><textarea rows="3" data-capture="p61.f1" aria-label="Data readiness"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">Tool and system integrations: which connections does the workflow require, and who owns each one?</td><td data-th="Your answer"><div class="field"><textarea rows="3" data-capture="p61.f2" aria-label="Tool and system integrations"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+      </table>
+      <div data-x><div class="recall" data-rows="[[&quot;The exception I am designing for&quot;, &quot;{p48.f1}&quot;], [&quot;Exception type&quot;, &quot;{x.m6.extype}&quot;], [&quot;Response type&quot;, &quot;{x.m6.response}&quot;], [&quot;Named person with override authority&quot;, &quot;{p49.f6}&quot;], [&quot;Stop condition&quot;, &quot;{p49.f7}&quot;]]"><div class="xtag">Your earlier answers · Module 6 · Design your intervention mechanism</div><h4>Your intervention mechanism</h4><div class="rbody"></div><a class="rlink" href="module-6.html#design">Go to Module 6 · Design your intervention mechanism →</a></div></div>
+      <h4 class="sec">4. Governance structure</h4>
+      <table class="wbt form">
+        <tr><th style="width:42%">Governance element</th><th>Your answer</th></tr>
+        <tr><td class="rh">Named person accountable for the workflow</td><td data-th="Your answer"><div class="field"><textarea rows="2" data-capture="p61.f3" aria-label="Named person accountable for the workflow"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">Who approves new deployments or significant changes</td><td data-th="Your answer"><div class="field"><textarea rows="2" data-capture="p61.f4" aria-label="Who approves new deployments or significant changes"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">Monitoring and review cadence (how often, who reviews)</td><td data-th="Your answer"><div class="field"><textarea rows="2" data-capture="p61.f5" aria-label="Monitoring and review cadence"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">Escalation path for incidents</td><td data-th="Your answer"><div class="field"><textarea rows="2" data-capture="p61.f6" aria-label="Escalation path for incidents"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">Intervention mechanisms (module 6)</td><td data-th="Your answer"><div class="field"><textarea rows="2" data-capture="p61.f7" aria-label="Intervention mechanisms"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+      </table>
+      <h4 class="sec">5. Risk and metrics</h4>
+      <p>Top three risks and mitigations:</p>
+      <p class="q">1. Risk</p>
+      <div class="field"><textarea rows="2" data-capture="p61.f8" aria-label="Risk 1"></textarea><span class="saved" data-x>Saved</span></div>
+      <span class="pg" data-pg="62">Workbook p. 62</span>
+      <p class="q">Mitigation</p>
+      <div class="field"><textarea rows="2" data-capture="p62.f1" aria-label="Risk 1: mitigation"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">2. Risk</p>
+      <div class="field"><textarea rows="2" data-capture="p62.f2" aria-label="Risk 2"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">Mitigation</p>
+      <div class="field"><textarea rows="2" data-capture="p62.f3" aria-label="Risk 2: mitigation"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">3. Risk</p>
+      <div class="field"><textarea rows="2" data-capture="p62.f4" aria-label="Risk 3"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">Mitigation</p>
+      <div class="field"><textarea rows="2" data-capture="p62.f5" aria-label="Risk 3: mitigation"></textarea><span class="saved" data-x>Saved</span></div>
+      <table class="wbt form">
+        <tr><th style="width:34%">Metric type</th><th>Your metrics</th></tr>
+        <tr><td class="rh">Lagging indicators (outcome measures)</td><td data-th="Your metrics"><div class="field"><textarea rows="2" data-capture="p62.f6" aria-label="Lagging indicators: your metrics"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">Leading indicators (early warning signals)</td><td data-th="Your metrics"><div class="field"><textarea rows="2" data-capture="p62.f7" aria-label="Leading indicators: your metrics"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+      </table>
+      <span class="pg" data-pg="63">Workbook p. 63</span>
+      <h4 class="sec">6. Communication and change management</h4>
+      <table class="wbt form">
+        <tr><th style="width:26%">Group</th><th>What they need to know</th><th>How and when you will tell them</th></tr>
+        <tr><td class="rh">People who work within the workflow</td><td data-th="What they need to know"><div class="field"><textarea rows="2" data-capture="p63.f1" aria-label="People who work within the workflow: what they need to know"></textarea><span class="saved" data-x>Saved</span></div></td><td data-th="How and when you will tell them"><div class="field"><textarea rows="2" data-capture="p63.f2" aria-label="People who work within the workflow: how and when you will tell them"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">People affected by the workflow</td><td data-th="What they need to know"><div class="field"><textarea rows="2" data-capture="p63.f3" aria-label="People affected by the workflow: what they need to know"></textarea><span class="saved" data-x>Saved</span></div></td><td data-th="How and when you will tell them"><div class="field"><textarea rows="2" data-capture="p63.f4" aria-label="People affected by the workflow: how and when you will tell them"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">People accountable for the workflow</td><td data-th="What they need to know"><div class="field"><textarea rows="2" data-capture="p63.f5" aria-label="People accountable for the workflow: what they need to know"></textarea><span class="saved" data-x>Saved</span></div></td><td data-th="How and when you will tell them"><div class="field"><textarea rows="2" data-capture="p63.f6" aria-label="People accountable for the workflow: how and when you will tell them"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+      </table>
+      <p class="q">One thing that would change about how people work when this workflow goes live</p>
+      <div class="field"><textarea rows="3" data-capture="p63.f7" aria-label="One thing that would change about how people work"></textarea><span class="saved" data-x>Saved</span></div>
+      <div class="callout">The people who work within the workflow are the first line of governance. If they do not understand what the AI does and what their role is, the oversight designed into the system will not function as intended.</div>
+    </div>
+  </section>
+
+  <section id="takeaways">
+    <span class="pg" data-pg="64">Workbook p. 64</span>
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>A pilot is a controlled experiment. A governed workflow is an operational commitment. Moving from one to the other requires five readiness signals, documented kill criteria and production-ready governance structures.</li>
+      <li>Leading indicators detect drift before it shows up in outcomes. Override rate, escalation frequency and decision quality samples are what let you steer rather than react.</li>
+      <li>Communication and change management are governance functions. The people who work within, are affected by and are accountable for an AI workflow all need to understand it before day one.</li>
+      <li>The hardest part of this work is not the frameworks. It is the organisational will to use them: to name the person, to design the failure path, to run the review when nothing has gone wrong yet.</li>
+    </ul>
+  </section>
+
+  <section id="thirty">
+    <h2>Three things to do in the next 30 days</h2>
+    <div data-x><div class="recall" data-rows="[[&quot;1. Your workflow or decision (Module 3)&quot;, &quot;{p25.f1}&quot;], [&quot;1. Your workflow map (Module 5)&quot;, &quot;{p38.f1}&quot;], [&quot;2. The governance gap you would address first (Module 7)&quot;, &quot;{p54.f8}&quot;], [&quot;3. Your pilot-to-workflow use case (Module 8)&quot;, &quot;{p59.f1}&quot;]]"><div class="xtag">Your earlier answers · Modules 3, 7 and 8</div><h4>What you have already written towards these</h4><div class="rbody"></div><a class="rlink" href="my-workbook.html">Go to Modules 3, 7 and 8 →</a></div></div>
+    <ol class="lit">
+      <li>1. Pick one workflow in your organisation that involves AI or is a candidate for AI. Apply the decision boundary framework from module 3 and the 5P framework from module 4 to it. Write down what you find.</li>
+      <li>2. Identify the one governance gap in your organisation that the self-assessment from module 7 surfaced as the most significant. Name the person who should own closing it. Have that conversation.</li>
+      <li>3. Share the pilot-to-workflow plan from today’s capstone with one person in your organisation who has decision-making authority over an AI use case. Use it as the basis for a conversation about readiness.</li>
+    </ol>
+  </section>
+
+  <div data-x>
+    <section class="xband" id="extras">
+      <div class="xtag">Extras · optional, self-paced</div>
+      <h2>Games for Module 8</h2>
+      <div class="launch"><a class="lcard extra" href="#" data-launch="m8-x-kill-or-scale"><div class="tag">Extra · Judgement call</div><h4>Kill or Scale?</h4><p>Six pilot files, five readiness signals, one steering-committee seat. Scale, fix first, or kill, and when you kill, name the kill type.</p><div class="go">Launch →</div></a><a class="lcard extra" href="#" data-launch="m8-x-the-rollout"><div class="tag">Extra · Simulation</div><h4>The Rollout</h4><p>Four production design decisions, then eight deterministic weeks: a data surprise, an impatient CFO, and one integration that quietly starts lying.</p><div class="go">Launch →</div></a></div>
+      <h2 style="margin-top:8px">Cheat sheets for Module 8</h2>
+      <div class="sheets"><button data-sheet="../cheatsheets/the-pilot-to-production-roadmap.jpg"><img loading="lazy" src="../cheatsheets/the-pilot-to-production-roadmap.jpg" alt=""><span>The Pilot-to-Production Roadmap</span></button><button data-sheet="../cheatsheets/the-five-readiness-signals.jpg"><img loading="lazy" src="../cheatsheets/the-five-readiness-signals.jpg" alt=""><span>The Five Readiness Signals</span></button><button data-sheet="../cheatsheets/know-when-to-stop-ai-pilot-kill-criteria.jpg"><img loading="lazy" src="../cheatsheets/know-when-to-stop-ai-pilot-kill-criteria.jpg" alt=""><span>Know When to Stop: AI Pilot Kill Criteria</span></button><button data-sheet="../cheatsheets/leading-vs-lagging-ai-indicators.jpg"><img loading="lazy" src="../cheatsheets/leading-vs-lagging-ai-indicators.jpg" alt=""><span>Leading vs Lagging AI Indicators</span></button></div>
+    </section>
+
+    <section class="video" id="video">
+      <div class="xtag" style="color:#53DFCB">Explainer video · 4 min 50 sec</div>
+      <h2>Module 8 recap: From Pilots to Workflows</h2>
+      <p>Watch this once you have finished the module. It recaps the key ideas and closes the course.</p>
+      <video controls preload="none" playsinline poster="../videos/module-8-poster.jpg">
+        <source src="../videos/module-8-explainer.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/module-8-explainer.vtt" srclang="en" label="English">
+        Your browser cannot play this video.
+      </video>
+    </section>
+
+    <section class="backup">
+      <div class="xtag">Keep your work safe</div>
+      <h2>Your answers are saved in this browser</h2>
+      <p>They will still be here tomorrow if you come back on the same device and browser. If you might use a different device, or your browser clears its data, download a backup now and load it on day two.</p>
+      <div class="row"><button class="btn dark" data-act="download">Download my workbook</button><button class="btn dark" data-act="load">Load a saved workbook</button></div>
+    </section>
+
+    <div class="pager"><a class="btn dark" href="module-7.html">← Module 7: Governance</a><a class="btn dark" href="my-workbook.html">My Workbook →</a></div>
+  </div>
+
+  </main>
+</div>
+
+<script src="../assets/js/manifest.js"></script>
+<script src="../assets/js/workbook.js"></script>
+<script src="../assets/js/glossary.js"></script>
+<script src="../assets/js/glossary-ui.js"></script>
+</body>
+</html>

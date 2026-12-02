@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<script>(function(){var k="aim_access_agentic-ai";try{if(sessionStorage.getItem(k)==="granted")return;}catch(e){}location.replace("../../../index.html?course=agentic-ai");})();</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 6: Intervention for Accountability · Workbook · Designing Workflows for Agentic AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/workbook.css">
+</head>
+<body data-page="module-6">
+
+<div class="bar">
+  <a href="../index.html" aria-label="Back to the course hub"><img src="../assets/img/aim-logo-white.png" alt="AIM"></a>
+  <div class="ttl"><b>Interactive workbook</b><span>Designing Workflows for Agentic AI</span></div>
+  <div class="sp"></div>
+  <div class="savestate" id="savestate" aria-live="polite"><i></i><span>Answers save automatically</span></div>
+  <button class="btn hide-s" data-act="download" title="Download a backup file of every answer">Download my workbook</button>
+  <button class="btn hide-s" data-act="load" title="Load a backup file you downloaded earlier">Load</button>
+  <a class="btn hide-s" href="my-workbook.html">My Workbook</a>
+  <a class="btn solid" href="../index.html">Course hub</a>
+</div>
+<div class="warnbar" id="warnbar">This browser is not saving your answers (private window or storage blocked). Use “Download my workbook” before you close this page, or reopen in a normal window.</div>
+
+<header class="mhero" style="background-image:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.72) 50%,rgba(0,0,0,.3) 100%),url('../assets/img/m6-hero.jpg')">
+  <div class="in">
+    <div class="num">6</div>
+    <div>
+      <div class="day">Module 6 · Day two · 10.45 – 12.00</div>
+      <h1>Intervention for Accountability</h1>
+      <div class="meta"><span>Workbook pages 46–50</span><span>2 workbook activities</span><span>2 interactive activities · 2 extras</span><span>5-minute explainer video</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="rail">
+    <div class="prog" id="prog"><span>Answers completed: <b>0 of 10</b></span><div class="track"><div class="fill"></div></div></div>
+    <nav aria-label="In this module">
+      <h4>In this module</h4>
+      <a href="#exceptions">Five exception types</a><a href="#responses">Four intervention responses</a><a href="#handoff">The effective handoff</a><a href="#design">Design your intervention mechanism</a><a href="#takeaways">Key takeaways</a>
+      <a href="#extras">Extras and cheat sheets</a>
+      <a class="vid" href="#video">▶ Explainer video</a>
+    </nav>
+  </aside>
+
+  <main class="wb" id="workbook">
+  <section id="exceptions">
+    <span class="pg" data-pg="46">Workbook p. 46</span>
+    <p>Governance does not end at deployment. This module gives you the tools to design a response for when things do not go to plan.</p>
+    <h2>Five exception types</h2>
+    <div class="act">
+      <h3>Activity: From mapping to responding</h3>
+      <p>In your workflow map you identified failure points. Think of the most significant one. If that failure happened today, what would actually occur? Not what should happen. What would actually happen?</p>
+      <div data-x><div class="recall" data-rows="[[&quot;The workflow I am mapping&quot;, &quot;{p38.f1}&quot;], [&quot;Failure and friction points&quot;, &quot;1. {p39.f25}\n2. {p39.f26}\n3. {p39.f27}&quot;], [&quot;Most significant failure risk&quot;, &quot;{p42.f14}&quot;], [&quot;Failure path&quot;, &quot;{p43.f01}&quot;]]"><div class="xtag">Your earlier answers · Module 5 · Mapping End-to-End Workflows</div><h4>The failure points in your workflow map</h4><div class="rbody"></div><a class="rlink" href="module-5.html#current">Go to Module 5 · Mapping End-to-End Workflows →</a></div></div>
+      <div class="field"><textarea rows="3" data-capture="p46.f1" aria-label="What would actually happen"></textarea><span class="saved" data-x>Saved</span></div>
+    </div>
+    <p>Knowing which exception type you are dealing with determines the appropriate response. Use this table to identify the exception in your workflow before designing the intervention.</p>
+    <table class="wbt">
+      <tr><th style="width:30%">Exception type</th><th>What it looks like</th></tr>
+      <tr><td class="rh">Missing or poor data</td><td>The AI acts on incomplete, outdated or incorrect data. The output looks plausible but is based on a flawed input. Fails silently.</td></tr>
+      <tr><td class="rh">Confidence threshold breach</td><td>The AI’s certainty about the correct action falls below a defined level. Without a threshold, it proceeds as if certain.</td></tr>
+      <tr><td class="rh">Boundary drift</td><td>The AI gradually takes on decisions it was not authorised for. Usually invisible until something significant goes wrong.</td></tr>
+      <tr><td class="rh"><span class="pg inl" data-pg="47">p. 47</span>Conflicting objectives or inputs</td><td>The AI receives instructions or data pointing in different directions and resolves the conflict using its own logic.</td></tr>
+      <tr><td class="rh">Downstream harm</td><td>The AI’s action is technically correct within its scope but causes harm to a person, system or process outside it.</td></tr>
+    </table>
+  </section>
+
+  <section id="responses">
+    <h2>Four intervention responses</h2>
+    <p>Match the response type to the exception. Using the wrong type for the context undermines the governance design.</p>
+    <table class="wbt">
+      <tr><th>Response type</th><th>What it means</th><th>When to use it</th></tr>
+      <tr><td class="rh">Escalation</td><td>AI flags the situation to a human. Continues operating while the human reviews.</td><td>AI is uncertain. Anomaly detected. Input outside expected range. Situation needs awareness but not immediate halt.</td></tr>
+      <tr><td class="rh">Checkpoint</td><td>AI pauses and waits for human approval before proceeding.</td><td>High-stakes decision point. Irreversible action. Human accountability required by policy or regulation.</td></tr>
+      <tr><td class="rh">Override</td><td>Human takes control of a specific action from the AI.</td><td>AI’s recommendation is clearly wrong. Context requires judgement the AI cannot apply. Authorised stakeholder has reason to intervene.</td></tr>
+      <tr><td class="rh">Stop condition</td><td>AI halts the workflow entirely. No further actions until a human restarts it.</td><td>Fail-safe threshold breached. Harm of continuing outweighs benefit of completing. Regulatory tripwire triggered.</td></tr>
+    </table>
+    <div class="callout">Design the intervention mechanism before you need it. An escalation path designed during an incident is not governance, it is improvisation.</div>
+    <div data-x><div class="xtag">Interactive · you are above the loop</div><div class="launch">
+      <a class="lcard " href="#" data-launch="m6-control-room"><div class="tag">Game</div><h4>The Control Room</h4><p>You are the human above the loop. Exceptions fire: escalate, checkpoint, override or stop. Scored.</p><div class="go">Launch →</div></a>
+    </div></div>
+  </section>
+
+  <section id="handoff">
+    <span class="pg" data-pg="48">Workbook p. 48</span>
+    <h2>The effective handoff</h2>
+    <p>When the AI escalates to a human, the handoff must give the human four things.</p>
+    <table class="wbt">
+      <tr><th style="width:32%">Element</th><th>What to include</th></tr>
+      <tr><td class="rh">What the AI was trying to do</td><td>The goal of the step in one sentence. The workflow stage. The expected outcome.</td></tr>
+      <tr><td class="rh">What triggered the exception</td><td>The specific condition in plain language. The threshold breached or anomaly detected. The timestamp.</td></tr>
+      <tr><td class="rh">What the AI recommends</td><td>The recommended action. The confidence level in plain language. The reason for the recommendation.</td></tr>
+      <tr><td class="rh">What the human’s options are</td><td>The specific actions available. The consequence of each. The time limit for response.</td></tr>
+    </table>
+    <div data-x><div class="xtag">Interactive · fix a bad handoff</div><div class="launch">
+      <a class="lcard alt" href="#" data-launch="m6-handoff-inspector"><div class="tag">Puzzle</div><h4>Handoff Inspector</h4><p>Rebuild a terrible AI-to-human handoff into the ideal one: what to include, what to cut.</p><div class="go">Launch →</div></a>
+    </div></div>
+  </section>
+
+  <section id="design">
+    <div class="act">
+      <h3>Activity: Design your intervention mechanism</h3>
+      <p>Using your workflow map (module 5), identify the most significant exception your workflow could encounter. Complete the template below.</p>
+      <div data-x><div class="recall" data-rows="[[&quot;The workflow I am mapping&quot;, &quot;{p38.f1}&quot;], [&quot;Trigger&quot;, &quot;{p41.f01}&quot;], [&quot;Most significant failure risk&quot;, &quot;{p42.f14}&quot;], [&quot;Failure path&quot;, &quot;{p43.f01}&quot;], [&quot;Anomaly that would trigger an immediate review&quot;, &quot;{p43.f34}&quot;]]"><div class="xtag">Your earlier answers · Module 5 · Mapping End-to-End Workflows</div><h4>Your workflow map</h4><div class="rbody"></div><a class="rlink" href="module-5.html#complete">Go to Module 5 · Mapping End-to-End Workflows →</a></div></div>
+      <p class="q">1: Identify the exception</p>
+      <p>The exception I am designing for:</p>
+      <div class="field"><textarea rows="3" data-capture="p48.f1" aria-label="The exception I am designing for"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="pickline">Exception type: <span class="choice inline wrap" data-capture="x.m6.extype" role="group" aria-label="Exception type"><button data-val="Missing/poor data">Missing/poor data</button> | <button data-val="Confidence breach">Confidence breach</button> | <button data-val="Boundary drift">Boundary drift</button> | <button data-val="Conflicting inputs">Conflicting inputs</button> | <button data-val="Downstream harm">Downstream harm</button></span></p>
+      <span class="pg" data-pg="49">Workbook p. 49</span>
+      <p class="q">2: Choose the intervention response</p>
+      <p class="pickline">Response type: <span class="choice inline wrap" data-capture="x.m6.response" role="group" aria-label="Response type"><button data-val="Escalation">Escalation</button> | <button data-val="Checkpoint">Checkpoint</button> | <button data-val="Override">Override</button> | <button data-val="Stop condition">Stop condition</button></span></p>
+      <p>Why this response type is appropriate</p>
+      <div class="field"><textarea rows="3" data-capture="p49.f1" aria-label="Why this response type is appropriate"></textarea><span class="saved" data-x>Saved</span></div>
+      <p class="q">3: Design the handoff package</p>
+      <p>What does the AI send to the human when this exception is triggered?</p>
+      <table class="wbt form">
+        <tr><th style="width:36%">Handoff element</th><th>What you will include</th></tr>
+        <tr><td class="rh">What the AI was trying to do</td><td data-th="What you will include"><div class="field"><textarea rows="2" data-capture="p49.f2" aria-label="Handoff: what the AI was trying to do"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">What triggered the exception</td><td data-th="What you will include"><div class="field"><textarea rows="2" data-capture="p49.f3" aria-label="Handoff: what triggered the exception"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">What the AI recommends</td><td data-th="What you will include"><div class="field"><textarea rows="2" data-capture="p49.f4" aria-label="Handoff: what the AI recommends"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+        <tr><td class="rh">What the human’s options are (including time limit)</td><td data-th="What you will include"><div class="field"><textarea rows="2" data-capture="p49.f5" aria-label="Handoff: what the human’s options are, including time limit"></textarea><span class="saved" data-x>Saved</span></div></td></tr>
+      </table>
+      <p class="q">4: Named authority and stop condition</p>
+      <p>Named person with override authority</p>
+      <div class="field"><textarea rows="2" data-capture="p49.f6" aria-label="Named person with override authority"></textarea><span class="saved" data-x>Saved</span></div>
+      <p>Stop condition (what triggers a full halt of the workflow?)</p>
+      <div class="field"><textarea rows="2" data-capture="p49.f7" aria-label="Stop condition"></textarea><span class="saved" data-x>Saved</span></div>
+      <span class="pg" data-pg="50">Workbook p. 50</span>
+      <p class="q">What one piece of information is missing from your partner’s handoff package that a human decision-maker would need?</p>
+      <div class="field"><textarea rows="3" data-capture="p50.f1" aria-label="What is missing from your partner’s handoff package"></textarea><span class="saved" data-x>Saved</span></div>
+    </div>
+  </section>
+
+  <section id="takeaways">
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>Governance is an ongoing control loop, not a one-off approval. The cycle is: detect, assess, respond, record and redesign.</li>
+      <li>Five exception types: missing or poor data, confidence threshold breach, boundary drift, conflicting objectives and downstream harm. The type determines the response.</li>
+      <li>Four intervention responses: escalation, checkpoint, override and stop condition. Each is appropriate for a different situation. Using the wrong one for the context is a governance failure.</li>
+      <li>An effective handoff gives the human four things: what the agentic AI was trying to do, what triggered the exception, what the AI recommends and what the human’s options are. Nothing more, nothing less.</li>
+    </ul>
+  </section>
+
+  <div data-x>
+    <section class="xband" id="extras">
+      <div class="xtag">Extras · optional, self-paced</div>
+      <h2>Games for Module 6</h2>
+      <div class="launch"><a class="lcard extra" href="#" data-launch="m6-x-9pm-call"><div class="tag">Extra · Role-play</div><h4>The 9pm Phone Call</h4><p>This time you’re not designing the escalation, you’re receiving it. Run the incident end to end; the log remembers.</p><div class="go">Launch →</div></a><a class="lcard extra" href="#" data-launch="m6-x-checkpoint-architect"><div class="tag">Extra · Puzzle</div><h4>Checkpoint Architect</h4><p>Three checkpoints, one override, one stop, against six failures. Catch five, and learn why five is the number.</p><div class="go">Launch →</div></a></div>
+      <h2 style="margin-top:8px">Cheat sheets for Module 6</h2>
+      <div class="sheets"><button data-sheet="../cheatsheets/the-five-exception-types.jpg"><img loading="lazy" src="../cheatsheets/the-five-exception-types.jpg" alt=""><span>The Five Exception Types</span></button><button data-sheet="../cheatsheets/escalate-checkpoint-override-or-stop.jpg"><img loading="lazy" src="../cheatsheets/escalate-checkpoint-override-or-stop.jpg" alt=""><span>Escalate, Check, Override or Stop?</span></button><button data-sheet="../cheatsheets/the-effective-ai-to-human-handoff.jpg"><img loading="lazy" src="../cheatsheets/the-effective-ai-to-human-handoff.jpg" alt=""><span>The Effective AI-to-Human Handoff</span></button><button data-sheet="../cheatsheets/the-intervention-design-card.jpg"><img loading="lazy" src="../cheatsheets/the-intervention-design-card.jpg" alt=""><span>The Intervention Design Card</span></button><button data-sheet="../cheatsheets/the-automation-bias-warning-card.jpg"><img loading="lazy" src="../cheatsheets/the-automation-bias-warning-card.jpg" alt=""><span>The Automation Bias Warning Card</span></button></div>
+    </section>
+
+    <section class="video" id="video">
+      <div class="xtag" style="color:#53DFCB">Explainer video · 4 min 2 sec</div>
+      <h2>Module 6 recap: Intervention for Accountability</h2>
+      <p>Watch this once you have finished the module. It recaps the key ideas and leads into Module 7.</p>
+      <video controls preload="none" playsinline poster="../videos/module-6-poster.jpg">
+        <source src="../videos/module-6-explainer.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/module-6-explainer.vtt" srclang="en" label="English">
+        Your browser cannot play this video.
+      </video>
+    </section>
+
+    <section class="backup">
+      <div class="xtag">Keep your work safe</div>
+      <h2>Your answers are saved in this browser</h2>
+      <p>They will still be here tomorrow if you come back on the same device and browser. If you might use a different device, or your browser clears its data, download a backup now and load it on day two.</p>
+      <div class="row"><button class="btn dark" data-act="download">Download my workbook</button><button class="btn dark" data-act="load">Load a saved workbook</button></div>
+    </section>
+
+    <div class="pager"><a class="btn dark" href="module-5.html">← Module 5: Mapping End-to-End Workflows</a><a class="btn dark" href="module-7.html">Module 7: Governance →</a></div>
+  </div>
+
+  </main>
+</div>
+
+<script src="../assets/js/manifest.js"></script>
+<script src="../assets/js/workbook.js"></script>
+<script src="../assets/js/glossary.js"></script>
+<script src="../assets/js/glossary-ui.js"></script>
+</body>
+</html>
