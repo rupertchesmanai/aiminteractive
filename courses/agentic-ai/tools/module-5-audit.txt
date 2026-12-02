@@ -1,0 +1,12 @@
+p37  OK   pdf words  114  html words  110  order match 0.982  (approved omission: 'Module 5: Mapping workflows')
+p38  OK   pdf words  168  html words  168  order match 0.860
+p39  OK   pdf words   41  html words   41  order match 1.000
+p40  OK   pdf words  240  html words  240  order match 1.000
+p41  OK   pdf words  177  html words  177  order match 0.986
+p42  OK   pdf words   69  html words   69  order match 1.000
+p43  OK   pdf words   59  html words   59  order match 1.000
+p44  OK   pdf words   65  html words   65  order match 1.000
+p45  OK   pdf words  105  html words  105  order match 1.000
+total PDF words checked: 1038
+answer fields: 108 by page {38: 1, 39: 27, 40: 1, 41: 6, 42: 14, 43: 34, 44: 25} duplicates []
+RESULT: PASS

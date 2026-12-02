@@ -1,0 +1,98 @@
+  <section id="exceptions">
+    [[pg 46]]
+    <p>Governance does not end at deployment. This module gives you the tools to design a response for when things do not go to plan.</p>
+    <h2>Five exception types</h2>
+    <div class="act">
+      <h3>Activity: From mapping to responding</h3>
+      <p>In your workflow map you identified failure points. Think of the most significant one. If that failure happened today, what would actually occur? Not what should happen. What would actually happen?</p>
+      [[recall The failure points in your workflow map|Module 5 · Mapping End-to-End Workflows|module-5.html#current|The workflow I am mapping={p38.f1};Failure and friction points=1. {p39.f25}
+2. {p39.f26}
+3. {p39.f27};Most significant failure risk={p42.f14};Failure path={p43.f01}]]
+      [[ta p46.f1 3|What would actually happen]]
+    </div>
+    <p>Knowing which exception type you are dealing with determines the appropriate response. Use this table to identify the exception in your workflow before designing the intervention.</p>
+    <table class="wbt">
+      <tr><th style="width:30%">Exception type</th><th>What it looks like</th></tr>
+      <tr><td class="rh">Missing or poor data</td><td>The AI acts on incomplete, outdated or incorrect data. The output looks plausible but is based on a flawed input. Fails silently.</td></tr>
+      <tr><td class="rh">Confidence threshold breach</td><td>The AI’s certainty about the correct action falls below a defined level. Without a threshold, it proceeds as if certain.</td></tr>
+      <tr><td class="rh">Boundary drift</td><td>The AI gradually takes on decisions it was not authorised for. Usually invisible until something significant goes wrong.</td></tr>
+      <tr><td class="rh">[[pgi 47]]Conflicting objectives or inputs</td><td>The AI receives instructions or data pointing in different directions and resolves the conflict using its own logic.</td></tr>
+      <tr><td class="rh">Downstream harm</td><td>The AI’s action is technically correct within its scope but causes harm to a person, system or process outside it.</td></tr>
+    </table>
+  </section>
+
+  <section id="responses">
+    <h2>Four intervention responses</h2>
+    <p>Match the response type to the exception. Using the wrong type for the context undermines the governance design.</p>
+    <table class="wbt">
+      <tr><th>Response type</th><th>What it means</th><th>When to use it</th></tr>
+      <tr><td class="rh">Escalation</td><td>AI flags the situation to a human. Continues operating while the human reviews.</td><td>AI is uncertain. Anomaly detected. Input outside expected range. Situation needs awareness but not immediate halt.</td></tr>
+      <tr><td class="rh">Checkpoint</td><td>AI pauses and waits for human approval before proceeding.</td><td>High-stakes decision point. Irreversible action. Human accountability required by policy or regulation.</td></tr>
+      <tr><td class="rh">Override</td><td>Human takes control of a specific action from the AI.</td><td>AI’s recommendation is clearly wrong. Context requires judgement the AI cannot apply. Authorised stakeholder has reason to intervene.</td></tr>
+      <tr><td class="rh">Stop condition</td><td>AI halts the workflow entirely. No further actions until a human restarts it.</td><td>Fail-safe threshold breached. Harm of continuing outweighs benefit of completing. Regulatory tripwire triggered.</td></tr>
+    </table>
+    <div class="callout">Design the intervention mechanism before you need it. An escalation path designed during an incident is not governance, it is improvisation.</div>
+    [[x Interactive · you are above the loop]]
+      [[card m6-control-room||Game|The Control Room|You are the human above the loop. Exceptions fire: escalate, checkpoint, override or stop. Scored.]]
+    [[/x]]
+  </section>
+
+  <section id="handoff">
+    [[pg 48]]
+    <h2>The effective handoff</h2>
+    <p>When the AI escalates to a human, the handoff must give the human four things.</p>
+    <table class="wbt">
+      <tr><th style="width:32%">Element</th><th>What to include</th></tr>
+      <tr><td class="rh">What the AI was trying to do</td><td>The goal of the step in one sentence. The workflow stage. The expected outcome.</td></tr>
+      <tr><td class="rh">What triggered the exception</td><td>The specific condition in plain language. The threshold breached or anomaly detected. The timestamp.</td></tr>
+      <tr><td class="rh">What the AI recommends</td><td>The recommended action. The confidence level in plain language. The reason for the recommendation.</td></tr>
+      <tr><td class="rh">What the human’s options are</td><td>The specific actions available. The consequence of each. The time limit for response.</td></tr>
+    </table>
+    [[x Interactive · fix a bad handoff]]
+      [[card m6-handoff-inspector|alt|Puzzle|Handoff Inspector|Rebuild a terrible AI-to-human handoff into the ideal one: what to include, what to cut.]]
+    [[/x]]
+  </section>
+
+  <section id="design">
+    <div class="act">
+      <h3>Activity: Design your intervention mechanism</h3>
+      <p>Using your workflow map (module 5), identify the most significant exception your workflow could encounter. Complete the template below.</p>
+      [[recall Your workflow map|Module 5 · Mapping End-to-End Workflows|module-5.html#complete|The workflow I am mapping={p38.f1};Trigger={p41.f01};Most significant failure risk={p42.f14};Failure path={p43.f01};Anomaly that would trigger an immediate review={p43.f34}]]
+      <p class="q">1: Identify the exception</p>
+      <p>The exception I am designing for:</p>
+      [[ta p48.f1 3|The exception I am designing for]]
+      <p class="pickline">Exception type: [[pick x.m6.extype|Exception type|Missing/poor data;Confidence breach;Boundary drift;Conflicting inputs;Downstream harm]]</p>
+      [[pg 49]]
+      <p class="q">2: Choose the intervention response</p>
+      <p class="pickline">Response type: [[pick x.m6.response|Response type|Escalation;Checkpoint;Override;Stop condition]]</p>
+      <p>Why this response type is appropriate</p>
+      [[ta p49.f1 3|Why this response type is appropriate]]
+      <p class="q">3: Design the handoff package</p>
+      <p>What does the AI send to the human when this exception is triggered?</p>
+      <table class="wbt form">
+        <tr><th style="width:36%">Handoff element</th><th>What you will include</th></tr>
+        <tr><td class="rh">What the AI was trying to do</td><td data-th="What you will include">[[ta p49.f2 2|Handoff: what the AI was trying to do]]</td></tr>
+        <tr><td class="rh">What triggered the exception</td><td data-th="What you will include">[[ta p49.f3 2|Handoff: what triggered the exception]]</td></tr>
+        <tr><td class="rh">What the AI recommends</td><td data-th="What you will include">[[ta p49.f4 2|Handoff: what the AI recommends]]</td></tr>
+        <tr><td class="rh">What the human’s options are (including time limit)</td><td data-th="What you will include">[[ta p49.f5 2|Handoff: what the human’s options are, including time limit]]</td></tr>
+      </table>
+      <p class="q">4: Named authority and stop condition</p>
+      <p>Named person with override authority</p>
+      [[ta p49.f6 2|Named person with override authority]]
+      <p>Stop condition (what triggers a full halt of the workflow?)</p>
+      [[ta p49.f7 2|Stop condition]]
+      [[pg 50]]
+      <p class="q">What one piece of information is missing from your partner’s handoff package that a human decision-maker would need?</p>
+      [[ta p50.f1 3|What is missing from your partner’s handoff package]]
+    </div>
+  </section>
+
+  <section id="takeaways">
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>Governance is an ongoing control loop, not a one-off approval. The cycle is: detect, assess, respond, record and redesign.</li>
+      <li>Five exception types: missing or poor data, confidence threshold breach, boundary drift, conflicting objectives and downstream harm. The type determines the response.</li>
+      <li>Four intervention responses: escalation, checkpoint, override and stop condition. Each is appropriate for a different situation. Using the wrong one for the context is a governance failure.</li>
+      <li>An effective handoff gives the human four things: what the agentic AI was trying to do, what triggered the exception, what the AI recommends and what the human’s options are. Nothing more, nothing less.</li>
+    </ul>
+  </section>

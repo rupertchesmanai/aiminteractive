@@ -1,0 +1,6 @@
+p 2  OK   pdf words  130  html words  130  order match 1.000
+p 3  OK   pdf words  174  html words  174  order match 1.000
+p 4  OK   pdf words  104  html words  104  order match 1.000
+total PDF words checked: 408
+answer fields: 0 by page {} duplicates []
+RESULT: PASS

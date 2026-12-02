@@ -1,0 +1,9 @@
+p17  OK   pdf words  210  html words  205  order match 0.988  (approved omission: 'Module 2: Agentic AI risk')
+p18  OK   pdf words  251  html words  251  order match 0.988
+p19  OK   pdf words  154  html words  154  order match 1.000
+p20  OK   pdf words  196  html words  196  order match 1.000
+p21  OK   pdf words  218  html words  218  order match 1.000
+p22  OK   pdf words  118  html words  118  order match 1.000
+total PDF words checked: 1147
+answer fields: 9 by page {19: 3, 20: 2, 21: 2, 22: 2} duplicates []
+RESULT: PASS

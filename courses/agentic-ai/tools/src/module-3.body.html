@@ -1,0 +1,145 @@
+  <section id="what">
+    [[pg 23]]
+    <p>This module gives you a practical framework for decision boundaries: defined limits on what an AI system can decide, recommend or action within a workflow.</p>
+    <h2>What is a decision boundary?</h2>
+    <p>A decision boundary is a defined limit on what an AI system can decide, recommend, or action within a workflow. It answers three questions for every step in an agentic workflow:</p>
+    <ol class="lit">
+      <li>1. What can the AI do on its own?</li>
+      <li>2. What does it need human approval for?</li>
+      <li>3. What does it not touch at all?</li>
+    </ol>
+    <p>Boundaries fail quietly. In the onboarding system, the agent marks a manager as ready when they have not responded to the checklist, and it has done this across 200 previous onboardings. Nobody designed that behaviour. It emerged from a default. The AI was authorised to send the checklist. It was never clearly authorised to treat silence as confirmation. Someone should have defined the boundary: non-response for more than 48 hours triggers an escalation to HR, it does not count as readiness confirmation.</p>
+    <div class="act">
+      <h3>Activity: Unclear decision boundaries</h3>
+      <p>What do you think goes wrong when boundaries are not clearly defined? Share your answer.</p>
+      [[ta p23.f1 3|What goes wrong when boundaries are not clearly defined]]
+    </div>
+    [[pg 24]]
+    <p>Without clear boundaries, three things tend to happen:</p>
+    <ol class="lit">
+      <li>1. Over-delegation (the AI takes actions it was not equipped to handle)</li>
+      <li>2. Under-delegation (humans review decisions that do not need their attention, creating conditions for automation bias)</li>
+      <li>3. Boundary drift (the boundaries shift quietly as the system evolves)</li>
+    </ol>
+    <div class="callout">In practice this means boundary drift looks like a system that started by routing complaints and is now making resolution decisions nobody explicitly authorised.</div>
+    [[x Interactive · spot the drift]]
+      [[card m3-boundary-drift|alt|Story|Boundary Drift Detector|An AI’s remit quietly expands over six months. Tap the moment it drifted. Most people miss it.]]
+    [[/x]]
+  </section>
+
+  <section id="modes">
+    <h2>Three modes of delegation</h2>
+    <p>When planning a decision boundary you are considering one of three defined limits:</p>
+    <table class="wbt">
+      <tr><th style="width:34%">Mode</th><th>When to use it</th></tr>
+      <tr><td class="rh">1. AI decides and acts</td><td>Routine, structured decisions. Low stakes. Easily reversible. Full audit trail.</td></tr>
+      <tr><td class="rh">2. AI recommends, human approves</td><td>Context matters. Stakes are higher. Decision affects people directly.</td></tr>
+      <tr><td class="rh">3. Human decides, AI supports</td><td>High-stakes, ethically sensitive or legally significant. AI gathers information, human makes the call.</td></tr>
+    </table>
+  </section>
+
+  <section id="types">
+    [[pg 25]]
+    <h2>Decision frameworks</h2>
+    <h3>Five decision types</h3>
+    <p>With any step in a workflow, classify the type of decision to decide how much authority to delegate.</p>
+    <table class="wbt">
+      <tr><th>Decision type</th><th>What it looks like</th><th>Appropriate delegation</th></tr>
+      <tr><td class="rh">Routine and low risk</td><td>Predictable, structured, same answer every time. Easily reversible.</td><td>AI decides and acts.</td></tr>
+      <tr><td class="rh">Procedural</td><td>Follows clear rules but requires reading the situation to apply them correctly.</td><td>AI decides with monitoring.</td></tr>
+      <tr><td class="rh">Context-dependent</td><td>The right answer depends on circumstances not fully captured in the rules.</td><td>AI recommends, human approves.</td></tr>
+      <tr><td class="rh">High-stakes and high-impact</td><td>Significant consequences if wrong. Affects people, finances or compliance.</td><td>Human decides with AI support.</td></tr>
+      <tr><td class="rh">Ethical and judgement-based</td><td>Requires values, empathy, legal obligation or professional accountability.</td><td>Human decides. Always.</td></tr>
+    </table>
+    <div class="act">
+      <h3>Activity: Choose a decision/type</h3>
+      <p>Write down a decision or task from your own work that you would classify as context-dependent or higher and why.</p>
+      <p class="q">My chosen decision or task:</p>
+      [[ta p25.f1 3|My chosen decision or task]]
+      [[pg 26]]
+      <p class="q">Why I classified it as context-dependent or higher:</p>
+      [[ta p26.f1 3|Why I classified it as context-dependent or higher]]
+      <div class="callout">Choose a workflow you personally work within, not a large process you oversee from a distance. Aim for five to eight steps. Good examples include an approval process, a reporting cycle, a customer query handling process or a staff onboarding task.</div>
+    </div>
+  </section>
+
+  <section id="criteria">
+    <h2>Six delegation criteria</h2>
+    <p>For any decision you are considering delegating, ask these questions. The more answers that suggest caution, the more human involvement the decision needs.</p>
+    <table class="wbt">
+      <tr><th style="width:30%">Criterion</th><th>The question to ask</th></tr>
+      <tr><td class="rh">Reversibility</td><td>If the AI gets this wrong, how hard is it to undo?</td></tr>
+      <tr><td class="rh">Stakes</td><td>What is the cost of an error?</td></tr>
+      <tr><td class="rh">Ambiguity</td><td>How clear is the right answer?</td></tr>
+      <tr><td class="rh">Regulatory exposure</td><td>Are there legal or compliance obligations attached to this decision?</td></tr>
+      <tr><td class="rh">Data sensitivity</td><td>Whose data is involved and what could go wrong with it?</td></tr>
+      <tr><td class="rh">Stakeholder impact</td><td>Who is affected if this goes wrong?</td></tr>
+    </table>
+  </section>
+
+  <section id="tiers">
+    <h3>From criteria to deployment tiers</h3>
+    <p>Deploy at tier 1, gather evidence and revaluate when the system has earned it.</p>
+    [[pg 27]]
+    <table class="wbt">
+      <tr><th>Tier</th><th>What it means</th><th>When to use it</th></tr>
+      <tr><td class="rh">Tier 1: Supervised</td><td>Human approves every action before it is taken.</td><td>High-stakes, sensitive data, regulatory exposure, hard to reverse, or new deployment. Start here by default.</td></tr>
+      <tr><td class="rh">Tier 2: Constrained</td><td>AI acts within pre-approved boundaries. Human intervention for anything outside.</td><td>Task is well understood, boundary conditions clearly defined, monitoring in place, Tier 1 track record established.</td></tr>
+      <tr><td class="rh">Tier 3: Autonomous</td><td>AI acts independently within defined limits. High monitoring, regular audit.</td><td>Routine and low-stakes, errors easily reversible, strong track record, full governance controls including drift monitoring operational.</td></tr>
+    </table>
+  </section>
+
+  <section id="nondelegable">
+    <h2>Non-delegable decisions</h2>
+    <div class="act">
+      <h3>Activity: Non-delegable decisions</h3>
+      <p>What is one decision in your own area that you would be uncomfortable delegating to an AI, regardless of how capable the system was?</p>
+      [[ta p27.f1 3|A decision you would be uncomfortable delegating to an AI]]
+    </div>
+    <p>Some decisions cannot be delegated to an AI system. Not because the technology is not capable, but because the nature of the decision requires a human to be responsible for it in a way that cannot be substituted.</p>
+    <table class="wbt">
+      <tr><th style="width:26%">Category</th><th>What it includes</th></tr>
+      <tr><td class="rh">Statutory decisions</td><td>Decisions required by law to be made by a specific person or role. Employment termination in some jurisdictions. Regulatory submissions. Financial sign-offs above certain thresholds.</td></tr>
+      <tr><td class="rh">[[pgi 28]]Fiduciary and professional obligations</td><td>Decisions where a person has a duty of care or a professional obligation. Medical treatment. Legal advice. Financial planning. The obligation runs to the person, not to the process.</td></tr>
+      <tr><td class="rh">Ethical red lines</td><td>Decisions affecting vulnerable people, involving discrimination risk, or where fairness and human dignity are at stake. Hiring decisions. Access to services. Disciplinary action.</td></tr>
+    </table>
+    <div class="callout">Accountability does not transfer to agentic AI. The organisation that deploys the system is accountable for what it does. Documenting decision boundaries is how you demonstrate that the AI acted within its authority.</div>
+  </section>
+
+  <section id="drawline">
+    <div class="act">
+      <h3>Activity: Draw the line</h3>
+      <p>Using the onboarding system example from the module 1 activity ‘What would you change’, apply the decision boundary framework to the six design decisions.</p>
+      <p>For each of the six steps:</p>
+      <ol class="lit">
+        <li>1. Classify the decision type (routine, procedural, context-dependent, high-stakes or ethical).</li>
+        <li>2. Determine the appropriate delegation mode (AI acts, AI recommends or human decides).</li>
+        <li>3. Of all six steps, decide which one needs the most urgent boundary condition documented, and what should that boundary be?</li>
+      </ol>
+      [[recall Your review of the six design decisions|Module 1 · What would you change?|module-1.html#gradient|System access={p15.f01} · {p15.f02};Welcome email={p15.f03} · {p15.f04};Training assignment={p15.f05} · {p15.f06};Manager readiness={p15.f07} · {p15.f08};Day one issues={p15.f09} · {p15.f10};Escalation={p15.f11} · {p15.f12}]]
+      <table class="wbt form">
+        <tr><th style="width:17%">Step</th><th style="width:23%">Decision type</th><th style="width:24%">Delegation mode</th><th>Boundary condition to document</th></tr>
+        <tr><td class="rh">System access</td><td data-th="Decision type">[[sel p28.f01|System access: decision type|routine;procedural;context-dependent;high-stakes;ethical]]</td><td data-th="Delegation mode">[[sel p28.f02|System access: delegation mode|AI acts;AI recommends;human decides]]</td><td data-th="Boundary condition to document">[[ta p28.f03 2|System access: boundary condition to document]]</td></tr>
+        <tr><td class="rh">Welcome email</td><td data-th="Decision type">[[sel p28.f04|Welcome email: decision type|routine;procedural;context-dependent;high-stakes;ethical]]</td><td data-th="Delegation mode">[[sel p28.f05|Welcome email: delegation mode|AI acts;AI recommends;human decides]]</td><td data-th="Boundary condition to document">[[ta p28.f06 2|Welcome email: boundary condition to document]]</td></tr>
+        <tr><td class="rh">Training assignment</td><td data-th="Decision type">[[sel p28.f07|Training assignment: decision type|routine;procedural;context-dependent;high-stakes;ethical]]</td><td data-th="Delegation mode">[[sel p28.f08|Training assignment: delegation mode|AI acts;AI recommends;human decides]]</td><td data-th="Boundary condition to document">[[ta p28.f09 2|Training assignment: boundary condition to document]]</td></tr>
+        <tr><td class="rh">Manager readiness</td><td data-th="Decision type">[[sel p28.f10|Manager readiness: decision type|routine;procedural;context-dependent;high-stakes;ethical]]</td><td data-th="Delegation mode">[[sel p28.f11|Manager readiness: delegation mode|AI acts;AI recommends;human decides]]</td><td data-th="Boundary condition to document">[[ta p28.f12 2|Manager readiness: boundary condition to document]]</td></tr>
+        <tr><td class="rh">[[pgi 29]]Day one issues</td><td data-th="Decision type">[[sel p29.f1|Day one issues: decision type|routine;procedural;context-dependent;high-stakes;ethical]]</td><td data-th="Delegation mode">[[sel p29.f2|Day one issues: delegation mode|AI acts;AI recommends;human decides]]</td><td data-th="Boundary condition to document">[[ta p29.f3 2|Day one issues: boundary condition to document]]</td></tr>
+        <tr><td class="rh">Escalation triggers</td><td data-th="Decision type">[[sel p29.f4|Escalation triggers: decision type|routine;procedural;context-dependent;high-stakes;ethical]]</td><td data-th="Delegation mode">[[sel p29.f5|Escalation triggers: delegation mode|AI acts;AI recommends;human decides]]</td><td data-th="Boundary condition to document">[[ta p29.f6 2|Escalation triggers: boundary condition to document]]</td></tr>
+      </table>
+      <p class="q">What is the one boundary this system currently lacks that would have the most impact on its trustworthiness?</p>
+      [[ta p29.f7 3|The one boundary this system currently lacks]]
+    </div>
+    [[x Interactive · practise the call]]
+      [[card m3-draw-the-line||Sorting game|Draw the Line|Drag decision cards into “AI decides”, “AI recommends” or “human only”, with instant feedback.]]
+    [[/x]]
+  </section>
+
+  <section id="takeaways">
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>A decision boundary defines where AI authority ends and human authority begins. It is a design decision, not a technical setting.</li>
+      <li>Five decision types: routine, procedural, context-dependent, high-stakes and ethical. The type determines the appropriate delegation mode.</li>
+      <li>Accountability cannot be transferred to AI. The person or organisation that deploys the system is accountable for what it does, within and beyond its documented boundaries.</li>
+      <li>Non-delegable decisions exist in every organisation. Statutory obligations, fiduciary duties and ethical red lines must stay with humans regardless of AI capability.</li>
+    </ul>
+  </section>

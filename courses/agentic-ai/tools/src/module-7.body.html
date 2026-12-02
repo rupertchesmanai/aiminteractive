@@ -1,0 +1,94 @@
+  <section id="living">
+    [[pg 51]]
+    <p>Governance is not a static document. It is a living system of roles, processes and accountability structures that evolves with the AI it governs.</p>
+    <h2>Living governance system</h2>
+    <div class="act">
+      <h3>Activity: Living governance systems</h3>
+      <p>Score your organisation on a scale of 1 – 3 for each component:</p>
+      <ol class="lit">
+        <li>1. Absent or ad hoc</li>
+        <li>2. Partially in place</li>
+        <li>3. Documented and operating.</li>
+      </ol>
+      <p>In practice this means a named person reviews agentic AI system performance on a schedule, not just when something goes wrong.</p>
+      <table class="wbt form">
+        <tr><th style="width:26%">Component</th><th>What it means</th><th style="width:13%">Score</th></tr>
+        <tr><td class="rh">Documented decision logic</td><td>Every significant AI decision is documented: what the AI can do, what it cannot, who approved the boundary and when it was last reviewed.</td><td data-th="Score">[[sel p51.f1|Documented decision logic: score|1;2;3]]</td></tr>
+        <tr><td class="rh">Clear roles and responsibilities</td><td>Named individuals own specific governance functions. Not teams; people.</td><td data-th="Score">[[sel p51.f2|Clear roles and responsibilities: score|1;2;3]]</td></tr>
+        <tr><td class="rh">Approval processes</td><td>A defined pathway from AI idea to deployment, including who reviews it and what can block or pause it.</td><td data-th="Score">[[sel p51.f3|Approval processes: score|1;2;3]]</td></tr>
+        <tr><td class="rh">Monitoring and review cadence</td><td>Scheduled, proactive reviews of system performance against original intent. Not just when something goes wrong.</td><td data-th="Score">[[sel p51.f4|Monitoring and review cadence: score|1;2;3]]</td></tr>
+        <tr><td class="rh">[[pgi 52]]Risk escalation paths</td><td>When something unusual is detected, a clear path to the right person with the right information within a defined time frame.</td><td data-th="Score">[[sel p52.f1|Risk escalation paths: score|1;2;3]]</td></tr>
+        <tr><td class="rh">Governance documentation and evidence</td><td>A record that governance is happening: review outputs, incident logs, audit findings.</td><td data-th="Score">[[sel p52.f2|Governance documentation and evidence: score|1;2;3]]</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="guardrails">
+    <h2>Six types of guardrails</h2>
+    <p>Guardrails are the constraints and controls built into an AI system to keep it operating within its intended boundaries. Effective governance has all six governance types covering the full lifecycle of an agentic system.</p>
+    <table class="wbt">
+      <tr><th>Guardrail type</th><th>What it controls</th><th>Example</th></tr>
+      <tr><td class="rh">Input</td><td>What data and instructions the AI can receive.</td><td>Data quality checks. Filtering sensitive data before processing. Blocking out-of-scope prompts.</td></tr>
+      <tr><td class="rh">Decision and behavioural</td><td>What choices the AI can make and how it reasons.</td><td>Human approval above a confidence threshold. Blocking high-risk decision pathways.</td></tr>
+      <tr><td class="rh">Execution and tool-use</td><td>What actions the AI can take and which systems it can interact with.</td><td>Limiting API access. Requiring confirmation before external communications.</td></tr>
+      <tr><td class="rh">Output</td><td>What the AI can produce and send.</td><td>Reviewing generated communications. Flagging outputs outside expected parameters.</td></tr>
+      <tr><td class="rh">[[pgi 53]]Governance and monitoring</td><td>The oversight mechanisms operating continuously after deployment.</td><td>Anomaly detection. Scheduled sampling. Audit trails. Regular reporting to governance function.</td></tr>
+      <tr><td class="rh">Architectural and infrastructure</td><td>Technical constraints built into the system design.</td><td>Role-based access controls. Logging that cannot be disabled by the AI. Failover to human control.</td></tr>
+    </table>
+    <div class="callout">Most governance effort goes into output review. The gaps are usually in input controls, monitoring cadence and architectural constraints designed before deployment.</div>
+    [[x Interactive · which control would have caught it?]]
+      [[card m7-guardrail-match|alt|Matching game|Guardrail Match|Match six guardrail types to real incidents against the clock. Which control would have caught it?]]
+    [[/x]]
+  </section>
+
+  <section id="accountability">
+    <h2>Accountability</h2>
+    <table class="wbt">
+      <tr><th style="width:26%">Level</th><th>What it requires</th></tr>
+      <tr><td class="rh">Individual accountability</td><td>A named person for each governance function. Clear documentation of what they are responsible for. Authority to act and a path to escalate.</td></tr>
+      <tr><td class="rh">Organisational accountability</td><td>Governance that reflects the organisation’s actual values and risk appetite, not a copied template. Policies that address the specific AI use cases in the portfolio.</td></tr>
+    </table>
+    <div class="callout">Governance copied from a template is not governance. Ask yourself, would the people most affected by your AI systems recognise the governance framework as fair and specific to their context?</div>
+  </section>
+
+  <section id="selfassess">
+    [[pg 54]]
+    <div class="act">
+      <h3>Activity: Governance self-assessment</h3>
+      <p>For each component, rate your organisation:</p>
+      <ol class="lit">
+        <li>1 = absent or ad hoc</li>
+        <li>2 = partially in place</li>
+        <li>3 = documented and operating</li>
+      </ol>
+      <table class="wbt form">
+        <tr><th style="width:6%">#</th><th>Question to ask</th><th>What to consider</th><th style="width:14%">Score 1-3</th></tr>
+        <tr><td class="rh n">1</td><td>Do we have clear policies guiding AI development and use?</td><td>Do teams know what AI can and cannot do in each context?</td><td data-th="Score 1-3">[[sel p54.f1|Question 1: score|1;2;3]]</td></tr>
+        <tr><td class="rh n">2</td><td>Do teams know who approves AI use cases and AI-related decisions?</td><td>Is there a defined pathway from AI idea to deployment?</td><td data-th="Score 1-3">[[sel p54.f2|Question 2: score|1;2;3]]</td></tr>
+        <tr><td class="rh n">3</td><td>Are success and risk metrics documented for each AI project?</td><td>Do we know what good performance looks like and what signals a problem?</td><td data-th="Score 1-3">[[sel p54.f3|Question 3: score|1;2;3]]</td></tr>
+        <tr><td class="rh n">4</td><td>Do we have monitoring processes in place?</td><td>Are these proactive and scheduled, or reactive and incident-triggered?</td><td data-th="Score 1-3">[[sel p54.f4|Question 4: score|1;2;3]]</td></tr>
+        <tr><td class="rh n">5</td><td>Does our governance reflect our values, or is it copied and generic?</td><td>Would the people affected by our AI systems recognise it as fair?</td><td data-th="Score 1-3">[[sel p54.f5|Question 5: score|1;2;3]]</td></tr>
+        <tr><td class="rh n">6</td><td>Can we name the person accountable for each significant governance function?</td><td>Are roles and responsibilities clearly defined across teams?</td><td data-th="Score 1-3">[[sel p54.f6|Question 6: score|1;2;3]]</td></tr>
+      </table>
+      <p class="q">Write your two lowest-scoring areas and why they scored low.</p>
+      [[ta p54.f7 3|Your two lowest-scoring areas and why]]
+      <p class="q">Based on your assessment, what is the one governance gap you would address first? (The one that would have the most leverage on everything else)</p>
+      [[ta p54.f8 3|The one governance gap you would address first]]
+    </div>
+    [[x Interactive · see your weakest link]]
+      [[card m7-governance-health-check||Self-assessment|Governance Health Check|Rate your organisation on six components. A live radar chart reveals your weakest link.]]
+    [[/x]]
+    [[pg 55]]
+    <div class="callout">Governance that works is understood by the people who operate it. The test: can the people closest to the AI systems tell you who is accountable and when the last review was?</div>
+  </section>
+
+  <section id="takeaways">
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>Governance is a living system, not a one-off approval. It requires documented decision logic, clear roles, approval processes, monitoring, escalation paths and evidence.</li>
+      <li>Six guardrail types cover the full lifecycle: input, decision and behavioural, execution and tool-use, output, governance and monitoring, and architectural.</li>
+      <li>Individual accountability means a named person owns each governance function. Organisational accountability means governance reflects values and risk appetite, not just regulatory minimum.</li>
+      <li>Governance that works is understood by the people who operate it. The single most reliable signal: can the people closest to the system tell you who is accountable and when the last review was?</li>
+    </ul>
+    <div class="callout">In practice individual accountability means before an agentic AI system goes live, you should be able to name the person who would be called at 9pm if it caused a significant problem.</div>
+  </section>

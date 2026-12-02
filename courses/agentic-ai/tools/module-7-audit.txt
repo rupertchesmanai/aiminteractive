@@ -1,0 +1,8 @@
+p51  OK   pdf words  166  html words  163  order match 0.954  (approved omission: 'Module 7: Governance')
+p52  OK   pdf words  171  html words  171  order match 0.772
+p53  OK   pdf words  156  html words  156  order match 0.949
+p54  OK   pdf words  204  html words  204  order match 0.814
+p55  OK   pdf words  168  html words  168  order match 1.000
+total PDF words checked: 865
+answer fields: 14 by page {51: 4, 52: 2, 54: 8} duplicates []
+RESULT: PASS

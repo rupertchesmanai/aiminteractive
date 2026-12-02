@@ -1,0 +1,6 @@
+p65  OK   pdf words  181  html words  181  order match 1.000
+p66  OK   pdf words  194  html words  194  order match 1.000
+p67  OK   pdf words  114  html words  114  order match 1.000
+total PDF words checked: 489
+answer fields: 0 by page {} duplicates []
+RESULT: PASS

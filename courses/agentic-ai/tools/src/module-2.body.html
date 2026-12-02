@@ -1,0 +1,111 @@
+  <section id="intro">
+    [[pg 17]]
+    <p>Understanding agentic risks is the fastest way to sharpen your design instincts for safe workflows. In traditional AI, the prevalent risk is the wrong answer which requires the user to evaluate and act appropriately. Agentic AI can create errors that are not easily contained. A system that produces a wrong action may go unnoticed for some time, during which it may have already sent communications, updated records, triggered downstream processes and handed work to other systems.</p>
+  </section>
+
+  <section id="cascade">
+    <h2>Cascade and contagion risk</h2>
+    <p>Errors in agentic systems propagate across process boundaries in ways traditional workflows do not.</p>
+    <p><b>Cascade risk:</b> one error, multiplied at machine speed. The same flaw fires across every instance the system is running simultaneously.</p>
+    <p>For example, if an onboarding agent marks the manager as ready when they do not respond for two hundred onboarding processes at once, the same flaw fires two hundred times before anyone notices.</p>
+    <p><b>Contagion risk:</b> errors cross into different processes. A wrong decision in one part of the workflow flows downstream into other systems, other teams, other outcomes.</p>
+    <p>For example, a wrong access provisioning decision flows into the security system.</p>
+    <div class="callout">The speed and scale that make agentic AI so powerful are the same qualities that can make its failures so consequential.</div>
+    [[x Interactive · see it in action]]
+      [[card m2-cascade-machine||Simulation|The Cascade Machine|Inject one small error and watch it propagate at machine speed, then contain it with a checkpoint.]]
+    [[/x]]
+  </section>
+
+  <section id="categories">
+    [[pg 18]]
+    <h2>Three risk categories</h2>
+    <p>Agentic AI risks fall into three categories. A single failure can sit across all three.</p>
+    <table class="wbt">
+      <tr><th>Category</th><th>What it covers</th></tr>
+      <tr><td class="rh">Operational</td><td>How the work actually gets done. Incorrect task execution, errors propagating across systems, poor data quality, security vulnerabilities, escalation failures. Also includes epistemic risk: relying on outputs you cannot independently verify even if you wanted to.</td></tr>
+      <tr><td class="rh">Ethical</td><td>How the system impacts on people, fairness and trust. Bias in automated decisions, loss of human judgement, automation bias, lack of transparency in how decisions were reached.</td></tr>
+      <tr><td class="rh">Governance</td><td>Accountability, compliance and organisational control. Accountability gaps, regulatory exposure, reputational damage, drift risk as model behaviour changes, concentration risk from single vendor dependency.</td></tr>
+    </table>
+  </section>
+
+  <section id="aircanada">
+    <div class="act">
+      <h3>Activity: Moffatt v Air Canada</h3>
+      <p>Jake Moffatt’s grandmother passed away. He visited Air Canada’s website to book a bereavement fare and used the airline’s AI chatbot for help. The chatbot told him he could apply for the discounted rate within 90 days of travel. He screenshot the conversation, booked his flight and submitted the claim. Air Canada refused it and admitted the chatbot had given him incorrect information.</p>
+      <p>Moffatt took the case to the British Columbia Civil Resolution Tribunal. Air Canada argued the chatbot was a separate legal entity responsible for its own actions. The tribunal rejected this, found Air Canada liable for negligent misrepresentation and ordered compensation.</p>
+      <p>The dollar amount was around $650 Canadian. The legal precedent was global: you cannot disclaim responsibility for your AI tools. If it speaks for you, you are accountable for what it says.</p>
+      [[pg 19]]
+      <p class="lead-in">Questions:</p>
+      <p class="q">1. What risks do you see in this case and where does each risk fit within the three risk categories? (Operational, ethical, governance)</p>
+      [[ta p19.f1 3|Question 1: risks and their categories]]
+      <p class="q">2. Air Canada’s chatbot could only give information. How would the risk profile change if the system had been agentic? e.g. if it was authorised to apply discounts, update bookings and trigger refunds automatically.</p>
+      [[ta p19.f2 3|Question 2: how the risk profile changes]]
+      <p class="q">3. Where did Air Canada’s accountability gap sit: before deployment, during deployment or after something went wrong?</p>
+      [[ta p19.f3 3|Question 3: where the accountability gap sat]]
+    </div>
+    [[x Interactive · work the case]]
+      [[card m2-air-canada|alt|Case study|Moffatt v Air Canada|Evidence appears card by card. Vote on who is accountable before the tribunal’s ruling is revealed.]]
+    [[/x]]
+  </section>
+
+  <section id="bias">
+    <h2>Automation bias</h2>
+    <p>There is a risk that does not show up in system logs but in the people watching the system. Automation bias is the tendency to trust AI outputs without adequately questioning them. The more reliable a system appears or the busier the person supervising it, the stronger the risk.</p>
+    <p>Agentic systems add value by reducing the burden of oversight. When oversight diminishes to the point of errors proceeding unquestioned however, you have exchanged one problem for another.</p>
+    [[pg 20]]
+    <p>The governance response to automation bias is not to tell people to be better or try harder. It is to design the oversight so that meaningful review is required, not optional.</p>
+  </section>
+
+  <section id="golive">
+    <div class="act">
+      <h3>Activity: Before it goes live</h3>
+      <p>You are in the final sign-off meeting before an agentic system goes live. For each scenario below, read the system details and decide:</p>
+      <ol class="lit">
+        <li>1. Your decision: will you sign off or not?</li>
+        <li>2. The one factor that most influenced your decision</li>
+        <li>3. What would need to change (if anything) to make you reverse your decision</li>
+      </ol>
+      <div class="scenario">
+        <h4>Scenario A: Customer communications system</h4>
+        <p>The system workflow is triggered by a change in a customer’s subscription status. The AI generates a personalised account update email and sends it within clearly documented goals and boundaries. The workflow escalates to a human if the customer has lodged a complaint in the last 90 days. A full audit trail records every communication sent. Accountability sits with the Head of Customer Experience. The main design gap is that drift monitoring begins in month three rather than at go-live.</p>
+        <p class="q">1. Sign off? [[yn x.m2.signoff.a]]</p>
+        <p class="q">2. What most influenced your decision?</p>
+        [[ta p20.f1 3|Scenario A: what most influenced your decision]]
+        <p class="q">3. What would change your decision?</p>
+        [[ta p20.f2 3|Scenario A: what would change your decision]]
+      </div>
+      [[pg 21]]
+      <div class="scenario">
+        <h4>Scenario B: Onboarding system</h4>
+        <p>Refer to the onboarding system activity What would you change (module 1). There were three flaws remain in the design: the system marks a manager as ready if they have not responded within three days and continues without escalating; escalation only triggers if a core system goes completely offline; and no named individual has been assigned accountability for what happens after day one.</p>
+        [[recall Your review of the onboarding design|Module 1 · What would you change?|module-1.html#gradient|System access={p15.f01} · {p15.f02};Welcome email={p15.f03} · {p15.f04};Training assignment={p15.f05} · {p15.f06};Manager readiness={p15.f07} · {p15.f08};Day one issues={p15.f09} · {p15.f10};Escalation={p15.f11} · {p15.f12}]]
+        <p class="q">1. Sign off? [[yn x.m2.signoff.b]]</p>
+        <p class="q">2. What most influenced your decision?</p>
+        [[ta p21.f1 3|Scenario B: what most influenced your decision]]
+        <p class="q">3. What would change your decision?</p>
+        [[ta p21.f2 3|Scenario B: what would change your decision]]
+      </div>
+      <div class="scenario">
+        <h4>Scenario C: Procurement approvals system</h4>
+        <p>A procurement workflow uses AI to handle routine purchase order approvals under $10,000. When a purchase order is submitted, the system checks the request against supplier information and approves straightforward orders automatically. If something appears unusual, it escalates the order for human review.</p>
+        <p>Some controls are already in place. The goal of the workflow is clearly defined, and a complete audit trail records every approval and escalation.</p>
+        <p>However, three important gaps remain. The system relies on a supplier database that does not yet have data quality controls in place. Accountability has been assigned to the Finance team, but not to a named individual. Suppliers who interact with the process have also not been told that AI is involved in approving their orders.</p>
+        <p class="q">1. Sign off? [[yn x.m2.signoff.c]]</p>
+        [[pgi 22]]
+        <p class="q">2. What most influenced your decision?</p>
+        [[ta p22.f1 3|Scenario C: what most influenced your decision]]
+        <p class="q">3. What would change your decision?</p>
+        [[ta p22.f2 3|Scenario C: what would change your decision]]
+      </div>
+    </div>
+  </section>
+
+  <section id="takeaways">
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>Agentic AI risk is not a wrong answer, it is a wrong action taken at speed across a connected process. Errors cascade across system boundaries in ways traditional workflows do not.</li>
+      <li>Three categories of risk: operational (how the work gets done), ethical (impact on people and fairness), governance (accountability, compliance and control).</li>
+      <li>Accountability does not transfer to agentic AI. If your system takes an action, your organisation owns the consequence.</li>
+      <li>Governance is not a compliance layer added after deployment. It is a set of design decisions made before a system goes live. If you do not make them deliberately, they get made by default.</li>
+    </ul>
+  </section>

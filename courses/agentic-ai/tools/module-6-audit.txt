@@ -1,0 +1,8 @@
+p46  OK   pdf words  167  html words  164  order match 0.961  (approved omission: 'Module 6: Interventions')
+p47  OK   pdf words  206  html words  206  order match 0.874
+p48  OK   pdf words  147  html words  147  order match 0.918
+p49  OK   pdf words   89  html words   89  order match 1.000
+p50  OK   pdf words  124  html words  124  order match 1.000
+total PDF words checked: 733
+answer fields: 10 by page {46: 1, 48: 1, 49: 7, 50: 1} duplicates []
+RESULT: PASS

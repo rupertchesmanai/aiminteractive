@@ -1,0 +1,15 @@
+p 5  OK   pdf words  298  html words  294  order match 0.993  (approved omission: 'Module 1: Agentic AI')
+p 6  OK   pdf words  185  html words  185  order match 1.000
+p 7  OK   pdf words  258  html words  258  order match 0.950
+p 8  OK   pdf words  138  html words  138  order match 1.000
+p 9  OK   pdf words  229  html words  229  order match 0.948
+p10  OK   pdf words  263  html words  263  order match 0.741
+p11  OK   pdf words  208  html words  208  order match 1.000
+p12  OK   pdf words  196  html words  196  order match 0.959
+p13  OK   pdf words  222  html words  222  order match 1.000
+p14  OK   pdf words  115  html words  115  order match 0.904
+p15  OK   pdf words  150  html words  150  order match 1.000
+p16  OK   pdf words  194  html words  194  order match 0.964
+total PDF words checked: 2456
+answer fields: 20 by page {6: 1, 8: 4, 9: 1, 12: 1, 13: 1, 15: 12} duplicates []
+RESULT: PASS

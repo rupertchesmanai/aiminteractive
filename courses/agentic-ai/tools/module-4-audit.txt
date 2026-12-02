@@ -1,0 +1,10 @@
+p30  OK   pdf words  123  html words  118  order match 0.979  (approved omission: 'Module 4: Tasks and decisions')
+p31  OK   pdf words  133  html words  133  order match 0.845
+p32  OK   pdf words  197  html words  197  order match 0.640
+p33  OK   pdf words  233  html words  233  order match 0.983
+p34  OK   pdf words  180  html words  180  order match 0.778
+p35  OK   pdf words  137  html words  137  order match 0.971
+p36  OK   pdf words  131  html words  131  order match 1.000
+total PDF words checked: 1134
+answer fields: 16 by page {30: 2, 31: 1, 33: 1, 34: 2, 35: 7, 36: 3} duplicates []
+RESULT: PASS

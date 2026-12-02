@@ -1,0 +1,10 @@
+p23  OK   pdf words  192  html words  188  order match 0.982  (approved omission: 'Module 3: Decision boundaries')
+p24  OK   pdf words  143  html words  143  order match 0.958
+p25  OK   pdf words  146  html words  146  order match 0.848
+p26  OK   pdf words  162  html words  162  order match 1.000
+p27  OK   pdf words  196  html words  196  order match 0.842
+p28  OK   pdf words  190  html words  190  order match 0.960
+p29  OK   pdf words  113  html words  113  order match 1.000
+total PDF words checked: 1142
+answer fields: 23 by page {23: 1, 25: 1, 26: 1, 27: 1, 28: 12, 29: 7} duplicates []
+RESULT: PASS

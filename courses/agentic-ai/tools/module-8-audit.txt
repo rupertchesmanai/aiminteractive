@@ -1,0 +1,12 @@
+p56  OK   pdf words  198  html words  193  order match 0.803  (approved omission: 'Module 8: Pilots to workflows')
+p57  OK   pdf words  172  html words  172  order match 0.942
+p58  OK   pdf words  145  html words  145  order match 0.931
+p59  OK   pdf words   85  html words   85  order match 1.000
+p60  OK   pdf words   84  html words   84  order match 0.982
+p61  OK   pdf words   78  html words   78  order match 1.000
+p62  OK   pdf words   20  html words   20  order match 1.000
+p63  OK   pdf words   86  html words   86  order match 1.000
+p64  OK   pdf words  241  html words  241  order match 1.000
+total PDF words checked: 1109
+answer fields: 39 by page {59: 4, 60: 13, 61: 8, 62: 7, 63: 7} duplicates []
+RESULT: PASS
