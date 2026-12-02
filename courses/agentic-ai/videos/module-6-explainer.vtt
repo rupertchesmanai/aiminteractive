@@ -1,0 +1,196 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:03.620
+Your workflow map shows where things can go wrong.
+
+00:00:03.670 --> 00:00:09.880
+So pick the most significant failure point, and ask: if it happened today, what would actually occur?
+
+00:00:09.930 --> 00:00:11.400
+Not what should happen.
+
+00:00:11.450 --> 00:00:13.290
+What would actually happen.
+
+00:00:13.340 --> 00:00:17.712
+For most workflows, the honest answer is: nobody would know for a while.
+
+00:00:22.462 --> 00:00:29.392
+The governance layer you added covers the steady state: what gets logged, who is accountable, what good looks like.
+
+00:00:29.442 --> 00:00:32.102
+This module is about the exception state.
+
+00:00:32.152 --> 00:00:37.142
+When the AI is uncertain, fails silently, or acts outside its boundaries.
+
+00:00:37.192 --> 00:00:40.612
+Every one of those needs a response designed in advance.
+
+00:00:40.662 --> 00:00:45.661
+If it is not designed before deployment, it gets improvised after something has gone wrong.
+
+00:00:46.611 --> 00:00:51.021
+There are five types of exception, and the type determines the response.
+
+00:00:51.071 --> 00:00:56.391
+Missing or poor data: the output looks plausible, but the input was flawed.
+
+00:00:56.441 --> 00:01:02.841
+A confidence threshold breach: the AI is uncertain, but proceeds unless a threshold is defined.
+
+00:01:02.891 --> 00:01:07.891
+Boundary drift: it gradually takes on decisions it was never authorised to make.
+
+00:01:07.941 --> 00:01:14.681
+Conflicting objectives: its instructions point in different directions, and it resolves the conflict with its own logic.
+
+00:01:14.731 --> 00:01:20.581
+And downstream harm: the action is correct within its scope, but harms someone outside it.
+
+00:01:20.631 --> 00:01:23.315
+That last one is the hardest to design for.
+
+00:01:24.265 --> 00:01:26.465
+There are four ways to intervene.
+
+00:01:26.515 --> 00:01:32.635
+Escalation: the AI flags the situation to a human, and keeps operating while they review.
+
+00:01:32.685 --> 00:01:37.915
+A checkpoint: the AI pauses, and does not continue until a human approves.
+
+00:01:37.965 --> 00:01:42.705
+An override: a human takes control of a specific action or decision.
+
+00:01:42.755 --> 00:01:48.685
+And a stop condition: the AI halts the workflow entirely until a human restarts it.
+
+00:01:48.735 --> 00:01:51.425
+Each one needs something defined in advance.
+
+00:01:51.475 --> 00:01:52.875
+A named recipient.
+
+00:01:52.925 --> 00:01:54.425
+A maximum wait time.
+
+00:01:54.475 --> 00:01:55.745
+Override rights.
+
+00:01:55.795 --> 00:01:57.208
+A restart protocol.
+
+00:01:58.158 --> 00:02:02.118
+The two that people confuse are escalation and checkpoint.
+
+00:02:02.168 --> 00:02:06.368
+With escalation, the AI continues while a human is informed.
+
+00:02:06.418 --> 00:02:09.638
+With a checkpoint, the AI stops and waits.
+
+00:02:09.688 --> 00:02:16.688
+Choose escalation where a checkpoint was needed, and an irreversible action may already be done before anyone responds.
+
+00:02:16.738 --> 00:02:20.828
+And in regulated industries, some actions trigger a mandatory halt.
+
+00:02:20.878 --> 00:02:23.499
+Those are non-negotiable stop conditions.
+
+00:02:24.449 --> 00:02:28.489
+Together these form a control loop, not a hierarchy.
+
+00:02:28.539 --> 00:02:29.319
+Detect.
+
+00:02:29.369 --> 00:02:30.079
+Assess.
+
+00:02:30.129 --> 00:02:30.949
+Respond.
+
+00:02:30.999 --> 00:02:31.779
+Record.
+
+00:02:31.829 --> 00:02:33.079
+Redesign.
+
+00:02:33.129 --> 00:02:35.649
+A threshold breach triggers an escalation.
+
+00:02:35.699 --> 00:02:38.029
+The reviewer exercises an override.
+
+00:02:38.079 --> 00:02:40.749
+If that fails, a stop condition fires.
+
+00:02:40.799 --> 00:02:43.559
+And each outcome feeds back into the design.
+
+00:02:43.609 --> 00:02:45.399
+The loop has to close.
+
+00:02:45.449 --> 00:02:48.109
+Detection without response is just logging.
+
+00:02:48.159 --> 00:02:50.913
+Response without learning is just firefighting.
+
+00:02:51.863 --> 00:02:55.683
+An escalation is only as good as what the human receives.
+
+00:02:55.733 --> 00:02:57.393
+They need four things.
+
+00:02:57.443 --> 00:03:01.273
+What the AI was trying to do, in one plain sentence.
+
+00:03:01.323 --> 00:03:05.323
+What triggered the exception: the meaning, not the raw data.
+
+00:03:05.373 --> 00:03:09.183
+What the AI recommends, with its confidence and its reasoning.
+
+00:03:09.233 --> 00:03:12.593
+And what the human's options are, with a time limit.
+
+00:03:12.643 --> 00:03:15.533
+The most common failure is the data dump.
+
+00:03:15.583 --> 00:03:17.083
+And watch the threshold.
+
+00:03:17.133 --> 00:03:20.563
+Set it too low, and people start ignoring escalations.
+
+00:03:20.613 --> 00:03:23.761
+Alert fatigue is as serious as under-escalation.
+
+00:03:24.711 --> 00:03:26.651
+Four things to take away.
+
+00:03:26.701 --> 00:03:30.431
+Governance is a control loop, not a one-off approval.
+
+00:03:30.481 --> 00:03:33.401
+The type of exception determines the response.
+
+00:03:33.451 --> 00:03:38.921
+Escalation, checkpoint, override and stop each fit a different situation.
+
+00:03:38.971 --> 00:03:44.961
+And an effective handoff gives the human four things, nothing more and nothing less.
+
+00:03:45.011 --> 00:03:50.011
+Ask yourself: if you received your own handoff at nine at night, could you decide?
+
+00:03:50.061 --> 00:03:52.671
+You have now designed this for one workflow.
+
+00:03:52.721 --> 00:03:54.021
+What about fifty?
+
+00:03:54.071 --> 00:03:55.668
+That is Module 7.

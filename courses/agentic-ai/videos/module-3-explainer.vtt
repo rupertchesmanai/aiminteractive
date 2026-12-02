@@ -1,0 +1,211 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:05.530
+In the last module, three systems were waiting for sign-off, and each had a gap.
+
+00:00:05.580 --> 00:00:07.520
+A missing escalation trigger.
+
+00:00:07.570 --> 00:00:10.760
+Accountability given to a team, not a person.
+
+00:00:10.810 --> 00:00:13.440
+Monitoring put off until month three.
+
+00:00:13.490 --> 00:00:15.730
+Each of those is the same failure.
+
+00:00:15.780 --> 00:00:22.023
+Nobody defined clearly enough where the AI's authority ended, so the system filled the gap by default.
+
+00:00:26.773 --> 00:00:34.143
+A decision boundary is a defined limit on what an AI system can decide, recommend or action within a workflow.
+
+00:00:34.193 --> 00:00:35.983
+It answers three questions.
+
+00:00:36.033 --> 00:00:38.043
+What can the AI do on its own?
+
+00:00:38.093 --> 00:00:40.203
+What does it need human approval for?
+
+00:00:40.253 --> 00:00:42.673
+And what does it not touch at all?
+
+00:00:42.723 --> 00:00:45.623
+These are not technical settings buried in a system.
+
+00:00:45.673 --> 00:00:49.972
+They are design decisions, and someone has to make them deliberately.
+
+00:00:50.922 --> 00:00:53.182
+There are three modes of delegation.
+
+00:00:53.232 --> 00:00:56.502
+In mode one, the AI decides and acts.
+
+00:00:56.552 --> 00:01:02.132
+That suits routine, low-stakes decisions that are easy to reverse and leave a full audit trail.
+
+00:01:02.182 --> 00:01:03.952
+Reordering office supplies.
+
+00:01:04.002 --> 00:01:06.102
+Sending a standard acknowledgement.
+
+00:01:06.152 --> 00:01:10.172
+In mode two, the AI recommends and a human approves.
+
+00:01:10.222 --> 00:01:15.342
+That is for higher stakes, where context matters or the decision affects someone directly.
+
+00:01:15.392 --> 00:01:16.942
+Routing a complaint.
+
+00:01:16.992 --> 00:01:23.062
+In mode three, the human decides and the AI supports, gathering and organising the information.
+
+00:01:23.112 --> 00:01:28.018
+That is anything you would not want to explain to an auditor as: the system made the call.
+
+00:01:28.968 --> 00:01:32.428
+Without clear boundaries, three things tend to happen.
+
+00:01:32.478 --> 00:01:40.108
+Over-delegation: the AI takes actions it was not equipped to take well, and nobody notices until something goes wrong.
+
+00:01:40.158 --> 00:01:46.688
+Under-delegation: people review decisions that never needed them, and start approving without really checking.
+
+00:01:46.738 --> 00:01:56.556
+And boundary drift: the limits shift quietly as the system, the workflow and the people change, until the design no longer matches what the system does.
+
+00:01:57.506 --> 00:01:59.816
+So how do you place a decision?
+
+00:01:59.866 --> 00:02:01.536
+Start with its type.
+
+00:02:01.586 --> 00:02:06.326
+Routine and low-risk decisions: the AI decides and acts.
+
+00:02:06.376 --> 00:02:13.856
+Procedural decisions follow clear rules but need the situation read correctly: the AI decides, with monitoring.
+
+00:02:13.906 --> 00:02:19.066
+Context-dependent decisions: the AI recommends and a human approves.
+
+00:02:19.116 --> 00:02:24.506
+High-stakes, high-impact decisions: a human decides, with AI support.
+
+00:02:24.556 --> 00:02:28.806
+And ethical, judgement-based decisions: a human decides.
+
+00:02:28.856 --> 00:02:29.665
+Always.
+
+00:02:30.615 --> 00:02:33.235
+Then test it with six questions.
+
+00:02:33.285 --> 00:02:38.205
+Reversibility: if the AI gets this wrong, how hard is it to undo?
+
+00:02:38.255 --> 00:02:41.085
+Stakes: what does an error cost?
+
+00:02:41.135 --> 00:02:44.375
+Ambiguity: how clear is the right answer?
+
+00:02:44.425 --> 00:02:48.255
+Regulatory exposure: are there legal obligations attached?
+
+00:02:48.305 --> 00:02:51.495
+Data sensitivity: whose data is involved?
+
+00:02:51.545 --> 00:02:55.595
+And stakeholder impact: who is affected if it goes wrong?
+
+00:02:55.645 --> 00:02:59.665
+The more answers point to caution, the more human involvement you need.
+
+00:02:59.715 --> 00:03:02.696
+Reversibility is the most useful single test.
+
+00:03:03.645 --> 00:03:06.965
+Those answers tell you which deployment tier to start in.
+
+00:03:07.015 --> 00:03:11.135
+Tier one, supervised: a human approves every action.
+
+00:03:11.185 --> 00:03:14.125
+New deployments should almost always start here.
+
+00:03:14.175 --> 00:03:21.095
+Tier two, constrained: the AI acts within pre-approved boundaries, once it has shown reliable behaviour.
+
+00:03:21.145 --> 00:03:28.355
+Tier three, autonomous: only for routine, reversible work with a strong track record and full monitoring.
+
+00:03:28.405 --> 00:03:30.755
+A task earns its way up with evidence.
+
+00:03:30.805 --> 00:03:35.543
+And moving to tier three is a deliberate governance decision, not just the passage of time.
+
+00:03:36.493 --> 00:03:38.753
+Some decisions never move.
+
+00:03:38.803 --> 00:03:42.943
+Statutory decisions, which the law assigns to a specific person.
+
+00:03:42.993 --> 00:03:47.863
+Fiduciary and professional obligations, where a duty of care sits with a person.
+
+00:03:47.913 --> 00:03:54.223
+And ethical red lines: decisions touching vulnerable people, fairness or human dignity.
+
+00:03:54.273 --> 00:03:56.833
+Accountability does not transfer either.
+
+00:03:56.883 --> 00:04:03.273
+You move from being accountable for doing the task to being accountable for designing and overseeing the system that does it.
+
+00:04:03.323 --> 00:04:06.273
+That makes the documented boundary your evidence.
+
+00:04:06.323 --> 00:04:11.447
+Without one, you cannot show whether the AI acted inside its authority or outside it.
+
+00:04:12.397 --> 00:04:14.277
+Four things to take away.
+
+00:04:14.327 --> 00:04:19.307
+A decision boundary is where AI authority ends and human authority begins.
+
+00:04:19.357 --> 00:04:22.687
+It is a design decision, not a technical setting.
+
+00:04:22.737 --> 00:04:25.827
+The type of decision sets the mode of delegation.
+
+00:04:25.877 --> 00:04:28.897
+Accountability cannot be transferred to the AI.
+
+00:04:28.947 --> 00:04:33.707
+And some decisions stay with humans however capable the system becomes.
+
+00:04:33.757 --> 00:04:36.207
+Start every design with that list.
+
+00:04:36.257 --> 00:04:38.617
+But some steps are hard to classify.
+
+00:04:38.667 --> 00:04:41.977
+Is a manager's silence routine, or a judgement call?
+
+00:04:42.027 --> 00:04:44.247
+For those you need a sharper tool.
+
+00:04:44.297 --> 00:04:45.758
+That is Module 4.

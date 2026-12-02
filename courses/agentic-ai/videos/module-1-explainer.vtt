@@ -1,0 +1,256 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:07.500
+Imagine your organisation announces that, from next month, every new starter will be onboarded by an AI system.
+
+00:00:07.550 --> 00:00:11.600
+Welcome emails, system access, training, manager readiness.
+
+00:00:11.650 --> 00:00:12.540
+All of it.
+
+00:00:12.590 --> 00:00:16.700
+Before that goes live, what is the first question you would want answered?
+
+00:00:16.750 --> 00:00:17.650
+Hold on to it.
+
+00:00:17.700 --> 00:00:20.272
+That question is what this course is about.
+
+00:00:25.022 --> 00:00:31.062
+Agentic AI is artificial intelligence that acts with a degree of autonomy in pursuit of a goal.
+
+00:00:31.112 --> 00:00:32.972
+It works in three moves.
+
+00:00:33.022 --> 00:00:39.272
+Plan: it works out what needs to happen, and in what order, to get a new person ready for day one.
+
+00:00:39.322 --> 00:00:41.762
+Act: it carries out those steps.
+
+00:00:41.812 --> 00:00:48.202
+It provisions access, sends the emails, assigns the training, notifies the manager.
+
+00:00:48.252 --> 00:00:51.112
+Adapt: when something does not go to plan, it adjusts.
+
+00:00:51.162 --> 00:00:53.872
+The manager is behind, so it nudges.
+
+00:00:53.922 --> 00:00:56.792
+A system is down, so it flags IT.
+
+00:00:56.842 --> 00:01:01.042
+And when something falls outside its scope, it escalates to a person.
+
+00:01:01.092 --> 00:01:03.702
+A well-designed agent knows when to stop.
+
+00:01:03.752 --> 00:01:05.362
+That is not a limitation.
+
+00:01:05.412 --> 00:01:07.081
+It is the design working.
+
+00:01:08.031 --> 00:01:10.481
+It helps to separate three things.
+
+00:01:10.531 --> 00:01:13.371
+Traditional automation follows fixed rules.
+
+00:01:13.421 --> 00:01:20.091
+Same trigger, same action, every time: payroll enrolment fires when HR confirms a start date.
+
+00:01:20.141 --> 00:01:22.761
+Generative AI responds to a prompt.
+
+00:01:22.811 --> 00:01:27.361
+A manager asks for a draft welcome note, and nothing happens until they ask.
+
+00:01:27.411 --> 00:01:34.981
+Agentic AI pursues a goal across many steps, making decisions along the way and escalating only when it needs to.
+
+00:01:35.031 --> 00:01:36.531
+These are not rivals.
+
+00:01:36.581 --> 00:01:39.061
+All three often sit in the same system.
+
+00:01:39.111 --> 00:01:42.567
+Workflow design is knowing which part each one should handle.
+
+00:01:43.518 --> 00:01:46.028
+So what does an agent get built with?
+
+00:01:46.078 --> 00:01:52.148
+A paid chat subscription lets you configure an assistant, such as a custom GPT or a Claude Project.
+
+00:01:52.198 --> 00:01:56.028
+It can feel agent-like, but it only responds when asked.
+
+00:01:56.078 --> 00:02:03.038
+A true agent plans and acts across your real systems, and building one needs platform or developer access.
+
+00:02:03.088 --> 00:02:05.328
+It is also not one product.
+
+00:02:05.378 --> 00:02:07.688
+It is a stack of five layers.
+
+00:02:07.738 --> 00:02:09.488
+The trigger and the data.
+
+00:02:09.538 --> 00:02:11.238
+The model that reasons.
+
+00:02:11.288 --> 00:02:15.898
+The orchestrator, which holds the goal, the boundaries and the escalation rules.
+
+00:02:15.948 --> 00:02:19.008
+The hands: the integrations that let it act.
+
+00:02:19.058 --> 00:02:23.378
+And oversight, which logs every action and hands over to a person.
+
+00:02:23.428 --> 00:02:27.981
+Oversight is the layer most often left out, and it is where this course lives.
+
+00:02:28.930 --> 00:02:31.000
+Where do people sit in all this?
+
+00:02:31.050 --> 00:02:35.720
+In the loop, humans drive every step and AI assists when asked.
+
+00:02:35.770 --> 00:02:40.550
+A coordinator runs the checklist, chases the manager, follows up with IT.
+
+00:02:40.600 --> 00:02:48.470
+Above the loop, the agent runs the structured work end to end, and people set the rules, monitor outcomes and step in for exceptions.
+
+00:02:48.520 --> 00:02:50.660
+They are not approving every action.
+
+00:02:50.710 --> 00:02:53.566
+They are governing the system that takes those actions.
+
+00:02:54.516 --> 00:02:56.736
+That changes the work itself.
+
+00:02:56.786 --> 00:03:00.616
+Work moves from executing tasks to designing workflows.
+
+00:03:00.666 --> 00:03:06.296
+Decisions become more distributed, with AI taking the routine calls and people the judgement.
+
+00:03:06.346 --> 00:03:08.556
+Processes become more adaptive.
+
+00:03:08.606 --> 00:03:12.376
+Roles shift from coordinating handoffs to setting guardrails.
+
+00:03:12.426 --> 00:03:14.856
+And cross-functional work speeds up.
+
+00:03:14.906 --> 00:03:18.026
+Agentic AI does not just make a process faster.
+
+00:03:18.076 --> 00:03:19.935
+It changes who does what.
+
+00:03:20.885 --> 00:03:23.055
+None of this is all or nothing.
+
+00:03:23.105 --> 00:03:27.585
+Autonomy is a dial, not a switch, and it has four settings.
+
+00:03:27.635 --> 00:03:28.375
+One: AI assists a human.
+
+00:03:28.425 --> 00:03:34.505
+It summarises the new starter's profile, and the manager writes the welcome.
+
+00:03:34.555 --> 00:03:37.465
+Two: AI recommends next actions.
+
+00:03:37.515 --> 00:03:41.065
+It proposes the access needed, and the manager approves.
+
+00:03:41.115 --> 00:03:44.905
+Three: AI executes with approval at key points.
+
+00:03:44.955 --> 00:03:49.405
+Standard access is automatic; elevated permissions wait for sign-off.
+
+00:03:49.455 --> 00:03:57.845
+Four: AI executes end to end within set limits, and anything outside them, like a role needing security clearance, is escalated.
+
+00:03:57.895 --> 00:04:02.082
+Someone chooses the setting for each step, based on risk and accountability.
+
+00:04:03.033 --> 00:04:05.183
+Three myths are worth clearing up.
+
+00:04:05.233 --> 00:04:09.003
+First, that agentic AI works completely on its own.
+
+00:04:09.053 --> 00:04:12.883
+It depends on human-defined goals, rules and oversight.
+
+00:04:12.933 --> 00:04:17.133
+An agent with no governance is badly designed, not advanced.
+
+00:04:17.183 --> 00:04:20.013
+Second, that it removes the need for people.
+
+00:04:20.063 --> 00:04:24.303
+In most organisations it changes human work more than it removes it.
+
+00:04:24.353 --> 00:04:27.573
+Third, that more autonomy is always better.
+
+00:04:27.623 --> 00:04:29.963
+Reordering office supplies, yes.
+
+00:04:30.013 --> 00:04:32.153
+Approving a major procurement contract, no.
+
+00:04:32.203 --> 00:04:37.099
+The right level depends on the task, the risk and the accountability.
+
+00:04:38.049 --> 00:04:40.309
+So, four things to take away.
+
+00:04:40.359 --> 00:04:45.619
+Agentic AI pursues a goal across multiple steps, making decisions as it goes.
+
+00:04:45.669 --> 00:04:50.209
+It does not reduce accountability; it changes where accountability sits.
+
+00:04:50.259 --> 00:04:54.859
+It moves work from human-directed tasks to human-governed orchestration.
+
+00:04:54.909 --> 00:04:58.239
+And autonomy is a dial that you set.
+
+00:04:58.289 --> 00:04:59.369
+One last thought.
+
+00:04:59.419 --> 00:05:05.589
+Picture an onboarding design where a manager who does not reply within three days is simply marked as ready.
+
+00:05:05.639 --> 00:05:08.039
+One flaw, in one workflow.
+
+00:05:08.089 --> 00:05:11.629
+Now picture that system running hundreds of onboardings at once.
+
+00:05:11.679 --> 00:05:15.109
+When agentic AI fails, it is not a wrong answer.
+
+00:05:15.159 --> 00:05:17.779
+It is a wrong action, at speed.
+
+00:05:17.829 --> 00:05:19.325
+That is Module 2.

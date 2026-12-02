@@ -1,0 +1,211 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:03.220
+A pilot is a controlled experiment.
+
+00:00:03.270 --> 00:00:09.260
+Narrow scope, a small group of users, and the freedom to fail without serious consequences.
+
+00:00:09.310 --> 00:00:18.130
+A governed workflow is an operational system, with clear ownership, defined boundaries, monitoring, and accountability to everyone it affects.
+
+00:00:18.180 --> 00:00:21.500
+Moving from one to the other is not just a technical step.
+
+00:00:21.550 --> 00:00:23.877
+It is an organisational commitment.
+
+00:00:28.627 --> 00:00:32.157
+Every successful deployment moves through five stages.
+
+00:00:32.207 --> 00:00:36.007
+A pilot: does the idea work under controlled conditions?
+
+00:00:36.057 --> 00:00:40.687
+A controlled trial: does it hold up with more users and real conditions?
+
+00:00:40.737 --> 00:00:45.367
+A governed workflow: do we have the structures to operate it safely at scale?
+
+00:00:45.417 --> 00:00:49.457
+Scaled deployment: can we sustain it without special attention?
+
+00:00:49.507 --> 00:00:53.807
+And continuous improvement: are we learning from what the system does?
+
+00:00:53.857 --> 00:00:56.977
+Most organisations sit at stage one or two.
+
+00:00:57.027 --> 00:00:58.347
+The pace will vary.
+
+00:00:58.397 --> 00:00:59.976
+The discipline should not.
+
+00:01:00.926 --> 00:01:03.826
+The key decision is not whether to deploy.
+
+00:01:03.876 --> 00:01:07.696
+It is whether the pilot has earned the right to become a workflow.
+
+00:01:07.746 --> 00:01:09.566
+Five signals tell you.
+
+00:01:09.616 --> 00:01:14.776
+A stable use case: you can describe it in one sentence, and it has not drifted.
+
+00:01:14.826 --> 00:01:18.636
+A clear owner: a person you could call at nine at night.
+
+00:01:18.686 --> 00:01:22.046
+Measurable value, against a defined baseline.
+
+00:01:22.096 --> 00:01:26.136
+Acceptable risk: assessed, mitigated and signed off.
+
+00:01:26.186 --> 00:01:33.206
+And reliable human oversight: trigger a simulated failure, and see whether the right person finds out in time.
+
+00:01:33.256 --> 00:01:38.362
+A pilot that cannot show all five is not ready, however good the output looks.
+
+00:01:39.312 --> 00:01:44.092
+Every pilot also needs kill criteria, defined before it begins.
+
+00:01:44.142 --> 00:01:48.332
+A performance kill: no measurable value within a set time frame.
+
+00:01:48.382 --> 00:01:52.822
+A risk kill: a risk that cannot be mitigated to an acceptable level.
+
+00:01:52.872 --> 00:01:57.752
+A governance kill: the structures to run it safely cannot be put in place in time.
+
+00:01:57.802 --> 00:02:00.172
+Kill criteria are not failure.
+
+00:02:00.222 --> 00:02:03.322
+A pilot that is shut down cleanly is a success.
+
+00:02:03.372 --> 00:02:08.101
+A pilot left running because nobody decided to stop it is the governance failure.
+
+00:02:09.051 --> 00:02:14.411
+Four design decisions separate a pilot from production, and you have met all of them.
+
+00:02:14.461 --> 00:02:19.341
+Agency level: is the autonomy proven in the pilot still right at scale?
+
+00:02:19.391 --> 00:02:24.131
+Human in the loop: is human involvement meaningful, not performative?
+
+00:02:24.181 --> 00:02:30.061
+Data readiness: is production data as good as pilot data, and what happens when it is not?
+
+00:02:30.111 --> 00:02:35.281
+And tool integration: is every connection tested, monitored and owned?
+
+00:02:35.331 --> 00:02:36.521
+One warning.
+
+00:02:36.571 --> 00:02:41.331
+A workflow that started as a prompt has to be redesigned, not just scaled.
+
+00:02:41.381 --> 00:02:43.509
+That is what your workflow map is for.
+
+00:02:44.459 --> 00:02:53.759
+Before go-live, three things must be operational: an updated risk assessment, success metrics, and a monitoring plan with scheduled reviews.
+
+00:02:53.809 --> 00:03:00.979
+On metrics, most pilots measure only lagging indicators: cost saved, time reduced, errors reduced.
+
+00:03:01.029 --> 00:03:03.369
+Those tell you what has already happened.
+
+00:03:03.419 --> 00:03:05.999
+Leading indicators warn you earlier.
+
+00:03:06.049 --> 00:03:07.199
+Override rate.
+
+00:03:07.249 --> 00:03:08.819
+Escalation frequency.
+
+00:03:08.869 --> 00:03:11.319
+Regular samples of decision quality.
+
+00:03:11.369 --> 00:03:15.339
+If people are overriding the AI more often, something has changed.
+
+00:03:15.389 --> 00:03:18.995
+Leading indicators are what let you steer rather than react.
+
+00:03:19.945 --> 00:03:24.815
+A technically sound deployment can still fail if people do not understand it.
+
+00:03:24.865 --> 00:03:27.675
+Three groups need to, before day one.
+
+00:03:27.725 --> 00:03:33.175
+The people who work within it: what the AI does, and what to do when something goes wrong.
+
+00:03:33.225 --> 00:03:37.835
+The people affected by it: how decisions are made, and how to contest one.
+
+00:03:37.885 --> 00:03:41.955
+And the people accountable for it: what they are signing off on.
+
+00:03:42.005 --> 00:03:47.745
+A workflow people do not understand gets over-trusted by some and routed around by others.
+
+00:03:47.795 --> 00:03:49.779
+Both are governance failures.
+
+00:03:50.729 --> 00:03:52.729
+Four things to take away.
+
+00:03:52.779 --> 00:04:02.329
+A pilot is an experiment, and a governed workflow is a commitment: it takes five readiness signals, kill criteria, and production-ready governance.
+
+00:04:02.379 --> 00:04:06.379
+Leading indicators detect drift before it shows in outcomes.
+
+00:04:06.429 --> 00:04:10.709
+Communication and change management are governance functions.
+
+00:04:10.759 --> 00:04:13.099
+And the hardest part is not the frameworks.
+
+00:04:13.149 --> 00:04:15.757
+It is the organisational will to use them.
+
+00:04:16.707 --> 00:04:19.227
+That is the thread of this whole course.
+
+00:04:19.277 --> 00:04:21.367
+To name the accountable person.
+
+00:04:21.417 --> 00:04:24.657
+To design the failure path before something fails.
+
+00:04:24.707 --> 00:04:27.717
+To run the review when nothing has gone wrong yet.
+
+00:04:27.767 --> 00:04:30.407
+The aim was never to make you an AI expert.
+
+00:04:30.457 --> 00:04:35.367
+It was to make you the person who asks the right questions before something is deployed.
+
+00:04:35.417 --> 00:04:38.487
+So when you are asked to sign off, ask three.
+
+00:04:38.537 --> 00:04:40.107
+Do we have a named person?
+
+00:04:40.157 --> 00:04:41.967
+Do we have a monitoring plan?
+
+00:04:42.017 --> 00:04:43.824
+Do we have kill criteria?

@@ -1,0 +1,226 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:05.300
+Think about the last time an automated system did something you did not expect.
+
+00:00:05.350 --> 00:00:06.680
+Nothing catastrophic.
+
+00:00:06.730 --> 00:00:10.900
+Just a moment where you thought: I wish a person had looked at this first.
+
+00:00:10.950 --> 00:00:14.070
+Most of the time, the system applied its rule correctly.
+
+00:00:14.120 --> 00:00:16.354
+It just applied it to the wrong situation.
+
+00:00:21.104 --> 00:00:24.614
+That is the difference between a task and a decision.
+
+00:00:24.664 --> 00:00:29.724
+A task is a defined unit of work, with clear steps and a predictable outcome.
+
+00:00:29.774 --> 00:00:31.614
+Sending a confirmation email.
+
+00:00:31.664 --> 00:00:34.074
+Matching an invoice to a purchase order.
+
+00:00:34.124 --> 00:00:39.704
+A decision is a moment where judgement is required, and the right answer depends on context.
+
+00:00:39.754 --> 00:00:43.724
+The trouble is that many decisions look like tasks from the outside.
+
+00:00:43.774 --> 00:00:45.844
+They follow a pattern most of the time.
+
+00:00:45.894 --> 00:00:51.643
+The variation only shows up in the edge cases, and that is exactly where the stakes are highest.
+
+00:00:52.593 --> 00:00:55.303
+So sort the work into four categories.
+
+00:00:55.353 --> 00:00:58.793
+Structured tasks: defined inputs and outputs.
+
+00:00:58.843 --> 00:01:03.063
+The AI acts autonomously, with monitoring and an audit trail.
+
+00:01:03.113 --> 00:01:07.583
+Rule-based decisions: explicit criteria and rare edge cases.
+
+00:01:07.633 --> 00:01:11.243
+The AI decides, and a human reviews the exceptions.
+
+00:01:11.293 --> 00:01:15.593
+Judgement-dependent decisions: the right answer varies by situation.
+
+00:01:15.643 --> 00:01:18.713
+The AI recommends, and a human decides.
+
+00:01:18.763 --> 00:01:25.223
+And value and ethics-based decisions: a human decides, and the AI can only inform.
+
+00:01:25.273 --> 00:01:29.993
+If you think something is rule-based, describe the last time it did not follow the rule.
+
+00:01:30.043 --> 00:01:32.902
+If you can, it is probably judgement-dependent.
+
+00:01:33.853 --> 00:01:37.663
+Before you delegate anything, ask five questions.
+
+00:01:37.713 --> 00:01:39.263
+The five Ps.
+
+00:01:39.313 --> 00:01:43.643
+Purpose: what is the goal, and what does a good outcome look like?
+
+00:01:43.693 --> 00:01:48.303
+Process: how is this done today, and where does the variation sit?
+
+00:01:48.353 --> 00:01:51.913
+People: who does it affect, and who is accountable?
+
+00:01:51.963 --> 00:01:56.413
+Performance: how will you know it is working, and what signals a problem?
+
+00:01:56.463 --> 00:02:02.283
+And protection: what are the risks if it goes wrong, and what constraints need to be in place?
+
+00:02:02.333 --> 00:02:04.993
+The framework does not tell you what to decide.
+
+00:02:05.043 --> 00:02:07.031
+It tells you what to ask first.
+
+00:02:07.980 --> 00:02:12.580
+Take an agent that reads customer complaints and routes them to the right team.
+
+00:02:12.630 --> 00:02:18.010
+Purpose: the right complaint, to the right person, quickly.
+
+00:02:18.060 --> 00:02:23.710
+Process: the variation sits in complaints that span categories, or carry legal language.
+
+00:02:23.760 --> 00:02:27.550
+People: the Head of Customer Experience is accountable.
+
+00:02:27.600 --> 00:02:31.940
+Performance: track routing accuracy, and review low-confidence calls each week.
+
+00:02:31.990 --> 00:02:34.220
+Protection gives you three rules.
+
+00:02:34.270 --> 00:02:36.850
+Multi-category complaints go to a human.
+
+00:02:36.900 --> 00:02:39.310
+Legal language triggers escalation.
+
+00:02:39.360 --> 00:02:42.030
+High-value customers get a human review.
+
+00:02:42.080 --> 00:02:44.292
+Those rules are the decision boundary.
+
+00:02:45.243 --> 00:02:48.013
+With those answers, choose an autonomy level.
+
+00:02:48.063 --> 00:02:49.283
+There are five.
+
+00:02:49.333 --> 00:02:54.493
+Advisory: the AI informs, and a human initiates every action.
+
+00:02:54.543 --> 00:02:58.893
+Suggest and wait: it recommends, then waits for approval.
+
+00:02:58.943 --> 00:03:03.533
+Act with approval: it acts, with sign-off at defined checkpoints.
+
+00:03:03.583 --> 00:03:08.103
+Act with notification: it acts, then tells a human straight away.
+
+00:03:08.153 --> 00:03:13.473
+And act autonomously with audit: actions are logged and reviewed on a schedule.
+
+00:03:13.523 --> 00:03:16.023
+Each level needs its own review mechanism.
+
+00:03:16.073 --> 00:03:20.746
+Without a named person and a defined process, the level is only theoretical.
+
+00:03:21.695 --> 00:03:23.895
+And the level is not fixed.
+
+00:03:23.945 --> 00:03:26.255
+Design the conditions that move it.
+
+00:03:26.305 --> 00:03:29.045
+A confidence threshold the system falls below.
+
+00:03:29.095 --> 00:03:31.765
+A kind of input it was not designed for.
+
+00:03:31.815 --> 00:03:35.615
+Or a spike in volume that suggests something has changed.
+
+00:03:35.665 --> 00:03:38.075
+Routine complaints route on their own.
+
+00:03:38.125 --> 00:03:41.285
+Legal language drops to suggest and wait.
+
+00:03:41.335 --> 00:03:44.815
+Three times the usual volume triggers a human review.
+
+00:03:44.865 --> 00:03:47.193
+That is what prevents boundary drift.
+
+00:03:48.143 --> 00:03:51.373
+One last test, for every approval point.
+
+00:03:51.423 --> 00:03:55.543
+For a human approval to mean something, three things must be true.
+
+00:03:55.593 --> 00:03:58.963
+The person has enough information to make a different decision.
+
+00:03:59.013 --> 00:04:00.883
+They have the authority to act on it.
+
+00:04:00.933 --> 00:04:03.483
+And they have enough time to consider it.
+
+00:04:03.533 --> 00:04:06.243
+Take one away, and it is not governance.
+
+00:04:06.293 --> 00:04:09.722
+It is a signature on something the system has already decided.
+
+00:04:10.673 --> 00:04:12.653
+Four things to take away.
+
+00:04:12.703 --> 00:04:15.583
+Tasks and decisions delegate differently.
+
+00:04:15.633 --> 00:04:18.863
+The five Ps make the invisible risks visible.
+
+00:04:18.913 --> 00:04:23.283
+Choose an autonomy level, and design the conditions that change it.
+
+00:04:23.333 --> 00:04:27.623
+And if you cannot define what failure looks like, you will not detect it.
+
+00:04:27.673 --> 00:04:30.643
+So far, we have tested one task at a time.
+
+00:04:30.693 --> 00:04:33.133
+Next, we map the whole workflow.
+
+00:04:33.183 --> 00:04:34.656
+That is Module 5.

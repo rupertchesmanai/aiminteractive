@@ -1,0 +1,277 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:03.410
+Everything so far has been building to this.
+
+00:00:03.460 --> 00:00:05.660
+Module 1 gave you the vocabulary.
+
+00:00:05.710 --> 00:00:08.830
+Module 2 gave you the risk lens.
+
+00:00:08.880 --> 00:00:09.980
+Module 3, the boundaries.
+
+00:00:10.030 --> 00:00:12.230
+Module 4, the five Ps.
+
+00:00:12.280 --> 00:00:16.940
+Now you use all four at once, on a real workflow from your own work.
+
+00:00:16.990 --> 00:00:18.550
+Not the onboarding example.
+
+00:00:18.600 --> 00:00:19.384
+Yours.
+
+00:00:24.134 --> 00:00:26.394
+First, where this sits.
+
+00:00:26.444 --> 00:00:30.454
+Redesigning a workflow for agentic AI has six stages.
+
+00:00:30.504 --> 00:00:32.254
+Map the current workflow.
+
+00:00:32.304 --> 00:00:34.064
+Design the future state.
+
+00:00:34.114 --> 00:00:37.054
+Identify the friction and augmentation points.
+
+00:00:37.104 --> 00:00:39.554
+Redesign roles and responsibilities.
+
+00:00:39.604 --> 00:00:41.974
+Integrate AI into the flow of work.
+
+00:00:42.024 --> 00:00:44.764
+And train teams on the new process.
+
+00:00:44.814 --> 00:00:46.964
+This module covers the first three.
+
+00:00:47.014 --> 00:00:49.318
+The rest of the course covers what comes after.
+
+00:00:50.268 --> 00:00:55.048
+Every workflow, human or agentic, is made of three building blocks.
+
+00:00:55.098 --> 00:01:00.238
+An action is a task performed: work gets done and something changes state.
+
+00:01:00.288 --> 00:01:01.928
+Access is provisioned.
+
+00:01:01.978 --> 00:01:03.538
+An email is sent.
+
+00:01:03.588 --> 00:01:10.408
+A decision point is a moment where a judgement is made and the workflow can go in different directions.
+
+00:01:10.458 --> 00:01:11.918
+Is the manager ready?
+
+00:01:11.968 --> 00:01:17.858
+A handover is a transfer of work, information or responsibility between people, teams, systems or AI.
+
+00:01:17.908 --> 00:01:20.688
+One onboarding step can hold all three.
+
+00:01:20.738 --> 00:01:22.888
+Send the checklist: an action.
+
+00:01:22.938 --> 00:01:25.108
+Is the manager ready: a decision.
+
+00:01:25.158 --> 00:01:27.782
+Pass it to a named person: a handover.
+
+00:01:28.732 --> 00:01:30.552
+Start with the current state.
+
+00:01:30.602 --> 00:01:32.022
+Not what should happen.
+
+00:01:32.072 --> 00:01:33.852
+What actually happens.
+
+00:01:33.902 --> 00:01:35.112
+Four questions.
+
+00:01:35.162 --> 00:01:37.182
+What are the actions, in order?
+
+00:01:37.232 --> 00:01:40.272
+Where are the decision points, and who makes them today?
+
+00:01:40.322 --> 00:01:43.912
+Where do handovers happen, and is it clear who owns each one?
+
+00:01:43.962 --> 00:01:47.912
+And where does this workflow fail, and what happens when it does?
+
+00:01:47.962 --> 00:01:52.572
+Mark each step as an action, a decision or a handover, and name its owner.
+
+00:01:52.622 --> 00:01:58.032
+Then mark the three places where work gets stuck, gets chased, or falls through the cracks.
+
+00:01:58.082 --> 00:02:00.891
+The less flattering the map, the more useful it is.
+
+00:02:01.841 --> 00:02:03.911
+Now design the future state.
+
+00:02:03.961 --> 00:02:05.551
+It has three components.
+
+00:02:05.601 --> 00:02:10.761
+The trigger that starts it, the goal it works toward, and the map of who does what.
+
+00:02:10.811 --> 00:02:13.951
+The trigger should be specific and unambiguous.
+
+00:02:14.001 --> 00:02:16.291
+The goal is where most people go wrong.
+
+00:02:16.341 --> 00:02:19.471
+They describe an output: every step completed.
+
+00:02:19.521 --> 00:02:24.961
+Describe the outcome instead: a new starter who is ready and equipped on day one.
+
+00:02:25.011 --> 00:02:30.317
+If the workflow ran perfectly and the person it serves was not helped, it did not succeed.
+
+00:02:31.267 --> 00:02:33.787
+The map is drawn as two swim-lanes.
+
+00:02:33.837 --> 00:02:39.537
+In the AI lane, the actions and decisions the AI handles, recommends on, or supports.
+
+00:02:39.587 --> 00:02:43.077
+Structured tasks and procedural decisions can move here.
+
+00:02:43.127 --> 00:02:46.387
+In the human lane, everything that stays with a person.
+
+00:02:46.437 --> 00:02:51.407
+Every non-delegable decision, and every high-stakes or values-based one.
+
+00:02:51.457 --> 00:02:55.107
+Then mark each handover between the lanes, and what triggers it.
+
+00:02:55.157 --> 00:02:59.627
+Undocumented handovers are the most common failure point in agentic workflows.
+
+00:02:59.677 --> 00:03:06.064
+And be ruthless: if you are unsure whether a step belongs in the AI lane, it belongs in the human lane.
+
+00:03:07.014 --> 00:03:08.694
+That is the skeleton.
+
+00:03:08.744 --> 00:03:12.024
+Now add the governance layer, starting with failure.
+
+00:03:12.074 --> 00:03:15.744
+Every agentic workflow has to design for three kinds.
+
+00:03:15.794 --> 00:03:21.224
+The AI is uncertain: the input is ambiguous or outside what it was built for.
+
+00:03:21.274 --> 00:03:26.024
+It needs a defined escalation to a named person, not a generic error.
+
+00:03:26.074 --> 00:03:31.084
+The AI fails silently: it completes the task, and the output is wrong.
+
+00:03:31.134 --> 00:03:34.804
+This is the most dangerous, because it compounds over time.
+
+00:03:34.854 --> 00:03:41.158
+And the AI acts outside its boundaries, gradually taking on decisions it was never authorised to make.
+
+00:03:42.109 --> 00:03:45.239
+To catch those, design for observability.
+
+00:03:45.289 --> 00:03:47.139
+That is more than logging.
+
+00:03:47.189 --> 00:03:48.819
+Ask four questions.
+
+00:03:48.869 --> 00:03:51.369
+What does the system log at each stage?
+
+00:03:51.419 --> 00:03:54.309
+Who reviews those logs, and on what schedule?
+
+00:03:54.359 --> 00:03:57.919
+What anomaly would trigger a review outside that schedule?
+
+00:03:57.969 --> 00:04:00.609
+And when did someone last actually look?
+
+00:04:00.659 --> 00:04:02.909
+That fourth question matters most.
+
+00:04:02.959 --> 00:04:06.669
+A monitoring mechanism nobody uses is not governance.
+
+00:04:06.719 --> 00:04:07.868
+It is paperwork.
+
+00:04:08.818 --> 00:04:11.208
+Then add three things to the map.
+
+00:04:11.258 --> 00:04:18.708
+A verification gate at each significant decision point, where a person confirms the AI's action before the workflow continues.
+
+00:04:18.758 --> 00:04:21.378
+An outcome measure for the workflow as a whole.
+
+00:04:21.428 --> 00:04:25.798
+Not tasks completed, but what good looks like for the people it affects.
+
+00:04:25.848 --> 00:04:28.828
+And named accountability at each stage.
+
+00:04:28.878 --> 00:04:29.888
+Not a team.
+
+00:04:29.938 --> 00:04:30.918
+A person.
+
+00:04:30.968 --> 00:04:34.528
+If something went wrong at nine at night, who would pick up the phone?
+
+00:04:34.578 --> 00:04:37.488
+A map without names is a process diagram.
+
+00:04:37.538 --> 00:04:40.167
+A map with names is a governance document.
+
+00:04:41.117 --> 00:04:43.037
+Four things to take away.
+
+00:04:43.087 --> 00:04:51.007
+An agentic workflow has three layers: what the AI does, who stays in the loop, and how it is governed after deployment.
+
+00:04:51.057 --> 00:04:53.877
+Design for failure before you deploy.
+
+00:04:53.927 --> 00:04:59.847
+Observability means deciding what is logged, who reads it, and what triggers a review.
+
+00:04:59.897 --> 00:05:04.547
+And name a person at every stage, because a team is not a name.
+
+00:05:04.597 --> 00:05:07.187
+Your map now shows where things can go wrong.
+
+00:05:07.237 --> 00:05:10.557
+The next question is what actually happens when they do.
+
+00:05:10.607 --> 00:05:12.231
+That is Module 6.

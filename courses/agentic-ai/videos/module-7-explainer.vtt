@@ -1,0 +1,196 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:04.170
+You have designed an intervention mechanism for one workflow.
+
+00:00:04.220 --> 00:00:05.780
+Now picture fifty.
+
+00:00:05.830 --> 00:00:11.620
+Who is responsible for making sure every one of them has an intervention mechanism like the one you designed?
+
+00:00:11.670 --> 00:00:14.010
+And how would you know if one was missing?
+
+00:00:14.060 --> 00:00:17.980
+In most organisations, the honest answer is nobody.
+
+00:00:18.030 --> 00:00:22.519
+Or it falls to IT or risk by default, not by design.
+
+00:00:27.269 --> 00:00:33.879
+What you built in Module 6 is the operational layer: a response to one exception, in one workflow.
+
+00:00:33.929 --> 00:00:36.199
+Governance is the strategic layer.
+
+00:00:36.249 --> 00:00:45.349
+The policies, roles, accountability structures and oversight that cover every workflow in the portfolio, not just the ones someone has thought carefully about.
+
+00:00:45.399 --> 00:00:47.829
+It does not start when something goes wrong.
+
+00:00:47.879 --> 00:00:50.781
+It is the set of decisions made before deployment.
+
+00:00:51.731 --> 00:00:57.861
+Most organisations treat governance as a one-off: write a policy, get sign-off, deploy.
+
+00:00:57.911 --> 00:00:59.911
+That fails for two reasons.
+
+00:00:59.961 --> 00:01:01.531
+The AI changes.
+
+00:01:01.581 --> 00:01:07.591
+Models drift, inputs change, and six months on the framework no longer matches the system.
+
+00:01:07.641 --> 00:01:09.861
+And the organisation changes.
+
+00:01:09.911 --> 00:01:13.881
+People move, risk appetite shifts, regulations evolve.
+
+00:01:13.931 --> 00:01:17.412
+Governance that works is a living system, not a document.
+
+00:01:18.362 --> 00:01:20.982
+A living system has six components.
+
+00:01:21.032 --> 00:01:26.632
+Documented decision logic: what each AI is authorised to do, and who approved it.
+
+00:01:26.682 --> 00:01:29.932
+Clear roles: named people, not teams.
+
+00:01:29.982 --> 00:01:33.172
+An approval process, from idea to deployment.
+
+00:01:33.222 --> 00:01:35.382
+A monitoring and review cadence.
+
+00:01:35.432 --> 00:01:37.232
+Risk escalation paths.
+
+00:01:37.282 --> 00:01:40.242
+And evidence that governance is actually happening.
+
+00:01:40.292 --> 00:01:44.592
+Miss one, and drift, pressure or accident will find the gap.
+
+00:01:44.642 --> 00:01:51.148
+The most common gap is the fourth: scheduled, proactive reviews that happen whether or not there has been an incident.
+
+00:01:52.098 --> 00:01:57.748
+Guardrails are where those controls operate, and there are six types across an agent's lifecycle.
+
+00:01:57.798 --> 00:02:01.098
+Input guardrails: what the AI can receive.
+
+00:02:01.148 --> 00:02:04.228
+Decision guardrails: what choices it can make.
+
+00:02:04.278 --> 00:02:08.378
+Execution guardrails: what actions and tools it can use.
+
+00:02:08.428 --> 00:02:11.768
+Output guardrails: what it can produce and send.
+
+00:02:11.818 --> 00:02:15.628
+Monitoring guardrails, which run continuously after deployment.
+
+00:02:15.678 --> 00:02:19.868
+And architectural guardrails, built into the design itself.
+
+00:02:19.918 --> 00:02:22.468
+Most organisations have three or four.
+
+00:02:22.518 --> 00:02:25.978
+Output is usually the most mature, because it is visible.
+
+00:02:26.028 --> 00:02:30.161
+Architectural is the most absent, and the hardest to add after deployment.
+
+00:02:31.111 --> 00:02:35.021
+Accountability has two levels, and both must be present.
+
+00:02:35.071 --> 00:02:39.461
+Individual accountability means a named person for each governance function.
+
+00:02:39.511 --> 00:02:40.371
+Not a team.
+
+00:02:40.421 --> 00:02:41.951
+Not a role title.
+
+00:02:42.001 --> 00:02:43.651
+Who approved this use case?
+
+00:02:43.701 --> 00:02:44.681
+Who monitors it?
+
+00:02:44.731 --> 00:02:46.321
+Who handles incidents?
+
+00:02:46.371 --> 00:02:53.331
+Organisational accountability asks whether the governance reflects your actual risk appetite and your actual use cases.
+
+00:02:53.381 --> 00:02:56.461
+Governance copied from a template is not governance.
+
+00:02:56.511 --> 00:02:58.072
+It is compliance theatre.
+
+00:02:59.021 --> 00:03:00.271
+One more gap.
+
+00:03:00.321 --> 00:03:05.291
+If a workflow depends on a third-party model, governance has to extend to the vendor.
+
+00:03:05.341 --> 00:03:06.591
+Is the version pinned?
+
+00:03:06.641 --> 00:03:08.431
+How will you hear about changes?
+
+00:03:08.481 --> 00:03:10.721
+What happens if the model is withdrawn?
+
+00:03:10.771 --> 00:03:15.351
+Governance works when it is owned, and when reviews happen because they are scheduled.
+
+00:03:15.401 --> 00:03:21.641
+It fails as a compliance exercise: a policy nobody reads, an approval that is a formality.
+
+00:03:21.691 --> 00:03:24.061
+And failures rarely announce themselves.
+
+00:03:24.111 --> 00:03:27.575
+They build up through small deviations and delayed reviews.
+
+00:03:28.525 --> 00:03:30.385
+Four things to take away.
+
+00:03:30.435 --> 00:03:34.085
+Governance is a living system, not a one-off approval.
+
+00:03:34.135 --> 00:03:37.245
+Six guardrail types cover the full lifecycle.
+
+00:03:37.295 --> 00:03:43.255
+Accountability means named people, and governance that reflects your own values and risk appetite.
+
+00:03:43.305 --> 00:03:47.115
+And governance that works is understood by the people who operate it.
+
+00:03:47.165 --> 00:03:48.485
+The test is simple.
+
+00:03:48.535 --> 00:03:54.605
+Can the people closest to the system tell you who is accountable, and when the last review was?
+
+00:03:54.655 --> 00:03:57.015
+So which one gap would you fix first?
+
+00:03:57.065 --> 00:04:01.233
+Module 8 turns that into a plan: from pilot to production.
